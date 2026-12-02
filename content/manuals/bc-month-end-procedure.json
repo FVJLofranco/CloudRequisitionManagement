@@ -1,0 +1,2328 @@
+{
+  "slug": "bc-month-end-procedure",
+  "group": "Finance (Business Central)",
+  "role": "Month End Procedure",
+  "title": "Business Central: Month End Procedure",
+  "description": "The month-end closing checklist and steps.",
+  "source": "finance/BC - Month End Procedure.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "1. Purpose",
+      "id": "1-purpose"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The purpose of the month-end closing procedure is to ensure that all transactions for the accounting period are completely and accurately recorded in Business Central before the financial results are finalized. The process includes completing purchasing and sales transactions, reviewing inventory and fixed assets, reconciling Accounts Payable and Accounts Receivable, completing bank reconciliation, recording month-end adjustments, processing foreign currency adjustments, and finalizing the posting period."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "2. Month-End Closing Checklist",
+      "id": "2-month-end-closing-checklist"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "No.",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Month-End Activity",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Status",
+                "b": true
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "1"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Complete Purchase and Sales Order receipts/shipments"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "2"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Post all related Purchase and Sales Invoices"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Run "
+              },
+              {
+                "t": "Adjust Cost – Item Entries",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "4"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Run "
+              },
+              {
+                "t": "Post Inventory Cost to G/L",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "5"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Run "
+              },
+              {
+                "t": "Inventory Revaluation Report",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "6"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Calculate Fixed Asset Depreciation"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "7"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Enter all Cash Receipts"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "8"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Complete Bank Reconciliation"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "9"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Run "
+              },
+              {
+                "t": "AP to GL Reconcile Report",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "10"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Run "
+              },
+              {
+                "t": "Aged Accounts Payable",
+                "b": true
+              },
+              {
+                "t": " and "
+              },
+              {
+                "t": "Aged Accounts Receivable",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "11"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Reconcile A/P and A/R to the General Ledger"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "12"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Post accrual, reversing, and recurring General Journals"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "13"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Run "
+              },
+              {
+                "t": "Adjust Exchange Rates – Foreign Currency",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "14"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Update "
+              },
+              {
+                "t": "Allow Posting From",
+                "b": true
+              },
+              {
+                "t": " and "
+              },
+              {
+                "t": "Allow Posting To",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "15"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Run and review Financial Account Schedules"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "☐"
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3. Month-End Closing Steps",
+      "id": "3-month-end-closing-steps"
+    },
+    {
+      "type": "h3",
+      "text": "Step 1 – Complete Purchase and Sales Order Receipts/Shipments",
+      "id": "step-1-complete-purchase-and-sales-order-receipts-shipments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review all outstanding "
+        },
+        {
+          "t": "Purchase Orders and Sales Orders",
+          "b": true
+        },
+        {
+          "t": " and ensure that all receipts and shipments relating to the month have been posted."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For purchases:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review Purchase Orders for goods or services received during the month."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm that all applicable "
+        },
+        {
+          "t": "Purchase Receipts",
+          "b": true
+        },
+        {
+          "t": " have been posted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Follow up on any goods received that have not yet been recorded."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For sales:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review Sales Orders for goods shipped during the month."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm that all applicable "
+        },
+        {
+          "t": "Sales Shipments",
+          "b": true
+        },
+        {
+          "t": " have been posted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Follow up on any shipments that have not yet been recorded."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that all inventory movements and shipments occurring during the month are accurately recorded in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 2 – Post All Related Purchase and Sales Invoices",
+      "id": "step-2-post-all-related-purchase-and-sales-invoices"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review posted receipts and shipments and ensure that all applicable "
+        },
+        {
+          "t": "Purchase and Sales Invoices",
+          "b": true
+        },
+        {
+          "t": " have been posted."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For purchases:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review goods received but not yet invoiced."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Enter and post vendor invoices received during the month."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Ensure invoices are posted to the correct accounting period."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For sales:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review sales shipments that have not yet been invoiced."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Create and post the applicable Sales Invoices."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm that revenue is recognized in the appropriate period."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that Accounts Payable, Accounts Receivable, revenue, expenses, and related inventory transactions are accurately recorded."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 3 – Run Adjust Cost – Item Entries",
+      "id": "step-3-run-adjust-cost-item-entries"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Run "
+        },
+        {
+          "t": "Adjust Cost – Item Entries",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This process calculates and adjusts item costs based on applicable inventory transactions and costing entries."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After running the process:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review the adjustment results."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Investigate any errors or unexpected adjustments."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm that the process has completed successfully."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " The exact processing options may vary depending on the Business Central version and inventory costing configuration."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 4 – Run Post Inventory Cost to G/L",
+      "id": "step-4-run-post-inventory-cost-to-g-l"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Run "
+        },
+        {
+          "t": "Post Inventory Cost to G/L",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This process posts inventory cost adjustments and applicable inventory value changes from the inventory subledger to the General Ledger."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Before posting:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm that "
+        },
+        {
+          "t": "Adjust Cost – Item Entries",
+          "b": true
+        },
+        {
+          "t": " has been completed."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review the applicable posting date and filters."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review the resulting G/L entries after posting."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that inventory values and costs are accurately reflected in the General Ledger."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 5 – Run Inventory Revaluation Report",
+      "id": "step-5-run-inventory-revaluation-report"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Run the "
+        },
+        {
+          "t": "Inventory Revaluation Report",
+          "b": true
+        },
+        {
+          "t": " to review inventory values and identify any required inventory valuation adjustments."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Item numbers"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Locations"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Quantities on hand"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Unit costs"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Inventory values"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Revaluation amounts"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Applicable posting dates"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Investigate any significant or unexpected changes in inventory valuation."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "If a revaluation is required, prepare and post the appropriate "
+        },
+        {
+          "t": "Item Revaluation Journal",
+          "b": true
+        },
+        {
+          "t": " based on the company's inventory valuation procedures."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that inventory is reported at the appropriate value at month-end and that any required valuation adjustments are properly recorded."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 6 – Calculate Fixed Asset Depreciation",
+      "id": "step-6-calculate-fixed-asset-depreciation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Run the "
+        },
+        {
+          "t": "Calculate Depreciation",
+          "b": true
+        },
+        {
+          "t": " process for the applicable depreciation book and accounting period."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Before calculating depreciation:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm that all applicable fixed assets have been created."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Verify acquisition costs and depreciation setup."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm depreciation methods and starting dates."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Verify the depreciation posting date."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After calculation:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review the depreciation entries."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm that the calculated depreciation amounts are reasonable."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Post the depreciation journal."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that depreciation expense and accumulated depreciation are accurately recorded for the month."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 7 – Enter All Cash Receipts",
+      "id": "step-7-enter-all-cash-receipts"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Ensure that all customer cash receipts received during the month have been recorded in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Customer payments"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Cash deposits"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bank receipts"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Unapplied customer payments"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment dates and amounts"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Apply customer payments to the appropriate open invoices where applicable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that all cash received during the month is recorded and customer balances are accurately updated."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 8 – Complete Bank Reconciliation",
+      "id": "step-8-complete-bank-reconciliation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Complete the bank reconciliation for each applicable bank account."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Compare the Business Central bank account transactions against the corresponding bank statement."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bank statement ending balance"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Business Central bank balance"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Outstanding payments"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Outstanding deposits"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bank charges"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Interest income"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bank transfers"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Other bank transactions"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Record any bank transactions that have not yet been entered in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Complete the reconciliation and investigate any unexplained differences."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that the bank account balances and transactions are accurately reflected in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 9 – Run AP to GL Reconcile Report",
+      "id": "step-9-run-ap-to-gl-reconcile-report"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Run the "
+        },
+        {
+          "t": "AP to GL Reconcile Report",
+          "b": true
+        },
+        {
+          "t": " to compare the Accounts Payable subledger with the corresponding Accounts Payable control account in the General Ledger."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor balances"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Open vendor invoices"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor credit memos"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor payments"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "AP control account balance"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Any differences between the AP subledger and General Ledger"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Investigate and resolve any differences identified by the report."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Confirm that the Accounts Payable subledger agrees with the General Ledger."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 10 – Run Aged Accounts Payable and Aged Accounts Receivable",
+      "id": "step-10-run-aged-accounts-payable-and-aged-accounts-receivable"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Run the following reports as of the month-end date:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Aged Accounts Payable",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Aged Accounts Receivable",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review outstanding balances by aging period."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For Accounts Payable, review:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Overdue vendor invoices"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Significant outstanding balances"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Old open invoices"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor credit memos"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For Accounts Receivable, review:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Overdue customer invoices"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Significant outstanding balances"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Old open invoices"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Customer credit memos"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Unapplied customer payments"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Confirm that outstanding customer and vendor balances are complete and reasonable at month-end."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 11 – Reconcile A/P and A/R to the General Ledger",
+      "id": "step-11-reconcile-a-p-and-a-r-to-the-general-ledger"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Reconcile the A/P and A/R subledger balances to their respective General Ledger control accounts."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Compare:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Aged Accounts Payable",
+          "b": true
+        },
+        {
+          "t": " against the AP control account."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Aged Accounts Receivable",
+          "b": true
+        },
+        {
+          "t": " against the AR control account."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Investigate and resolve any differences before proceeding with the month-end close."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that the subsidiary ledgers agree with the corresponding General Ledger balances."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 12 – Post Accrual, Reversing, and Recurring General Journals",
+      "id": "step-12-post-accrual-reversing-and-recurring-general-journals"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review and post all required month-end General Journal entries."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Examples include:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Accrued Accounts Payable"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Accrued Accounts Receivable"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payroll accruals"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Depreciation, if processed through a journal"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Prepaid expense adjustments"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Other month-end accruals"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Reversing entries"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Recurring journal entries"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For each journal:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Enter the appropriate posting date."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Enter the applicable G/L accounts."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Enter the amount."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Enter the required dimensions."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Review the journal."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Submit for approval, if required."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Post the journal."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Ensure that reversing entries are assigned the appropriate reversal date or are scheduled for the correct subsequent accounting period."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 13 – Run Adjust Exchange Rates – Foreign Currency",
+      "id": "step-13-run-adjust-exchange-rates-foreign-currency"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Run "
+        },
+        {
+          "t": "Adjust Exchange Rates",
+          "b": true
+        },
+        {
+          "t": " to revalue applicable foreign currency transactions using the exchange rate applicable at month-end."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review the applicable:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting date"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Currency codes"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Customer Ledger Entries"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Ledger Entries"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bank Account Ledger Entries, where applicable"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "G/L accounts"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The process calculates the unrealized foreign exchange gain or loss resulting from changes in exchange rates."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After posting:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review the resulting G/L entries."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review Customer/Vendor Ledger Entries, where applicable."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Verify the unrealized foreign exchange gain/loss amounts."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Confirm that the appropriate unrealized gain/loss accounts have been updated."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Ensure that outstanding foreign currency balances are appropriately revalued at the month-end exchange rate."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 14 – Update Allow Posting From and Allow Posting To",
+      "id": "step-14-update-allow-posting-from-and-allow-posting-to"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After all month-end transactions, adjustments, and reconciliations have been completed, update the posting period controls to prevent unauthorized postings to the completed accounting period."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In "
+        },
+        {
+          "t": "General Ledger Setup",
+          "b": true
+        },
+        {
+          "t": " or the applicable "
+        },
+        {
+          "t": "User Setup",
+          "b": true
+        },
+        {
+          "t": ", review:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Allow Posting From",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Allow Posting To",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Update the dates according to the organization's period-closing policy."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For example, once September has been finalized, the posting period can be restricted so users can no longer post transactions to the closed period unless specifically authorized."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Objective:",
+          "b": true
+        },
+        {
+          "t": " Protect the completed accounting period from unintended postings and ensure that transactions are recorded in the appropriate open period."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Before restricting the posting period, confirm that all required month-end transactions and adjustments have been completed and approved."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 15 – Run and Review Financial Account Schedules",
+      "id": "step-15-run-and-review-financial-account-schedules"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Run the applicable "
+        },
+        {
+          "t": "Financial Account Schedules",
+          "b": true
+        },
+        {
+          "t": " after all month-end transactions and adjustments have been posted."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Revenue"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Operating expenses"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Assets"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Liabilities"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Equity"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Net income"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Budget vs. actual, where applicable"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Compare the current month's results against the previous month and investigate significant or unusual variances."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Confirm that the financial reports reflect the finalized month-end balances."
+        }
+      ]
+    }
+  ]
+}

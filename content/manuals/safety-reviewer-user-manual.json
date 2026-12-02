@@ -1,0 +1,539 @@
+{
+  "slug": "safety-reviewer-user-manual",
+  "group": "Requisition",
+  "role": "Safety Reviewer",
+  "title": "Safety Reviewer User Manual",
+  "description": "Review requisitions for safety compliance before they proceed.",
+  "source": "Safety Reviewer User Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers the Safety Reviewer role in the Purchase Requisition Portal. Safety requests ("
+        },
+        {
+          "t": "Safety - Site",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Safety - Admin",
+          "b": true
+        },
+        {
+          "t": ") pass through the Safety Reviewer before the Request Reviewer: Requestor → Safety Reviewer → Request Reviewer. It has two sections: A. sending a request to the Safety Department, and B. other features on the request page."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 4a, 4b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Sending a Request to the Safety Department",
+      "id": "a-sending-a-request-to-the-safety-department"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for Safety - Site and Safety - Admin requests. Review each Pending Review request, then send it to the Safety Department or back to the requestor for correction."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the request type.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Safety - Site",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Safety - Admin",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image1.jpg",
+      "alt": "Step 1: OPEX, Stock, and Safety - Site or Safety - Admin in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Find a request with the status "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": " and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image2.jpg",
+      "alt": "Step 2: a Pending Review request number in the list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Review the request.",
+          "b": true
+        },
+        {
+          "t": " Check the details and the Request Items. If everything is correct, go to Step 4. If something is wrong, see "
+        },
+        {
+          "t": "Sending a Request Back for Correction",
+          "i": true
+        },
+        {
+          "t": " below."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image3.jpg",
+      "alt": "Step 3: request details and Request Items to review"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Send to Safety Department.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image4.jpg",
+      "alt": "Step 4: Send to Safety Department button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Confirm.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Send to Safety Department document?",
+          "i": true
+        },
+        {
+          "t": " window opens. Click "
+        },
+        {
+          "t": "Send to Safety Department",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image5.jpg",
+      "alt": "Step 5: confirming in the Send to Safety Department window"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the result.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "Send To Safety Department Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears at the top. The "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " stays "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ", and the button changes to "
+        },
+        {
+          "t": "Send for Approval",
+          "b": true
+        },
+        {
+          "t": ". The request now goes to the Request Reviewer, who sends it for approval."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image6.jpg",
+      "alt": "Step 6: confirmation message and the Send for Approval button"
+    },
+    {
+      "type": "h3",
+      "text": "Sending a Request Back for Correction",
+      "id": "sending-a-request-back-for-correction"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the request has errors the requestor needs to fix."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "C1. Click Send Back for Correction.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image7.jpg",
+      "alt": "C1: Send Back for Correction button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "C2. Enter the reason and submit.",
+          "b": true
+        },
+        {
+          "t": " The Send Back for Correction window opens. In "
+        },
+        {
+          "t": "Reason / remarks",
+          "b": true
+        },
+        {
+          "t": ", type why you are returning the request (C2a). The reason is posted to the request's comments. Then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " (C2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image8.jpg",
+      "alt": "C2a and C2b: Reason / remarks and the Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "C3. Check the status.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "Send Back For Correction Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears at the top. The request's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Correction",
+          "b": true
+        },
+        {
+          "t": ", and "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " is enabled so the requestor can fix it and submit it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image9.jpg",
+      "alt": "C3: Status is Correction and Edit Mode is enabled"
+    },
+    {
+      "type": "h2",
+      "text": "B. Other Features",
+      "id": "b-other-features"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These buttons are on every request's page, next to "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "B.1 Viewing the Request Form",
+      "id": "b-1-viewing-the-request-form"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click View Request Form.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image10.jpg",
+      "alt": "Step 1: View Request Form button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View, download or print the form.",
+          "b": true
+        },
+        {
+          "t": " The request form opens as a PDF in a new tab. To save a copy, click "
+        },
+        {
+          "t": "Download",
+          "b": true
+        },
+        {
+          "t": " (2a). To print it, click "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image11.jpg",
+      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer"
+    },
+    {
+      "type": "h3",
+      "text": "B.2 Viewing and Uploading Attachments",
+      "id": "b-2-viewing-and-uploading-attachments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Attachments icon",
+          "b": true
+        },
+        {
+          "t": " (paperclip)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image12.jpg",
+      "alt": "Step 1: Attachments icon"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View or upload files.",
+          "b": true
+        },
+        {
+          "t": " The Attachments panel opens and lists the files attached to the request. To add a file, click "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " and choose the file from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image13.jpg",
+      "alt": "Step 2: Upload files in the Attachments panel"
+    },
+    {
+      "type": "h3",
+      "text": "B.3 Viewing Activities and Adding Comments",
+      "id": "b-3-viewing-activities-and-adding-comments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Activities icon",
+          "b": true
+        },
+        {
+          "t": " (speech bubble)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the panel does not open, click near the edge of the icon."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image14.jpg",
+      "alt": "Step 1: Activities icon"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View the history or add a comment.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel lists everything done on the request, such as submitting, sending for approval or sending back for correction, with comments in between. To comment, type in the comment box (2a) and click "
+        },
+        {
+          "t": "Send",
+          "b": true
+        },
+        {
+          "t": " (2b). Use "
+        },
+        {
+          "t": "@",
+          "b": true
+        },
+        {
+          "t": " to mention someone. To answer a comment, click "
+        },
+        {
+          "t": "Reply",
+          "b": true
+        },
+        {
+          "t": " under it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/safety-reviewer-user-manual/image15.jpg",
+      "alt": "Steps 2a and 2b: comment box and Send button"
+    }
+  ]
+}

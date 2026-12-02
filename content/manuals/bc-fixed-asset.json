@@ -1,0 +1,1058 @@
+{
+  "slug": "bc-fixed-asset",
+  "group": "Finance (Business Central)",
+  "role": "Fixed Asset",
+  "title": "Business Central: Fixed Asset",
+  "description": "Acquire, depreciate and dispose of fixed assets.",
+  "source": "finance/BC - Fixed Asset.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "A. Create a Fixed Asset",
+      "id": "a-create-a-fixed-asset"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Fixed Asset Card",
+          "b": true
+        },
+        {
+          "t": " is used to create and maintain information about a company's fixed assets, such as equipment, vehicles, buildings, computers, and other long-term assets. Creating the Fixed Asset Card provides the basic information needed to track the asset throughout its lifecycle, including acquisition, depreciation, transfer, and disposal."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Fixed Assets",
+          "b": true
+        },
+        {
+          "t": " using the "
+        },
+        {
+          "t": "Tell Me",
+          "b": true
+        },
+        {
+          "t": " search."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "New",
+          "b": true
+        },
+        {
+          "t": " to create a new Fixed Asset Card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image2.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Enter the required asset information, including:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " – Enter the fixed asset number. If automatic numbering is configured, Business Central may populate this field automatically."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " – Enter a clear description of the asset."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Search Description",
+          "b": true
+        },
+        {
+          "t": " – Enter an alternative description if needed for searching."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "FA Class Code",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate fixed asset class, such as Equipment, Vehicle, Building, or Computer Equipment."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "FA Subclass Code",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate subclass for further asset classification."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "FA Location Code",
+          "b": true
+        },
+        {
+          "t": " – Select the location where the asset is physically located, if applicable."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Responsible Employee",
+          "b": true
+        },
+        {
+          "t": " – Assign the employee responsible for the asset, if applicable."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image3.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "On the Depreciation book tab, enter or verify the depreciation information, including:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "FA Posting Group",
+          "b": true
+        },
+        {
+          "t": " - ensure the asset is linked to the correct G/L accounts for acquisition cost, accumulated depreciation, depreciation expense, and disposal."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Depreciation Method",
+          "b": true
+        },
+        {
+          "t": " – Select the applicable depreciation method."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Depreciation Starting Date",
+          "b": true
+        },
+        {
+          "t": " – Enter the date depreciation should begin."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "No. of Depreciation Years",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Depreciation Ending Date",
+          "b": true
+        },
+        {
+          "t": " – Enter the applicable depreciation period."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image4.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Review all information entered on the Fixed Asset Card to ensure it is accurate."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "The Fixed Asset Card can now be used when recording the asset acquisition and subsequent depreciation transactions."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "B. Calculate the Depreciation",
+      "id": "b-calculate-the-depreciation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Calculate Depreciation",
+          "b": true
+        },
+        {
+          "t": " process is used to calculate depreciation for fixed assets based on the depreciation method, depreciation starting date, and other settings defined in the Fixed Asset Card and Depreciation Book. The calculated depreciation can then be reviewed and posted to the appropriate Fixed Asset and G/L accounts."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Calculate Depreciation",
+          "b": true
+        },
+        {
+          "t": " using "
+        },
+        {
+          "t": "Tell Me",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image5.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Calculate Depreciation",
+          "b": true
+        },
+        {
+          "t": " request page, enter the required information:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Depreciation Book",
+          "b": true
+        },
+        {
+          "t": " – select the depreciation book to use for the calculation."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "FA No.",
+          "b": true
+        },
+        {
+          "t": " – enter a specific Fixed Asset number or leave blank to calculate depreciation for multiple assets."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " – enter the date through which depreciation should be calculated."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " – enter or verify the document number, if applicable."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Use FA Posting Date",
+          "b": true
+        },
+        {
+          "t": " – select this option if the depreciation should use the Fixed Asset posting date based on the system setup."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image6.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Set any additional filters as needed, such as "
+        },
+        {
+          "t": "FA Class Code",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "FA Subclass Code",
+          "b": true
+        },
+        {
+          "t": ", or "
+        },
+        {
+          "t": "FA Location Code",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image7.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " to run the depreciation calculation."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image8.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Click Yes to open the created journal entry."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image9.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "On Fixed Asset G/L journal, verify the following information:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Fixed Asset No."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Depreciation Book"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Depreciation Amount"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Depreciation Method"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Depreciation G/L accounts"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Dimensions"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image10.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "If the calculated amounts are correct, proceed with posting the depreciation entries according to the company's process."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Click Post, to post the entries."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image11.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "9. Click "
+        },
+        {
+          "t": "Yes ",
+          "b": true
+        },
+        {
+          "t": "to confirm the posting."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image12.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "After posting, review the "
+        },
+        {
+          "t": "Fixed Asset Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "G/L Entries",
+          "b": true
+        },
+        {
+          "t": " to confirm that the depreciation was recorded correctly."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image13.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "C. To Enter Disposal of Asset",
+      "id": "c-to-enter-disposal-of-asset"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click \"Search\" and search Fixed Asset G/L Journal and click related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image14.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "In the Fixed Asset G/L Journal, enter the following details:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date:",
+          "b": true
+        },
+        {
+          "t": " Enter the posting date."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document No.:",
+          "b": true
+        },
+        {
+          "t": " Accept the default number generated by the system."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account Type:",
+          "b": true
+        },
+        {
+          "t": " Select "
+        },
+        {
+          "t": "Fixed Asset",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account No.:",
+          "b": true
+        },
+        {
+          "t": " Select the fixed asset to be written off or disposed of."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "FA Posting Type:",
+          "b": true
+        },
+        {
+          "t": " Select "
+        },
+        {
+          "t": "Disposal",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount:",
+          "b": true
+        },
+        {
+          "t": " Enter "
+        },
+        {
+          "t": "0",
+          "b": true
+        },
+        {
+          "t": " if the asset was not sold; if sold, enter the sale amount."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal. Account Type:",
+          "b": true
+        },
+        {
+          "t": " Select "
+        },
+        {
+          "t": "G/L Account",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal. Account No.:",
+          "b": true
+        },
+        {
+          "t": " Select the appropriate account to offset (contra) if the fixed asset was sold; leave blank if not applicable."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image15.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Navigate to Home > Post > Preview Posting to review the entries that will be posted to the G/L."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image16.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click Home> Post > Post, to Post Entry."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "D. To cancel FA ledger entries",
+      "id": "d-to-cancel-fa-ledger-entries"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click \"Search\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image17.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Type FA Ledger Entries and choose the related link"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image18.webp",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click the Entry you want to cancel"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image19.webp",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Click \"Cancel Entries...\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image20.webp",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Click \"OK\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image21.webp",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Click \"OK\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image22.webp",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Go to Fixed Asset G/L Journal to review entry created."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image23.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "8. Update the Bal. Account No. select the G/L entry where you want to post the cancellation."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image24.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "9. Click Post to post the cancellation entry."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-fixed-asset/image25.png",
+      "alt": ""
+    }
+  ]
+}

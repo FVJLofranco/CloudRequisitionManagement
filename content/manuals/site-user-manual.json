@@ -1,0 +1,321 @@
+{
+  "slug": "site-user-manual",
+  "group": "Requisition",
+  "role": "Site",
+  "title": "Site User Manual",
+  "description": "Site-level requisition workflows and receiving.",
+  "source": "Site User Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers the Site User role in the Purchase Requisition Portal: checking for incoming Packing Lists and receiving the items. It has two sections: A. checking for incoming Packing Lists, and B. receiving requested items."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Checking for Incoming Packing Lists",
+      "id": "a-checking-for-incoming-packing-lists"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A Packing List lists the items the Warehouse has dispatched to your location. Use either option below to find one."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "A.1 From the Dashboard",
+      "id": "a-1-from-the-dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Packing List.",
+          "b": true
+        },
+        {
+          "t": " On the Dashboard, the "
+        },
+        {
+          "t": "FOR RECEIVING",
+          "b": true
+        },
+        {
+          "t": " card shows the Packing Lists coming to your location. Click a Packing List to open it, then continue from A.2 Step 3."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/site-user-manual/image1.png",
+      "alt": "Step 1: a Packing List in the FOR RECEIVING card"
+    },
+    {
+      "type": "h3",
+      "text": "A.2 From Reports",
+      "id": "a-2-from-reports"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Packing List report.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "Reports",
+          "b": true
+        },
+        {
+          "t": ", then "
+        },
+        {
+          "t": "Packing list",
+          "b": true
+        },
+        {
+          "t": ". All Packing Lists are listed with their status."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Check the status and open the Packing List.",
+          "b": true
+        },
+        {
+          "t": " A status of "
+        },
+        {
+          "t": "Dispatched",
+          "b": true
+        },
+        {
+          "t": " means the items are on their way and can be received in the portal. Click the Packing List number under "
+        },
+        {
+          "t": "Packing No.",
+          "b": true
+        },
+        {
+          "t": " to open it."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Only receive the items in the portal after you have physically received them."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/site-user-manual/image2.png",
+      "alt": "Steps 1 and 2: Packing No. in the Packing List report"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Open the request.",
+          "b": true
+        },
+        {
+          "t": " The Packing List page shows its "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " and, under "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ", the items and the "
+        },
+        {
+          "t": "Request No.",
+          "b": true
+        },
+        {
+          "t": " they belong to. Click the "
+        },
+        {
+          "t": "Request No.",
+          "b": true
+        },
+        {
+          "t": " to open that request."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/site-user-manual/image3.png",
+      "alt": "Step 3: Status and Request No. on the Packing List page"
+    },
+    {
+      "type": "h2",
+      "text": "B. Receiving Requested Items",
+      "id": "b-receiving-requested-items"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after you have physically received the items. Start from the request page, which you open from the Packing List (see Section A, A.2 Step 3)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click Receive Requested Items.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/site-user-manual/image4.png",
+      "alt": "Step 1: Receive Requested Items button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Enter the Packing List No.",
+          "b": true
+        },
+        {
+          "t": " The Receive Requested Items window opens. Type the Packing List No. (for example, PL00000028) and click "
+        },
+        {
+          "t": "Enter",
+          "b": true
+        },
+        {
+          "t": ". The "
+        },
+        {
+          "t": "Qty To Receive",
+          "b": true
+        },
+        {
+          "t": " column fills in automatically."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Check the items and enter the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Tick the items you physically received. In "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": ", enter the quantity that actually arrived."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Enter the actual quantity, even if it is less than Qty To Receive. For example, if you requested 10 and Qty To Receive shows 10 but only 6 arrived, enter 6."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Receive [number] selected item(s).",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/site-user-manual/image5.png",
+      "alt": "Steps 2 to 4: Packing List No., Qty To Receive, Qty Received and the Receive button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", the "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": " column updates to the quantity you received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/site-user-manual/image6.png",
+      "alt": "Step 5: Qty Received updated under Request Items"
+    }
+  ]
+}

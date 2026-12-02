@@ -1,0 +1,288 @@
+{
+  "slug": "bc-consolidation",
+  "group": "Finance (Business Central)",
+  "role": "Consolidation",
+  "title": "Business Central: Consolidation",
+  "description": "Consolidate company financials in Business Central.",
+  "source": "finance/BC - Consolidation.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Test the data before you consolidate",
+      "id": "test-the-data-before-you-consolidate"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Before you consolidate, it's a good idea to test your data before you transfer it to the consolidated company. Business Central looks for differences in the information in the business units and the consolidated company."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Open the consolidated company."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": "  in the upper-right corner, enter "
+        },
+        {
+          "t": "Business Units",
+          "b": true
+        },
+        {
+          "t": ", and then choose the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image2.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Test the database, as follows:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "To test the database, choose "
+        },
+        {
+          "t": "Test Database",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image3.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "h2",
+      "text": "Run the consolidation",
+      "id": "run-the-consolidation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After you've tested the data, you can transfer it to the consolidated company. An assisted setup guide will help you through the process."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Sign in to the consolidated company."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": "  in the upper-right corner, enter "
+        },
+        {
+          "t": "Business Units",
+          "b": true
+        },
+        {
+          "t": ", and then choose the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image2.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Business Units",
+          "b": true
+        },
+        {
+          "t": " page, choose the "
+        },
+        {
+          "t": "Consolidate",
+          "b": true
+        },
+        {
+          "t": " action."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image4.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Fill in the required fields. The click Next"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image5.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Verify the business unit that you want to consolidate, then click Next"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image6.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Verify the exchange rate use for the consolidation. Click Configure currency to update the exchange rate."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image7.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Click Finish to run the consolidation."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image8.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "h2",
+      "text": "Use the Consolidation Trial Balance Report",
+      "id": "use-the-consolidation-trial-balance-report"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Consolidated Trial Balance",
+          "b": true
+        },
+        {
+          "t": " report can give you an overview of the overall financial health of your business. The report combines general ledger entries from each of your companies in a new company that you created for the consolidated data. The consolidated company is just a container for the consolidated data, and doesn't have any live business data. The companies that you include in the consolidated company become "
+        },
+        {
+          "t": "Business Units",
+          "b": true
+        },
+        {
+          "t": " in the report."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-consolidation/image9.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    }
+  ]
+}

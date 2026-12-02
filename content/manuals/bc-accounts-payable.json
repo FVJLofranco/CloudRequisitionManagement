@@ -1,0 +1,5298 @@
+{
+  "slug": "bc-accounts-payable",
+  "group": "Finance (Business Central)",
+  "role": "Accounts Payable",
+  "title": "Business Central: Accounts Payable",
+  "description": "Process purchase invoices and vendor liabilities.",
+  "source": "finance/BC - Accounts Payable.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "1. Create a Vendor",
+      "id": "1-create-a-vendor"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use the "
+        },
+        {
+          "t": "Vendor Card",
+          "b": true
+        },
+        {
+          "t": " to create a new vendor record in Business Central. A vendor record should be created before recording purchase transactions, invoices, or other payable-related activities."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Open your Business Central, then click "
+        },
+        {
+          "t": "Vendors",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 1. Vendors"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the Vendor list, click "
+        },
+        {
+          "t": "New",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image2.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 2. Vendor List",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Vendor Card",
+          "b": true
+        },
+        {
+          "t": ", fill in the required fields:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Name ",
+          "b": true
+        },
+        {
+          "t": "–"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "Name of the vendor"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Address, Country/Region Code, City, Province, Post Code ",
+          "b": true
+        },
+        {
+          "t": "– Fill in the address details of the customer"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Phone No., Email ",
+          "b": true
+        },
+        {
+          "t": "– Optional communication details"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image3.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 3. Vendor Card"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "On the Invoicing and Shipping Tab, fill in the following:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Gen. Bus. Posting Group",
+          "b": true
+        },
+        {
+          "t": " – Determines general ledger accounts for transactions."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vat Bus",
+          "b": true
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "Posting Group ",
+          "b": true
+        },
+        {
+          "t": "–"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "Specifies the vat classification on the vendor."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "WHT Business Posting Group ",
+          "b": true
+        },
+        {
+          "t": "- Specifies the wht classification on the vendor."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Posting Group",
+          "b": true
+        },
+        {
+          "t": " – Links customers to appropriate receivables accounts."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Currency Code",
+          "b": true
+        },
+        {
+          "t": " - Specifies the currency code that is inserted by default when you create purchase documents or journal lines for the vendor."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment Terms Code",
+          "b": true
+        },
+        {
+          "t": " – Defines due dates and discount periods for invoices."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment Method Code",
+          "b": true
+        },
+        {
+          "t": " - Identifies how payments are made (e.g., bank, cash)."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Location Code ",
+          "b": true
+        },
+        {
+          "t": "- Specifies the warehouse location where items from the vendor must be received by default."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image4.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 4. Vendor Card"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Complete all the required fields on the Vendor Card. Select a field to view a brief description or access additional details. All changes will be saved automatically."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image5.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 5. Vendor Card"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "2. Create and Post a Direct Expense (Utilities, etc.)",
+      "id": "2-create-and-post-a-direct-expense-utilities-etc"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use the "
+        },
+        {
+          "t": "Purchase Invoice",
+          "b": true
+        },
+        {
+          "t": " to record direct expenses such as "
+        },
+        {
+          "t": "utilities, rent, professional services, subscriptions, and other expenses",
+          "b": true
+        },
+        {
+          "t": " that are billed directly by a vendor."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for the "
+        },
+        {
+          "t": "Purchase invoice",
+          "b": true
+        },
+        {
+          "t": " and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image6.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 6. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the Purchase Invoice list page, click "
+        },
+        {
+          "t": "New.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image7.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 7. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the "
+        },
+        {
+          "t": "Vendor Name",
+          "b": true
+        },
+        {
+          "t": " to auto populate the Buy-from fields."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image8.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 8. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "In the General section, update the following field as necessary:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting date",
+          "b": true
+        },
+        {
+          "t": " – Specifies the date when the posting of the purchase document will be recorded."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Invoice Received Date",
+          "b": true
+        },
+        {
+          "t": " – Specifies the date when the related document was received."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document date ",
+          "b": true
+        },
+        {
+          "t": "– The date when the related document was created."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Due Date –",
+          "b": true
+        },
+        {
+          "t": " The invoice is due. The program calculates the date using the Payment Terms Code and Document Date fields."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Invoice No.",
+          "b": true
+        },
+        {
+          "t": " - Specifies the document number of the original document you received from the vendor."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image9.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 9. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "In the Lines section, enter each item, service, or G/L account being credited:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Type",
+          "b": true
+        },
+        {
+          "t": " – Choose Item, G/L Account, or Resource."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " – Select the item or account number."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " – Enter the quantity to be credited."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Unit Price Excl. VAT",
+          "b": true
+        },
+        {
+          "t": " – The system fills this automatically but can be adjusted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Add any necessary discounts or dimensions (Project Code, Site Code, Request type etc.)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image10.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 10. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Update Invoice, Shipping, and Payment Details."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review Invoice Details, such as currency and payment terms."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Verify Shipping and Payment information, ensuring the correct addresses and locations are used."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image11.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 11. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Attach a document to the Purchase Invoice."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "On the Factbox menu, click "
+        },
+        {
+          "t": "Attachment",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image12.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 12. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Click Document and select Upload Files."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image13.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 13. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Select the files that you want to upload."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image14.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 14. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Files have been uploaded and populated in the Attachment section"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image15.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 15. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Send the Purchase invoice for Approval"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Choose "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " >"
+        },
+        {
+          "t": " Send Approval Request",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image16.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 16. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Posting of Purchase Invoice."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Purchase invoice must be approved before posting and the status must be "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Choose Post, Post and Print, or Preview Posting depending on your workflow,"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image17.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 17. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to open the posted documents."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image18.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 18.  Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "After posting, the Purchase Invoice will be moved to the"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "Posted Purchase Invoice ",
+          "b": true,
+          "i": true
+        },
+        {
+          "t": "list. You can open the posted document from this list to review the details, verify the posting entries, or print a copy for reference."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "To print the APV, click "
+        },
+        {
+          "t": "Print/Send",
+          "b": true
+        },
+        {
+          "t": " then choose "
+        },
+        {
+          "t": "Print.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image19.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 19.  Posted Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3. Approve the Purchase Invoice thru Request Approval",
+      "id": "3-approve-the-purchase-invoice-thru-request-approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Purchase Invoices that require approval must be submitted through the "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " process before they can be posted. The approval workflow will route the invoice to the appropriate approver based on the configured approval rules and limits."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the Role center, click "
+        },
+        {
+          "t": "Requests to Approve",
+          "b": true
+        },
+        {
+          "t": ". To view the list of documents waiting for approval"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image20.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 20.  Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "In the Requests to Approve list page, select or highlight the document for review."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image21.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 21.  Request to Approve",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Open record",
+          "b": true
+        },
+        {
+          "t": " to view the documents."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image22.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 22.  Request to Approve",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "On the Purchase Invoice document review the details and attachments."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image23.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 23.  Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Once reviewed, click "
+        },
+        {
+          "t": "Approve ",
+          "b": true
+        },
+        {
+          "t": "and"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "select the appropriate actions."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": " – Approve the Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Reject",
+          "b": true
+        },
+        {
+          "t": " – Reject the Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Comments",
+          "b": true
+        },
+        {
+          "t": " – Enter any comments for the approval"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Delegate",
+          "b": true
+        },
+        {
+          "t": " - Delegate to the substitute approver"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image24.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 24.  Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4. Invoice the Purchase Order (3 Way Matching)",
+      "id": "4-invoice-the-purchase-order-3-way-matching"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this process when the goods or services have already been received through a "
+        },
+        {
+          "t": "Purchase Order",
+          "b": true
+        },
+        {
+          "t": " and the vendor invoice is ready to be recorded. The "
+        },
+        {
+          "t": "Get Receipt Lines",
+          "b": true
+        },
+        {
+          "t": " function allows users to bring the posted receipt details directly into the Purchase Invoice, supporting the "
+        },
+        {
+          "t": "3-way matching",
+          "b": true
+        },
+        {
+          "t": " process between the Purchase Order, Receipt, and Vendor Invoice."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for the "
+        },
+        {
+          "t": "Purchase invoice",
+          "b": true
+        },
+        {
+          "t": " and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image6.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 25. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the Purchase Invoice list page, click "
+        },
+        {
+          "t": "New.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image7.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 26. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the "
+        },
+        {
+          "t": "Vendor Name",
+          "b": true
+        },
+        {
+          "t": " to auto populate the Buy-from fields."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image25.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 27. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "In the General section, update the following field as necessary:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting date",
+          "b": true
+        },
+        {
+          "t": " – Specifies the date when the posting of the purchase document will be recorded."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Invoice Received Date",
+          "b": true
+        },
+        {
+          "t": " – Specifies the date when the related document was received."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document date ",
+          "b": true
+        },
+        {
+          "t": "– The date when the related document was created."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Due Date –",
+          "b": true
+        },
+        {
+          "t": " The invoice is due. The program calculates the date using the Payment Terms Code and Document Date fields."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Invoice No.",
+          "b": true
+        },
+        {
+          "t": " - Specifies the document number of the original document you received from the vendor."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image26.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 28. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "In the Line section, click "
+        },
+        {
+          "t": "Line",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Functions",
+          "b": true
+        },
+        {
+          "t": " then choose "
+        },
+        {
+          "t": "Get Receipt Lines",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image27.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 29. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "In the Get Receipt Lines page, select or highlight the items to be invoice based on the Vendor Invoice."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image28.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 30. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Line details will be auto populated based on the selected items in the Get receipts lines. Review the details and update if necessary."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Repeat step 6 if needed to add more lines based the PO receipts."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image29.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 31. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "On the factbox section, attach a document if necessary. Click Document then choose "
+        },
+        {
+          "t": "Upload Files",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image30.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 32. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Send the Purchase invoice for Approval"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Choose "
+        },
+        {
+          "t": "Request Approva",
+          "b": true
+        },
+        {
+          "t": "l > Send "
+        },
+        {
+          "t": "Approval Request",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image31.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 33. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Posting of Purchase Invoice."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Purchase invoice must be approved before posting and the status must be "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Choose Post, Post and Print, or Preview Posting depending on your workflow,"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image32.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 34. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to proceed with the posting."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image33.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 35. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "12.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to open the posted invoice."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image34.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 36. Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "13.",
+      "runs": [
+        {
+          "t": "After posting, the Purchase Invoice will be moved to the"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "Posted Purchase Invoice ",
+          "b": true,
+          "i": true
+        },
+        {
+          "t": "list. You can open the posted document from this list to review the details, verify the posting entries, or print a copy for reference."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "To print the APV click "
+        },
+        {
+          "t": "Print/Send",
+          "b": true
+        },
+        {
+          "t": " and choose "
+        },
+        {
+          "t": "Print",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image35.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 37. Posted Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5. Create and Post Expense CA/Petty Cash/ Revolving Fund Liquidation (Non-Vatable transactions)",
+      "id": "5-create-and-post-expense-ca-petty-cash-revolving-fund-liquidation-non-vatable-transactions"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Purchase Journal is used to record and liquidate employee-related expenses that are non-vatable transactions. This process applies to expenses paid through Cash Advances, Petty Cash, Credit Cards, and Debit Cards."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Purchase Journals",
+          "b": true
+        },
+        {
+          "t": " using the Business Central search bar, then select the corresponding link to open the Purchase Journal page."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image36.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 38. Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the Purchase Journal page, click the "
+        },
+        {
+          "t": "Assist/Edit List",
+          "b": true
+        },
+        {
+          "t": " button next to the "
+        },
+        {
+          "t": "Batch Name",
+          "b": true
+        },
+        {
+          "t": " field. Select the appropriate journal batch where the expense liquidation should be recorded."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image37.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 39. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Fill in the following mandatory fields:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " – Enter the date the transaction should be posted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document type",
+          "b": true
+        },
+        {
+          "t": " – Select "
+        },
+        {
+          "t": "Invoice",
+          "b": true
+        },
+        {
+          "t": " for the type of document"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " – The document number will be automatically populated based on the journal number series."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "External Document no.",
+          "b": true
+        },
+        {
+          "t": " – Enter the vendor invoice number or receipt no."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account Type",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate account type, such as "
+        },
+        {
+          "t": "G/L Account",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account No.",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate expense or G/L account for the transaction"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Gen. Posting type",
+          "b": true
+        },
+        {
+          "t": " – Select "
+        },
+        {
+          "t": "Purchase",
+          "b": true
+        },
+        {
+          "t": " for the type of posting"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " – Enter the amount of the expense to be liquidated."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal",
+          "b": true
+        },
+        {
+          "t": ". Account Type – Select "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        },
+        {
+          "t": " as the balancing account type."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal",
+          "b": true
+        },
+        {
+          "t": ". Account No. – Select the "
+        },
+        {
+          "t": "Vendor No.",
+          "b": true
+        },
+        {
+          "t": " assigned to the employee or person who is liquidating the expense. This ensures that the transaction is recorded against the appropriate vendor account."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image38.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 40. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Fill in the other fields as necessary. Choose a field to read a short description of the field or link to more information. Enter any other applicable information, such as "
+        },
+        {
+          "t": "Description, Dimensions, Vendor, Project/Job, or other required fields",
+          "b": true
+        },
+        {
+          "t": ", based on the transaction and company setup."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Since this is a non-vatable transaction, ensure that the transaction is recorded using the appropriate VAT posting setup so that no input VAT is calculated."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image39.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 41. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Repeat "
+        },
+        {
+          "t": "Steps 3 to 4",
+          "b": true
+        },
+        {
+          "t": " for the next invoice and continue entering the required transactions until the total amounts are fully accounted for and the journal is balanced."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image40.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 42. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Before submitting the journal for approval, verify the entries by running the "
+        },
+        {
+          "t": "Test Report",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Go to "
+        },
+        {
+          "t": "Actions → Functions → Test Report",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review the report carefully to ensure that the accounts, amounts, dimensions, and other information are correct."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image41.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 43. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Test Report",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image42.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 44. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Once the journal has been reviewed and the information is correct, submit the "
+        },
+        {
+          "t": "Purchase Journal for approval. ",
+          "b": true
+        },
+        {
+          "t": "Click"
+        },
+        {
+          "t": " Request Approval ",
+          "b": true
+        },
+        {
+          "t": ">"
+        },
+        {
+          "t": " Send Approval request ",
+          "b": true
+        },
+        {
+          "t": ">"
+        },
+        {
+          "t": " Journal Batch",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image43.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 45. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "After the journal has been approved, review the posting entries before posting the transaction."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Go to "
+        },
+        {
+          "t": "Post → Preview Posting",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image44.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 46. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review the expected "
+        },
+        {
+          "t": "G/L entries and other related ledger entries",
+          "b": true
+        },
+        {
+          "t": " to confirm that the transaction will be posted correctly."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image45.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 47. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Once the posting preview has been reviewed and confirmed, go to "
+        },
+        {
+          "t": "Post → Post",
+          "b": true
+        },
+        {
+          "t": " to post the Purchase Journal."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image46.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 48. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": ", to proceed with the posting."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image47.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "After posting, the expense liquidation will be deleted in the Purchase Journal line and be recorded in General Ledger Entries and the corresponding accounting entries will be created."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image48.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 49. General Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "6. Create and Post Expense CA/Petty Cash/ Revolving Fund  (Vatable transactions)",
+      "id": "6-create-and-post-expense-ca-petty-cash-revolving-fund-vatable-transactions"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Purchase Journal is used to record and liquidate employee-related expenses that are vatable transactions. This process applies to expenses paid through Cash Advances, Petty Cash, Credit Cards, and Debit Cards."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Purchase Journals",
+          "b": true
+        },
+        {
+          "t": " using the Business Central search bar, then select the corresponding link to open the Purchase Journal page."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image36.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 50. Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the Purchase Journal page, click the "
+        },
+        {
+          "t": "Assist/Edit List",
+          "b": true
+        },
+        {
+          "t": " button next to the "
+        },
+        {
+          "t": "Batch Name",
+          "b": true
+        },
+        {
+          "t": " field. Select the appropriate journal batch where the expense liquidation should be recorded."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 51. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image37.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Fill in the following mandatory fields:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " – Enter the date the transaction should be posted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document type",
+          "b": true
+        },
+        {
+          "t": " – Select "
+        },
+        {
+          "t": "Invoice",
+          "b": true
+        },
+        {
+          "t": " for the type of document"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " – The document number will be automatically populated based on the journal number series."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "External Document no.",
+          "b": true
+        },
+        {
+          "t": " – Enter the vendor invoice number or receipt no."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account Type",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate account type, such as "
+        },
+        {
+          "t": "G/L Account or Vendor",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account No.",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate expense or G/L account for the transaction"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Gen. Posting type",
+          "b": true
+        },
+        {
+          "t": " – Select "
+        },
+        {
+          "t": "Purchase",
+          "b": true
+        },
+        {
+          "t": " for the type of posting"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "VAT Bus",
+          "b": true
+        },
+        {
+          "t": ". Posting Group – Select the appropriate value."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "VAT Prod",
+          "b": true
+        },
+        {
+          "t": ". Posting Group – Select the appropriate Vat transaction type."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " – Enter the amount of the expense to be liquidated."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal",
+          "b": true
+        },
+        {
+          "t": ". Account Type – Select "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        },
+        {
+          "t": " as the balancing account type."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal",
+          "b": true
+        },
+        {
+          "t": ". Account No. – Select the "
+        },
+        {
+          "t": "Vendor No.",
+          "b": true
+        },
+        {
+          "t": " assigned to the supplier to record the VAT details. This ensures that the transaction is recorded against the appropriate vendor account."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image49.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 52. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Fill in the other fields as necessary. Choose a field to read a short description of the field or link to more information. Enter any other applicable information, such as "
+        },
+        {
+          "t": "Description, Dimensions, Vendor, Project/Job, or other required fields",
+          "b": true
+        },
+        {
+          "t": ", based on the transaction and company setup."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Since this is a vatable transaction, ensure that the transaction is recorded using the appropriate VAT posting setup so that input VAT is calculated."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "VAT Bus",
+          "b": true
+        },
+        {
+          "t": ". Posting Group – Select the appropriate value."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "VAT Prod",
+          "b": true
+        },
+        {
+          "t": ". Posting Group – Select the appropriate Vat transaction type."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image50.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 53. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Create a reversal entry from Vatable supplier going to Employee Vendor account. Enter the following details"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " – Enter the date the transaction should be posted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document type",
+          "b": true
+        },
+        {
+          "t": " – Select "
+        },
+        {
+          "t": "Blank",
+          "b": true
+        },
+        {
+          "t": " for the type of document"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " – The document number will be automatically populated based on the journal number series."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "External Document no.",
+          "b": true
+        },
+        {
+          "t": " – Enter any references no. if applicable"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account Type",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate account type, such as "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account No.",
+          "b": true
+        },
+        {
+          "t": " – Select the vatable vendor or the employee vendor"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "VAT Bus",
+          "b": true
+        },
+        {
+          "t": ". Posting Group – Select the appropriate value."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "VAT Prod",
+          "b": true
+        },
+        {
+          "t": ". Posting Group – Select NONVAT"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " – Enter the amount of the expense to be liquidated."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Repeat "
+        },
+        {
+          "t": "same steps",
+          "b": true
+        },
+        {
+          "t": " for the next line and continue entering the required transactions until the total amounts are fully accounted for and the journal is balanced."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image51.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 54. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Before submitting the journal for approval, verify the entries by running the "
+        },
+        {
+          "t": "Test Report",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Go to "
+        },
+        {
+          "t": "Actions → Functions → Test Report",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review the report carefully to ensure that the accounts, amounts, dimensions, and other information are correct."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image52.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 55. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Test Report",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image53.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 56. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Once the journal has been reviewed and the information is correct, submit the "
+        },
+        {
+          "t": "Purchase Journal for approval. ",
+          "b": true
+        },
+        {
+          "t": "Click"
+        },
+        {
+          "t": " Request Approval ",
+          "b": true
+        },
+        {
+          "t": ">"
+        },
+        {
+          "t": " Send Approval request ",
+          "b": true
+        },
+        {
+          "t": ">"
+        },
+        {
+          "t": " Journal Batch",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image54.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 57. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "After the journal has been approved, review the posting entries before posting the transaction."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Go to "
+        },
+        {
+          "t": "Post → Preview Posting",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image55.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 58. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Review the expected "
+        },
+        {
+          "t": "G/L entries and other related ledger entries",
+          "b": true
+        },
+        {
+          "t": " to confirm that the transaction will be posted correctly."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image56.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 59. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Once the posting preview has been reviewed and confirmed, go to "
+        },
+        {
+          "t": "Post → Post",
+          "b": true
+        },
+        {
+          "t": " to post the Purchase Journal."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image57.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 60. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": ", to proceed with the posting."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image47.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 61. Purchase Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "After posting, the expense liquidation will be deleted in the Purchase Journal line and be recorded in General Ledger Entries and the corresponding accounting entries will be created."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image58.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 62. General Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "7. Cancel a Posted Purchase Invoice",
+      "id": "7-cancel-a-posted-purchase-invoice"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this process when a posted Purchase Invoice needs to be cancelled or reversed due to an incorrect entry, duplicate invoice, or other posting error."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for"
+        },
+        {
+          "t": " Posted Purchase Invoices ",
+          "b": true
+        },
+        {
+          "t": "using the Business Central search bar, then select the corresponding link to open the Posted Purchase Invoice page."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image59.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 63. Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the Posted Purchase Invoice page, open the posted invoice that needs to be cancelled."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image60.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 64. Posted Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Review the invoice details and confirm that you have selected the correct document."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image61.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 65. Posted Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "From the posted invoice, select "
+        },
+        {
+          "t": "Correct",
+          "b": true
+        },
+        {
+          "t": " and then click "
+        },
+        {
+          "t": "Cancel",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image62.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 66. Posted Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Business Central will automatically create and post a "
+        },
+        {
+          "t": "Purchase Credit Memo",
+          "b": true
+        },
+        {
+          "t": " to reverse the original invoice. Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to proceed with the reversal or cancellation."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image63.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 67. Posted Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Cancelling a posted Purchase Invoice does not delete the original invoice. The original invoice and the corresponding credit memo remain in Business Central, providing a complete audit trail of the transaction and its reversal."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Click Yes, to review the Posted Credit memo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image64.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 68. Posted Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Review the posted credit memo to confirm that the amounts and entries have been reversed correctly."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image65.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 69. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "To view the reverse entries, Click "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " then "
+        },
+        {
+          "t": "Find Entries",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image66.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 70. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "The cancellation will reverse the applicable entries, including the following: Click Show Related entries to view the details"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "General Ledger entries",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Ledger entries",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Item Ledger entries",
+          "b": true
+        },
+        {
+          "t": ", if applicable"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Value Entries",
+          "b": true
+        },
+        {
+          "t": ", if applicable"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image67.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 71. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "8. Create Purchase Credit memo from the posted Purchase invoice",
+      "id": "8-create-purchase-credit-memo-from-the-posted-purchase-invoice"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this process when a "
+        },
+        {
+          "t": "posted Purchase Invoice needs to be credited or partially reversed",
+          "b": true
+        },
+        {
+          "t": ", while keeping the original invoice posted in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for"
+        },
+        {
+          "t": " Posted Purchase Invoices ",
+          "b": true
+        },
+        {
+          "t": "using the Business Central search bar, then select the corresponding link to open the Posted Purchase Invoice page."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image59.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 72. Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Posted Purchase Invoices",
+          "b": true
+        },
+        {
+          "t": " and open the posted Purchase Invoice that needs to be credited."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image60.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 73. Posted Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Review the invoice details and confirm that you have selected the correct invoice."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image68.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 74. Posted Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "From the posted Purchase Invoice, select "
+        },
+        {
+          "t": "Correct",
+          "b": true
+        },
+        {
+          "t": " and choose "
+        },
+        {
+          "t": "Create Corrective Credit Memo",
+          "b": true
+        },
+        {
+          "t": " or the applicable credit memo option."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image69.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 75. Posted Purchase Invoice",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Business Central will create a "
+        },
+        {
+          "t": "Purchase Credit Memo",
+          "b": true
+        },
+        {
+          "t": " using the information from the original posted invoice."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image70.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 75. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Review and update the credit memo as required, including:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document Date",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Invoice No.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Quantity",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Unit Cost",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "G/L Account or Item",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Dimensions",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image70.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 76. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "If the credit memo is only for a "
+        },
+        {
+          "t": "partial amount or specific invoice lines",
+          "b": true
+        },
+        {
+          "t": ", remove the lines that should not be credited and adjust the quantity or amount accordingly."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image71.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 77. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Review the credit memo to ensure that the amounts and accounts are correct."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "If approval is required, select "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " and wait for the designated approver to approve the credit memo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image72.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 78. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Once approved, click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " to post the Purchase Credit Memo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image73.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 79. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": ", to proceed with the posting."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image74.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 80. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "12.",
+      "runs": [
+        {
+          "t": "Click Yes, to view the posted credit memo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image75.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 81. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Creating a Purchase Credit Memo from a posted invoice maintains the audit trail between the original invoice and the credit transaction. Use a credit memo when the invoice should remain posted and only all or part of the original transaction needs to be credited."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "13.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Find Entries",
+          "b": true
+        },
+        {
+          "t": ", to view the related reverse entries."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image76.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 82. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "14.",
+      "runs": [
+        {
+          "t": "After posting, verify the resulting "
+        },
+        {
+          "t": "Vendor Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "General Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " to confirm that the credit was recorded correctly."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image77.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 83. Posted Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "9. Create Purchase Credit Memo Manually",
+      "id": "9-create-purchase-credit-memo-manually"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this process when a Purchase Credit Memo needs to be created manually and is not directly linked to an existing posted Purchase Invoice."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Purchase Credit Memos",
+          "b": true
+        },
+        {
+          "t": " and open the "
+        },
+        {
+          "t": "Purchase Credit Memos",
+          "b": true
+        },
+        {
+          "t": " page."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image78.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 84. Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "New",
+          "b": true
+        },
+        {
+          "t": " to create a new Purchase Credit Memo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image79.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 85. Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the appropriate "
+        },
+        {
+          "t": "Vendor No.",
+          "b": true
+        },
+        {
+          "t": " The vendor information will be populated based on the Vendor Card setup."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 86. Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image80.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Enter the required document information, including:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " – Enter the date when the credit memo should be posted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document Date",
+          "b": true
+        },
+        {
+          "t": " – Enter the date of the credit transaction."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Credit Memo No.",
+          "b": true
+        },
+        {
+          "t": " – Enter the vendor's credit memo or reference number."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Due Date",
+          "b": true
+        },
+        {
+          "t": ", if applicable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 87. Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image81.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " section, enter the details of the transaction being credited:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Type",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate type, such as "
+        },
+        {
+          "t": "G/L Account",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Item",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " – Select the appropriate G/L Account or Item."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " – Enter or update the description of the transaction."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " – Enter the quantity being credited, if applicable."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Direct Unit Cost Excl. VAT",
+          "b": true
+        },
+        {
+          "t": " – Enter the applicable credit amount."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Dimensions",
+          "b": true
+        },
+        {
+          "t": " – Enter the required dimensions, such as Department, Cost Center, or Project."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 88. Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image82.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Review the credit memo to ensure that the "
+        },
+        {
+          "t": "vendor, accounts, amounts, dimensions, and posting information",
+          "b": true
+        },
+        {
+          "t": " are correct."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "If approval is required, select "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " and wait for the designated approver to approve the credit memo."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 89. Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image83.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Once approved, click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " to post the Purchase Credit Memo."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 90. Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image84.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to confirm the posting"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 91. Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image85.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "To view the posted purchase credit memo, click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 92. Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image86.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "On the Posted Purchase credit memo, click "
+        },
+        {
+          "t": "Find entries",
+          "b": true
+        },
+        {
+          "t": " to verify the "
+        },
+        {
+          "t": "Vendor Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "General Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " to ensure that the credit has been recorded correctly."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 93. Posted Purchase Credit Memo",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image87.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "10. Print Aged Accounts Payable Report",
+      "id": "10-print-aged-accounts-payable-report"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Aged Accounts Payable Report",
+          "b": true
+        },
+        {
+          "t": " provides a summary of outstanding vendor balances based on the age of the payable. It helps users monitor unpaid invoices, identify overdue amounts, and manage vendor payments."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Aged Accounts Payable",
+          "b": true
+        },
+        {
+          "t": " using the "
+        },
+        {
+          "t": "Tell Me",
+          "b": true
+        },
+        {
+          "t": " search."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 94. Role center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image88.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Open the "
+        },
+        {
+          "t": "Aged Accounts Payable",
+          "b": true
+        },
+        {
+          "t": " report."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Enter the required report filters, such as:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Aged As Of",
+          "b": true
+        },
+        {
+          "t": " – enter the date as of which the outstanding balances should be calculated."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Aging by",
+          "b": true
+        },
+        {
+          "t": " – select the date to use for aging, such as Due Date or Posting Date."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor No.",
+          "b": true
+        },
+        {
+          "t": " – enter a specific vendor or leave blank to include all vendors."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Posting Group",
+          "b": true
+        },
+        {
+          "t": " – filter the report by vendor posting group, if required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 95. Aged Accounts Payable",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image89.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Download",
+          "b": true
+        },
+        {
+          "t": " to download the file."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Use the report to identify overdue vendor invoices and support accounts payable payment planning."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "11.  Review Vendor Transaction History",
+      "id": "11-review-vendor-transaction-history"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Vendor Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " page allows users to review the complete transaction history of a vendor, including invoices, payments, credit memos, and other posted transactions. This helps users monitor outstanding balances, verify vendor transactions, and investigate account activity."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Vendors",
+          "b": true
+        },
+        {
+          "t": " using the "
+        },
+        {
+          "t": "Tell Me",
+          "b": true
+        },
+        {
+          "t": " search."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 96. Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image90.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Open the "
+        },
+        {
+          "t": "Vendor Card",
+          "b": true
+        },
+        {
+          "t": " for the vendor you want to review."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 97. Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image91.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " to open the vendor's transaction history."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 98. Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image92.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Review the available transactions, including:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document Type",
+          "b": true
+        },
+        {
+          "t": " – Invoice, Payment, Credit Memo, etc."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " – Posted document reference."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " – Date the transaction was posted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Due Date",
+          "b": true
+        },
+        {
+          "t": " – Payment due date, where applicable."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " – Original transaction amount."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Remaining Amount",
+          "b": true
+        },
+        {
+          "t": " – Outstanding amount, if applicable."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": " – Indicates whether the transaction remains outstanding."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 99. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image93.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Select a specific "
+        },
+        {
+          "t": "Vendor Ledger Entry",
+          "b": true
+        },
+        {
+          "t": " to view additional details."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Use "
+        },
+        {
+          "t": "Navigate",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Find Entries",
+          "b": true
+        },
+        {
+          "t": " to trace the related G/L entries, detailed vendor ledger entries, and other posted transactions, when applicable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 100. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image94.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Review the transaction details to verify vendor balances, payments, credit memos, and outstanding invoices."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "If required, use "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Share/Export",
+          "b": true
+        },
+        {
+          "t": " to save the transaction information for reconciliation or audit purposes."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 101. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-accounts-payable/image95.png",
+      "alt": ""
+    }
+  ]
+}

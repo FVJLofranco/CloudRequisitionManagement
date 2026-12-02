@@ -1,0 +1,1792 @@
+{
+  "slug": "purchasing-user-manual",
+  "group": "Requisition",
+  "role": "Purchasing",
+  "title": "Purchasing User Manual",
+  "description": "Process approved requisitions, source items and manage purchase orders.",
+  "source": "Purchasing User Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers the Purchasing role in the Purchase Requisition Portal: turning approved request lines into quotations and purchase orders. It has sections for A. creating and processing a Purchase Quote Worksheet, B. creating and processing a Request for Quotation, C. sending the worksheet for approval, and D. processing a purchase order."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks or fields, they are labeled in order (for example, 3a, 3b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Creating and Processing a Purchase Quote Worksheet",
+      "id": "a-creating-and-processing-a-purchase-quote-worksheet"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after a request is sent to Purchasing. A worksheet groups request lines of one batch type, so you can request quotations and send them for approval."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Purchase Quote Worksheet.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A1.jpg",
+      "alt": "Step 1: Purchase Quote Worksheet in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click +New.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A2.jpg",
+      "alt": "Step 2: +New button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Fill in the General FastTab.",
+          "b": true
+        },
+        {
+          "t": " In "
+        },
+        {
+          "t": "Batch Type",
+          "b": true
+        },
+        {
+          "t": ", select the type of request lines this worksheet is for, for example "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (3a). In "
+        },
+        {
+          "t": "Approver",
+          "b": true
+        },
+        {
+          "t": ", select the approver, for example "
+        },
+        {
+          "t": "Operations",
+          "b": true
+        },
+        {
+          "t": " (3b). In "
+        },
+        {
+          "t": "Warehouse Location",
+          "b": true
+        },
+        {
+          "t": ", select the warehouse, for example "
+        },
+        {
+          "t": "SPL",
+          "b": true
+        },
+        {
+          "t": " (3c). In "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": ", type a short description of the worksheet (3d)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note",
+          "b": true
+        },
+        {
+          "t": ": Warehouse Location is only enabled when selecting batch type "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": ", any other types have it disabled"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A3_batch.jpg",
+      "alt": "Step 3a: Batch Type options"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A3.jpg",
+      "alt": "Steps 3a to 3d: Batch Type, Approver, Warehouse Location and Description filled in"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " The batch type decides which request lines you can add later."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Get Request Lines.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Get Request Lines",
+          "b": true
+        },
+        {
+          "t": ". The Get Request Lines window opens and lists the request lines that match the worksheet's batch type."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A4.jpg",
+      "alt": "Step 4: Get Request Lines on the Lines tab"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Select the request lines.",
+          "b": true
+        },
+        {
+          "t": " Click a line to select it. To select several lines, Ctrl+click each one, or click the "
+        },
+        {
+          "t": "⋮",
+          "b": true
+        },
+        {
+          "t": " next to a line (5a), click "
+        },
+        {
+          "t": "Select More",
+          "b": true
+        },
+        {
+          "t": " (5b), then tick the lines you need (5c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A5_menu.jpg",
+      "alt": "Steps 5a and 5b: the ⋮ menu and Select More"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A5_sel.jpg",
+      "alt": "Step 5c: ticking the request lines"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Enter the Qty to Process.",
+          "b": true
+        },
+        {
+          "t": " Scroll the horizontal bar to the right until you see "
+        },
+        {
+          "t": "Qty to Process",
+          "b": true
+        },
+        {
+          "t": ". For each selected line, type the quantity you want to purchase. You can enter the full requested quantity or only part of it, but not more than the requested quantity."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Editing a quantity can clear the line ticks. Before clicking OK, check that every line you need is still ticked. If not, Ctrl+click to select it again."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click OK.",
+          "b": true
+        },
+        {
+          "t": " The selected lines appear on the worksheet's "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A6.jpg",
+      "alt": "Steps 6 and 7: Qty to Process and the OK button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/A7_result.jpg",
+      "alt": "Step 7: the request lines added to the worksheet"
+    },
+    {
+      "type": "h2",
+      "text": "B. Creating and Processing Request for Quotation",
+      "id": "b-creating-and-processing-request-for-quotation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the request lines are on the worksheet. A Request for Quotation (RFQ) asks one vendor to quote on the worksheet's lines."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click Create Request for Quotation.",
+          "b": true
+        },
+        {
+          "t": " On the Purchase Quote Worksheet, click "
+        },
+        {
+          "t": "Create Request for Quotation",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B1.jpg",
+      "alt": "Step 1: Create Request for Quotation button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click Yes.",
+          "b": true
+        },
+        {
+          "t": " A message asks if you want to create a new Request for Quotation for the worksheet. Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": ". The new RFQ opens, numbered after the worksheet (for example, PB-000148 · 1)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B2.jpg",
+      "alt": "Step 2: Yes on the confirmation message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Choose the vendor.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        },
+        {
+          "t": " FastTab, click the "
+        },
+        {
+          "t": "Vendor No.",
+          "b": true
+        },
+        {
+          "t": " dropdown (3a) and select the vendor (3b). The vendor's name and details fill in."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the fields cannot be edited, click the "
+        },
+        {
+          "t": "Edit",
+          "b": true
+        },
+        {
+          "t": " (pencil) icon at the top of the page first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B3.jpg",
+      "alt": "Steps 3a and 3b: Vendor No. dropdown and selecting the vendor"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B3r.jpg",
+      "alt": "Step 3: Vendor No. and Vendor Name filled in"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Get Batch Lines.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Get Batch Lines",
+          "b": true
+        },
+        {
+          "t": ". The window lists the lines on the worksheet."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B4.jpg",
+      "alt": "Step 4: Get Batch Lines on the Lines tab"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Select the lines and click OK.",
+          "b": true
+        },
+        {
+          "t": " Select the lines to include in this RFQ (5a). Ctrl+click to select several. Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (5b). The lines appear on the RFQ's "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B5.jpg",
+      "alt": "Steps 5a and 5b: selecting the batch lines and the OK button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B5r.jpg",
+      "alt": "Step 5: the batch lines added to the RFQ"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Print the RFQ.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Print/Send",
+          "b": true
+        },
+        {
+          "t": " (6a), then "
+        },
+        {
+          "t": "Print...",
+          "b": true
+        },
+        {
+          "t": " (6b)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If "
+        },
+        {
+          "t": "Vendor E-mail",
+          "b": true
+        },
+        {
+          "t": " on the Vendor FastTab is filled in, you can click "
+        },
+        {
+          "t": "Send by Email...",
+          "b": true
+        },
+        {
+          "t": " instead to email the RFQ to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B6.jpg",
+      "alt": "Steps 6a and 6b: Print/Send, Print... and Send by Email..."
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click Preview & Close.",
+          "b": true
+        },
+        {
+          "t": " The Request For Quotation window opens with the worksheet and RFQ numbers already filled in. Click "
+        },
+        {
+          "t": "Preview & Close",
+          "b": true
+        },
+        {
+          "t": " to view the RFQ. From the preview, you can print or download it to send to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B7.jpg",
+      "alt": "Step 7: Preview & Close button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B7r.jpg",
+      "alt": "The Request for Quotation preview"
+    },
+    {
+      "type": "h3",
+      "text": "Adding Other Charges (Optional)",
+      "id": "adding-other-charges-optional"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the vendor's quotation includes extra costs, such as a freight fee for shipped items. Skip to the next part if there are no other charges."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Click Add Other Charge.",
+          "b": true
+        },
+        {
+          "t": " On the RFQ's "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Add Other Charge",
+          "b": true
+        },
+        {
+          "t": ". The Add Other Charge window opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B8.jpg",
+      "alt": "Step 8: Add Other Charge on the Lines tab"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Choose the G/L account.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "G/L Account No.",
+          "b": true
+        },
+        {
+          "t": " dropdown or type the account number (9a), then select the account (9b), for example "
+        },
+        {
+          "t": "5-125-201 Freight and delivery",
+          "b": true
+        },
+        {
+          "t": ". The "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " fills in automatically."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If you are not sure which G/L account to use, contact the Finance department or the person who handles your finances."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B9.jpg",
+      "alt": "Steps 9a and 9b: G/L Account No. and selecting the account"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10. Enter the amount.",
+          "b": true
+        },
+        {
+          "t": " In "
+        },
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": ", type the charge from the vendor's quotation."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Fill in the Dimensions.",
+          "b": true
+        },
+        {
+          "t": " Use the same values as the requested items: "
+        },
+        {
+          "t": "Site Code",
+          "b": true
+        },
+        {
+          "t": " (11a), "
+        },
+        {
+          "t": "Project Code",
+          "b": true
+        },
+        {
+          "t": " (11b) and "
+        },
+        {
+          "t": "Asset id Code",
+          "b": true
+        },
+        {
+          "t": " (11c). For example, "
+        },
+        {
+          "t": "DDP",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "OGPI-HYDRO BOREFIELD",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "D-101",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Click OK.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B10.jpg",
+      "alt": "Steps 10 to 12: Amount, the Dimensions and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If you are not sure which project or asset the charge belongs to, select "
+        },
+        {
+          "t": "ALL PROJECTS",
+          "b": true
+        },
+        {
+          "t": " in Project Code and "
+        },
+        {
+          "t": "ALL ASSETS",
+          "b": true
+        },
+        {
+          "t": " in Asset id Code."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B11all.jpg",
+      "alt": "ALL PROJECTS in the Project Code list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A "
+        },
+        {
+          "t": "G/L Account",
+          "b": true
+        },
+        {
+          "t": " line for the charge appears on the RFQ's "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B12r.jpg",
+      "alt": "The G/L Account line for the other charge on the Lines tab"
+    },
+    {
+      "type": "h3",
+      "text": "Entering the Vendor's Quotation",
+      "id": "entering-the-vendor-s-quotation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the vendor sends back their quotation. Fill in the details on the RFQ's "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 13. (Optional) Enter Description 2.",
+          "b": true
+        },
+        {
+          "t": " To see more columns, click the expand icon on the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab (13a). In "
+        },
+        {
+          "t": "Description 2",
+          "b": true
+        },
+        {
+          "t": ", type an alternate description or name for the line (13b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B13a.jpg",
+      "alt": "Step 13a: the expand icon on the Lines tab"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B13b.jpg",
+      "alt": "Step 13b: Description 2 on the line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 14. (Optional) Select the Manufacturer Part No.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Manufacturer Part No.",
+          "b": true
+        },
+        {
+          "t": " dropdown on the line (14a). The part numbers saved for the item are listed. Select the one the vendor or manufacturer asked for (14b). If it is not listed, see "
+        },
+        {
+          "t": "Adding a New Part Number",
+          "i": true
+        },
+        {
+          "t": " below."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B14.jpg",
+      "alt": "Steps 14a and 14b: Manufacturer Part No. and the saved part numbers"
+    },
+    {
+      "type": "h4",
+      "text": "Adding a New Part Number",
+      "id": "adding-a-new-part-number"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "P1. Click +New.",
+          "b": true
+        },
+        {
+          "t": " In the Manufacturer Part No. dropdown, click "
+        },
+        {
+          "t": "+New",
+          "b": true
+        },
+        {
+          "t": " (see the screenshot above). The Select - Item Reference List window opens with a new line."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "P2. Enter the Reference No.",
+          "b": true
+        },
+        {
+          "t": " Type the part number."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "P3. Select the Unit of Measure.",
+          "b": true
+        },
+        {
+          "t": " Select the item's unit of measure, for example "
+        },
+        {
+          "t": "PCS",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "P4. Click OK.",
+          "b": true
+        },
+        {
+          "t": " The new part number fills in the line's "
+        },
+        {
+          "t": "Manufacturer Part No.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/BP.jpg",
+      "alt": "Steps P2 to P4: Reference No., Unit of Measure and the OK button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/BPr.jpg",
+      "alt": "Description 2 and the new Manufacturer Part No. on the line"
+    },
+    {
+      "type": "h4",
+      "text": "Entering the Quoted Details",
+      "id": "entering-the-quoted-details"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Fill in these columns on each line, using the vendor's quotation."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 15. Select the Vendor Unit of Measure.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Vendor Unit of Measure",
+          "b": true
+        },
+        {
+          "t": " dropdown on the line (15a) and select the unit the vendor quoted in, for example "
+        },
+        {
+          "t": "PCS",
+          "b": true
+        },
+        {
+          "t": " (15b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B15.jpg",
+      "alt": "Steps 15a and 15b: Vendor Unit of Measure and selecting the unit"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 16. Enter the Vendor Quantity.",
+          "b": true
+        },
+        {
+          "t": " Type the quantity the vendor quoted."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 17. Enter the Vendor Unit Cost.",
+          "b": true
+        },
+        {
+          "t": " Type the vendor's price per unit."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 18. Enter the Expected Receipt Date.",
+          "b": true
+        },
+        {
+          "t": " Type or pick the date the vendor expects to deliver."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Expected Receipt Date",
+          "b": true
+        },
+        {
+          "t": " is required on every line, including an other-charge line."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 19. (Optional) Select the Freight Type.",
+          "b": true
+        },
+        {
+          "t": " Select how the item will be shipped: "
+        },
+        {
+          "t": "Air Freight",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Sea Freight",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B16.jpg",
+      "alt": "Steps 16 to 19: Vendor Quantity, Vendor Unit Cost, Expected Receipt Date and Freight Type"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Repeat Steps 15 to 19 for each line."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B19r.jpg",
+      "alt": "The quoted details filled in on every line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 20. (Optional) Turn on Prices Including VAT.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Invoice Details",
+          "b": true
+        },
+        {
+          "t": " FastTab, turn on "
+        },
+        {
+          "t": "Prices Including VAT",
+          "b": true
+        },
+        {
+          "t": " when the vendor's quoted prices already include the 12% VAT. The "
+        },
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "VAT Amount",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Amount Including VAT",
+          "b": true
+        },
+        {
+          "t": " update."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B20a.jpg",
+      "alt": "Step 20: Prices Including VAT turned off, with the totals before the change"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "For example, with the toggle off, the vendor unit costs are treated as prices before VAT: Amount 7,600.00 + VAT 912.00 = Amount Including VAT 8,512.00. With the toggle on, the same unit costs are treated as prices with VAT: Amount 6,785.72 + VAT 814.28 = Amount Including VAT 7,600.00."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B20b.jpg",
+      "alt": "Prices Including VAT turned on, with the updated line amounts and totals"
+    },
+    {
+      "type": "h3",
+      "text": "Recording the Received Quote",
+      "id": "recording-the-received-quote"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 21. Click Received Quote.",
+          "b": true
+        },
+        {
+          "t": " When all the quoted details are filled in, click "
+        },
+        {
+          "t": "Received Quote",
+          "b": true
+        },
+        {
+          "t": " at the top of the RFQ."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B21.jpg",
+      "alt": "Step 21: Received Quote button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 22. Click OK.",
+          "b": true
+        },
+        {
+          "t": " A message shows the number of the new purchase quote, for example "
+        },
+        {
+          "t": "Purchase Quote PQA0000135 was created",
+          "i": true
+        },
+        {
+          "t": ". Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B22.jpg",
+      "alt": "Step 22: the Purchase Quote created message and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The quote number fills in the RFQ's Purchase Quote No. field, and the quote is listed in the worksheet's "
+        },
+        {
+          "t": "Quotes",
+          "b": true
+        },
+        {
+          "t": " panel on the right."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/B22r.jpg",
+      "alt": "The new purchase quote in the Quotes panel of the worksheet"
+    },
+    {
+      "type": "h2",
+      "text": "C. Sending the Purchase Quote Worksheet for Approval",
+      "id": "c-sending-the-purchase-quote-worksheet-for-approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the vendor quotes are received. Sending the worksheet for approval sends all of its purchase quotes to the approver."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click Request Approval.",
+          "b": true
+        },
+        {
+          "t": " On the Purchase Quote Worksheet, click "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click Send Approval Request.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/C1.jpg",
+      "alt": "Steps 1 and 2: Request Approval and Send Approval Request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click OK.",
+          "b": true
+        },
+        {
+          "t": " A message shows how many purchase quotes were sent for approval, for example "
+        },
+        {
+          "t": "2 purchase quote(s) from Purchase Quote Worksheet PB-000149 were sent for approval",
+          "i": true
+        },
+        {
+          "t": ". Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/C3.jpg",
+      "alt": "Step 3: the sent for approval message and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The worksheet's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/C3r.jpg",
+      "alt": "Status is Pending Approval"
+    },
+    {
+      "type": "h3",
+      "text": "Cancelling an Approval Request (Optional)",
+      "id": "cancelling-an-approval-request-optional"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to take back a worksheet you sent for approval, for example to make a change."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Cancel Approval Request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " (4a), then "
+        },
+        {
+          "t": "Cancel Approval Request",
+          "b": true
+        },
+        {
+          "t": " (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/C4.jpg",
+      "alt": "Steps 4a and 4b: Request Approval and Cancel Approval Request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Click OK.",
+          "b": true
+        },
+        {
+          "t": " A message confirms the approval requests were cancelled. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/C5.jpg",
+      "alt": "Step 5: the cancelled message and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The worksheet's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes back to "
+        },
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/C5r.jpg",
+      "alt": "Status is back to Open"
+    },
+    {
+      "type": "h2",
+      "text": "D. Processing a Purchase Order",
+      "id": "d-processing-a-purchase-order"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the Purchase Quote Worksheet is approved and its status is "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": ". A purchase order is created automatically for the selected vendor quote."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Sending the Purchase Order for Approval",
+      "id": "sending-the-purchase-order-for-approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Purchase Quote Worksheet.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D1.jpg",
+      "alt": "Step 1: Purchase Quote Worksheet in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the worksheet.",
+          "b": true
+        },
+        {
+          "t": " Click the number of the worksheet with the status "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": ", for example "
+        },
+        {
+          "t": "PB-000149",
+          "b": true
+        },
+        {
+          "t": ". The Quote Approval Matrix opens and shows the quotes the approver selected."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D2.jpg",
+      "alt": "Step 2: a Released worksheet number in the list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Actions.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Open Purchase Quote Worksheet.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D3.jpg",
+      "alt": "Steps 3 and 4: Actions and Open Purchase Quote Worksheet in the Quote Approval Matrix"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Open the purchase order.",
+          "b": true
+        },
+        {
+          "t": " On the right side of the worksheet, scroll down to "
+        },
+        {
+          "t": "Orders",
+          "b": true
+        },
+        {
+          "t": " and click the purchase order number, for example "
+        },
+        {
+          "t": "POA0000473",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D5.jpg",
+      "alt": "Step 5: the purchase order number under Orders"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Click Request Approval.",
+          "b": true
+        },
+        {
+          "t": " On the purchase order, click the "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " tab."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click Send Approval Request.",
+          "b": true
+        },
+        {
+          "t": " The purchase order is sent to the approver."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D6.jpg",
+      "alt": "Steps 6 and 7: the Request Approval tab and Send Approval Request"
+    },
+    {
+      "type": "h3",
+      "text": "Issuing the Purchase Order",
+      "id": "issuing-the-purchase-order"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the purchase order is approved and its "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " is "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Click the Edit icon.",
+          "b": true
+        },
+        {
+          "t": " At the top of the purchase order, click the "
+        },
+        {
+          "t": "Edit",
+          "b": true
+        },
+        {
+          "t": " (pencil) icon."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D8.jpg",
+      "alt": "Step 8: the Edit icon on a Released purchase order"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Turn on Issued.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "General",
+          "b": true
+        },
+        {
+          "t": " FastTab, turn on "
+        },
+        {
+          "t": "Issued",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D9.jpg",
+      "alt": "Step 9: the Issued toggle"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " What happens next depends on the purchase order's lines:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Item lines (Stock):",
+          "b": true
+        },
+        {
+          "t": " a Warehouse Receipt is created automatically. A message shows "
+        },
+        {
+          "t": "1 Warehouse Receipt Header has been created",
+          "i": true
+        },
+        {
+          "t": ", and the receipt opens. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": ". The warehouse team handles the receipt from here."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "G/L Account (Non-Stock) and Fixed Asset lines:",
+          "b": true
+        },
+        {
+          "t": " no Warehouse Receipt is created. These lines are received on the purchase order itself."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D9m.jpg",
+      "alt": "The message after issuing a purchase order with Item lines"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/D9r.jpg",
+      "alt": "The Warehouse Receipt created from the purchase order"
+    }
+  ]
+}

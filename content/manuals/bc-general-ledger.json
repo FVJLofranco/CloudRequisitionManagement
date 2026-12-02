@@ -1,0 +1,2523 @@
+{
+  "slug": "bc-general-ledger",
+  "group": "Finance (Business Central)",
+  "role": "General Ledger",
+  "title": "Business Central: General Ledger",
+  "description": "Journals, postings and general ledger tasks in Business Central.",
+  "source": "finance/BC - General Ledger.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Setup Posting Dates in General Ledger Setup or User Setup",
+      "id": "setup-posting-dates-in-general-ledger-setup-or-user-setup"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click The "
+        },
+        {
+          "t": "Search Icon and ",
+          "b": true
+        },
+        {
+          "t": "Type & Click the "
+        },
+        {
+          "t": "General Ledger Setup. ",
+          "b": true
+        },
+        {
+          "t": "(The General Ledger Setup defines the company-wide posting date range for all users)"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Specify the date on "
+        },
+        {
+          "t": "Allow Posting From and Allow Posting To.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image2.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click The "
+        },
+        {
+          "t": "Search Icon and ",
+          "b": true
+        },
+        {
+          "t": "Type & Click the "
+        },
+        {
+          "t": "User Setup. ",
+          "b": true
+        },
+        {
+          "t": "(The "
+        },
+        {
+          "t": "User Setup",
+          "b": true
+        },
+        {
+          "t": " allows to override the "
+        },
+        {
+          "t": "General Ledger Setup",
+          "b": true
+        },
+        {
+          "t": " posting dates for each individual user.)"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image3.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Specify the allow Posting From and allow posting to user."
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "Blank means it will follow the General Ledger Setup settings."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image4.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Create a G/L Account",
+      "id": "create-a-g-l-account"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click The "
+        },
+        {
+          "t": "Search Icon",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image5.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Type & Click the "
+        },
+        {
+          "t": "Chart of Accounts",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image6.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "New",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image7.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "No. and input the unique account number ",
+          "b": true
+        },
+        {
+          "t": "and"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Name. And input the name",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image8.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Income/Balance ",
+          "b": true
+        },
+        {
+          "t": "dropdown button"
+        },
+        {
+          "t": " and Select Balance Sheet or Income Statement.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image9.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Click the "
+        },
+        {
+          "t": "Account Subcategory ",
+          "b": true
+        },
+        {
+          "t": "dropdown button and"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "Select the appropriate Account Subcategory "
+        },
+        {
+          "t": "(Assets",
+          "b": true
+        },
+        {
+          "t": ","
+        },
+        {
+          "t": " Liabilities, Equity, Income, Cost of Goods Sold, Expense)",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image10.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Select"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "the 3 dots"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "button in"
+        },
+        {
+          "t": " Account Subcategory.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image11.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Choose the appropriate G/L subcategory. And click Ok."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image12.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "For Debit/Credit choose Both."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image13.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "In the Account Type dropdown list, select “Posting” and enable “Direct Posting.” "
+        },
+        {
+          "t": "Note:",
+          "i": true
+        },
+        {
+          "t": " Do "
+        },
+        {
+          "t": "not",
+          "b": true
+        },
+        {
+          "t": " enable this option if the account is linked to a subledger."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image14.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "The GL Account Card will be auto saved. Click "
+        },
+        {
+          "t": "Back.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image15.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "12.",
+      "runs": [
+        {
+          "t": "Click  "
+        },
+        {
+          "t": "Home >> Indent Chart of Accounts",
+          "b": true
+        },
+        {
+          "t": " to indent the newly created account based on their category and totaling setup."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image16.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "13.",
+      "runs": [
+        {
+          "t": "Click \"Yes\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image17.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Assign Default Dimensions to Chart of Account",
+      "id": "assign-default-dimensions-to-chart-of-account"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Navigate to Chart of Account list and find the account you want to assign dimension to. Select the G/L Account. Double click to open the GL Account Card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image18.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click Account >> Dimensions"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image19.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the Dimension Code and select the Value Posting as Mandatory"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image20.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Create a Dimension Value",
+      "id": "create-a-dimension-value"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click The "
+        },
+        {
+          "t": "Search Icon",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image21.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Type and Click the "
+        },
+        {
+          "t": "Dimensions",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image22.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "the dimension",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image23.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click the "
+        },
+        {
+          "t": "Dimension >> Dimension Values",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image24.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "New",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image25.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Input the "
+        },
+        {
+          "t": "Code",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "and Name",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image26.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Click Back and will be auto saved."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image27.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Create and Post a General Journal",
+      "id": "create-and-post-a-general-journal"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click The "
+        },
+        {
+          "t": "Search Icon",
+          "b": true
+        },
+        {
+          "t": " and  type and Click the "
+        },
+        {
+          "t": "General Journals",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image28.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the 3 dots on "
+        },
+        {
+          "t": "Batch Name",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image29.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select a batch"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image30.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click and "
+        },
+        {
+          "t": "input the",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Posting Date.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The current work date will be the default posting date."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image31.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Account Type and select G/L Account",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image32.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Account No. field and choose the GL account no.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image33.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Choose the "
+        },
+        {
+          "t": "Currency",
+          "b": true
+        },
+        {
+          "t": " if transaction is a foreign currency. If the transaction is a local currency, leave the currency code blank."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image34.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Amount and enter the amount.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image35.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Click and choose the "
+        },
+        {
+          "t": "Bal. Account Type",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image36.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Bal. Account No. and choose the appropriate balancing account.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image37.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Enter the"
+        },
+        {
+          "t": " WHT Bus. Posting Group and WHT Prod Posting Group ",
+          "b": true
+        },
+        {
+          "t": "of applicable."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image38.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Enter Dimensions. Click "
+        },
+        {
+          "t": "Line >> Dimensions",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image39.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "13. Enter the necessary "
+        },
+        {
+          "t": "Dimensions",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image40.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "14.",
+      "runs": [
+        {
+          "t": "To preview post, click "
+        },
+        {
+          "t": "Home >> drop down button on Post >> Preview Posting",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image41.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "15.",
+      "runs": [
+        {
+          "t": "Click the "
+        },
+        {
+          "t": "Related Entries ",
+          "b": true
+        },
+        {
+          "t": "and review the entries."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image42.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "16.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Back",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image43.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "17.",
+      "runs": [
+        {
+          "t": "To send for approval, click"
+        },
+        {
+          "t": " Request Approval >> Send Approval Request",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image44.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "18.",
+      "runs": [
+        {
+          "t": "A prompt message will appear that an approval request has been sent."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image45.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "19.",
+      "runs": [
+        {
+          "t": "The Approval Status will be set to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image46.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "20.",
+      "runs": [
+        {
+          "t": "Once approved, Click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image47.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "21.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image48.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "22.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image49.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Reverse a General Journal Posting",
+      "id": "reverse-a-general-journal-posting"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " function, type \"General Ledger Entries\" and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image50.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Filter the document no. that you need to reverse. Click the filter icon and filter list by Document No."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "3. Click "
+        },
+        {
+          "t": "Home >> Reverse Transaction",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image51.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image52.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Reverse",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image53.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click \"Yes\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image54.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Click \"OK\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image55.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Create a Standard Journal",
+      "id": "create-a-standard-journal"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Search function",
+          "b": true
+        },
+        {
+          "t": ", type "
+        },
+        {
+          "t": "General Journal",
+          "b": true
+        },
+        {
+          "t": " and click the related link"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image56.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the journal line you want to reuse"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image57.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click the "
+        },
+        {
+          "t": "Actions >> Functions >> Save as Standard Journal",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image58.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click the "
+        },
+        {
+          "t": "Code",
+          "b": true
+        },
+        {
+          "t": " and input the Code that you want Click the "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " and input the description you want"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Toggle on the "
+        },
+        {
+          "t": "Save Amount",
+          "b": true
+        },
+        {
+          "t": " if you want the amount to be saved"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Click OK"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image59.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Get a Standard Journal",
+      "id": "get-a-standard-journal"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Search function",
+          "b": true
+        },
+        {
+          "t": ", type "
+        },
+        {
+          "t": "General Journal",
+          "b": true
+        },
+        {
+          "t": " and click the related link"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image56.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click"
+        },
+        {
+          "t": " Home >> Get Standard Journals",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image60.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the Code and click OK"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image61.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "To attach a document, click Incoming Document >> Create Incoming Document from File."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image62.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Insert or drop the file."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image63.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "The file will appear in the factbox under Incoming Document Files."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image64.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "To send for approval, click "
+        },
+        {
+          "t": "Request Approval >> Send Approval Request",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image65.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "To post, click "
+        },
+        {
+          "t": "Home >> Post",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image66.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Click \"Yes\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image67.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Create and Post Recurring Journal",
+      "id": "create-and-post-recurring-journal"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click the "
+        },
+        {
+          "t": "global search function, ",
+          "b": true
+        },
+        {
+          "t": "type"
+        },
+        {
+          "t": " Recurring General Journals ",
+          "b": true
+        },
+        {
+          "t": "and click the related link"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image68.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the 3 dots in the Batch Name field"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image69.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "New",
+          "b": true
+        },
+        {
+          "t": " to create a new batch."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image70.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Enter the following:"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Name:",
+          "b": true
+        },
+        {
+          "t": " Input the name of the batch"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Description:",
+          "b": true
+        },
+        {
+          "t": " Input the description of the batch"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Bal. Account Type:",
+          "b": true
+        },
+        {
+          "t": " Enter if you want to default the Bal. Accocunt Type"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Bal. Account No.:",
+          "b": true
+        },
+        {
+          "t": "  Choose the Bal. Account No."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Posting No. Series:",
+          "b": true
+        },
+        {
+          "t": " Choose the set posting no. series"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Then click"
+        },
+        {
+          "t": " OK",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image71.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Recurring Method",
+          "b": true
+        },
+        {
+          "t": ", select "
+        },
+        {
+          "t": "F Fixed or V Variable",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image72.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "In \"Recurring Frequency\" enter a date formula that determines how often the entry on the journal line is posted."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image73.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Enter the posting date. The current work date is the default posting date."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image74.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Enter a document no."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image75.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "For "
+        },
+        {
+          "t": "Account Type",
+          "b": true
+        },
+        {
+          "t": ", select "
+        },
+        {
+          "t": "G/L Account",
+          "b": true
+        },
+        {
+          "t": ", and in "
+        },
+        {
+          "t": "Account No.",
+          "b": true
+        },
+        {
+          "t": ", enter the account name or number you want to use. Then select the account from the list."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image76.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Enter the description of the entry in the "
+        },
+        {
+          "t": "Description ",
+          "b": true
+        },
+        {
+          "t": "field."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image77.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "Enter the amount."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image78.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "12.",
+      "runs": [
+        {
+          "t": "Input data in the 2nd line for the Bal. Account."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image79.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "13.",
+      "runs": [
+        {
+          "t": "To post, click"
+        },
+        {
+          "t": " Post",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image80.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Create and Post Recurring Journal  (Allocation)",
+      "id": "create-and-post-recurring-journal-allocation"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "From the Recurring General Journal page, enter the necessary fields:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "a.",
+      "runs": [
+        {
+          "t": "Recurring Method"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "b.",
+      "runs": [
+        {
+          "t": "Posting Date"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "c.",
+      "runs": [
+        {
+          "t": "Document No."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "d.",
+      "runs": [
+        {
+          "t": "Account Type"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "e.",
+      "runs": [
+        {
+          "t": "Account No."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "f.",
+      "runs": [
+        {
+          "t": "Amount"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image81.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click Allocated Amt. (LCY)"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image82.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Account No.",
+          "b": true
+        },
+        {
+          "t": " field, specify the account for the offsetting entry"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image83.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Enter the Allocation %"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image84.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click \"Close\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image85.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "To post, click Post"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image86.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Recurring General Journal (Reversing)",
+      "id": "recurring-general-journal-reversing"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "In the Recurring General Journal, choose from the Recurring Method field:"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "RF Reversing Fixed -",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "RV Reversing Variable",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "L. Approve General Journal Batch",
+      "id": "l-approve-general-journal-batch"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Go to the Tiles/Cues for Approval. Click the "
+        },
+        {
+          "t": "‘Requests to Approve Cues’",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image87.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "It will open the request to approve page and click ‘"
+        },
+        {
+          "t": "Open Record’",
+          "b": true
+        },
+        {
+          "t": " to see the entries on the general journal."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image88.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Review the journal entry. If everything is correct, click Approve >> Approve"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image89.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "M. Correct Dimension Code",
+      "id": "m-correct-dimension-code"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click Search and navigate to General Ledger Entries"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image90.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Filter for the document no. that you need to correct the dimension."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image91.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click to highlight the line that you need to change the dimension."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image92.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Home >> Correct Dimensios",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image93.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Click \"New Dimension Value Code\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image94.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Click the drop-down button and choose a value for New Dimension Value Code"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image95.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Click \"Run\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image96.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Enable Run immediately and click OK."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image97.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Click \"OK\""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image98.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Click \"Refresh\" to update the page."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image99.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "Run Exch. Rate Adjustment",
+      "id": "run-exch-rate-adjustment"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Use the global search function and search for Exchange Rates Adjustment"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image100.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "In the Exchange Rates Adjustment page, enter the ff.:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Starting Date"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Ending Date"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Description"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document No."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image101.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Enable the ff.:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Adjust Customers"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Adjust Vendors"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Adjust Bank Accounts"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Adjust GL Accounts for Add Reporting Currency"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Adjus per entry - optional"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image102.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click Ok"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image103.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "A message prompt will appear that the currency exchange rates have been adjusted. Click OK"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-general-ledger/image104.png",
+      "alt": ""
+    }
+  ]
+}

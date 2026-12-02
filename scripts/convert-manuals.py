@@ -1,0 +1,295 @@
+"""Convert public/manuals/**/*.docx into static JSON (content/manuals/*.json) + extracted images.
+Run: python -I scripts/convert-manuals.py
+Replace the JSON with a DB/API later; lib/manuals.ts is the only consumer."""
+import zipfile, re, json, glob, os, shutil
+import xml.etree.ElementTree as ET
+
+W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
+A = '{http://schemas.openxmlformats.org/drawingml/2006/main}'
+R = '{http://schemas.openxmlformats.org/officeDocument/2006/relationships}'
+WP = '{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}'
+
+PR = 'Requisition'
+FIN = 'Finance (Business Central)'
+
+# file (relative to public/manuals, no extension) -> (group, label, description)
+MANUALS = {
+    'Requestor User Manual': (PR, 'Requestor', 'Create and submit purchase requisitions, track their status and manage your requests.'),
+    'Request Reviewer User Manual': (PR, 'Request Reviewer', 'Review submitted requisitions and approve, reject or return them for changes.'),
+    'Safety Reviewer User Manual': (PR, 'Safety Reviewer', 'Review requisitions for safety compliance before they proceed.'),
+    'Approver User Manual': (PR, 'Approver', 'Approve purchase requisitions and manage your approval queue.'),
+    'Purchasing User Manual': (PR, 'Purchasing', 'Process approved requisitions, source items and manage purchase orders.'),
+    'Travel Coordinator Manual': (PR, 'Travel Coordinator', 'Handle travel-related requisitions and bookings.'),
+    'Travel Coordinator Manual with Purchase Order abilities': (PR, 'Travel Coordinator (with PO)', 'Travel coordination plus the ability to create and manage purchase orders.'),
+    'Warehouse User Manual': (PR, 'Warehouse', 'Receive goods, manage inventory movements and fulfil requisitions.'),
+    'Site User Manual': (PR, 'Site', 'Site-level requisition workflows and receiving.'),
+    'finance/BC - How to Login': (FIN, 'How to Login', 'Sign in to Business Central and get oriented before you start.'),
+    'finance/BC - General Ledger': (FIN, 'General Ledger', 'Journals, postings and general ledger tasks in Business Central.'),
+    'finance/BC - Accounts Payable': (FIN, 'Accounts Payable', 'Process purchase invoices and vendor liabilities.'),
+    'finance/BC - Vendor Payment': (FIN, 'Vendor Payment', 'Prepare, post and reconcile vendor payments.'),
+    'finance/BC - Sales to Collection': (FIN, 'Sales to Collection', 'From sales invoicing through to collecting customer payments.'),
+    'finance/BC - Fixed Asset': (FIN, 'Fixed Asset', 'Acquire, depreciate and dispose of fixed assets.'),
+    'finance/BC - Intercompany': (FIN, 'Intercompany', 'Handle transactions between group companies.'),
+    'finance/BC - Consolidation': (FIN, 'Consolidation', 'Consolidate company financials in Business Central.'),
+    'finance/BC - Month End Procedure': (FIN, 'Month End Procedure', 'The month-end closing checklist and steps.'),
+}
+ORDER = list(MANUALS.keys())
+
+IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg')
+
+
+def slugify(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+
+
+def flag(rpr, tag):
+    if rpr is None:
+        return False
+    e = rpr.find(W + tag)
+    return e is not None and e.get(W + 'val') not in ('0', 'false')
+
+
+def fmt_num(n, fmt):
+    if fmt == 'lowerLetter':
+        return chr(96 + (n - 1) % 26 + 1) * ((n - 1) // 26 + 1) + '.'
+    if fmt == 'upperLetter':
+        return chr(64 + (n - 1) % 26 + 1) * ((n - 1) // 26 + 1) + '.'
+    if fmt in ('lowerRoman', 'upperRoman'):
+        vals = [(1000, 'm'), (900, 'cm'), (500, 'd'), (400, 'cd'), (100, 'c'), (90, 'xc'), (50, 'l'), (40, 'xl'), (10, 'x'), (9, 'ix'), (5, 'v'), (4, 'iv'), (1, 'i')]
+        out, k = '', n
+        for v, s in vals:
+            while k >= v:
+                out += s
+                k -= v
+        return (out.upper() if fmt == 'upperRoman' else out) + '.'
+    return f'{n}.'
+
+
+class Converter:
+    def __init__(self, path, slug):
+        self.z = zipfile.ZipFile(path)
+        self.slug = slug
+        z = self.z
+        self.rels = {r.get('Id'): (r.get('Target'), r.get('TargetMode')) for r in ET.fromstring(z.read('word/_rels/document.xml.rels'))}
+        # numbering: numId -> {ilvl: numFmt}
+        self.numfmt = {}
+        if 'word/numbering.xml' in z.namelist():
+            n = ET.fromstring(z.read('word/numbering.xml'))
+            absfmt = {}
+            for an in n.findall(W + 'abstractNum'):
+                d = {}
+                for lv in an.findall(W + 'lvl'):
+                    f = lv.find(W + 'numFmt')
+                    d[int(lv.get(W + 'ilvl'))] = f.get(W + 'val') if f is not None else 'bullet'
+                absfmt[an.get(W + 'abstractNumId')] = d
+            for num in n.findall(W + 'num'):
+                self.numfmt[num.get(W + 'numId')] = absfmt.get(num.find(W + 'abstractNumId').get(W + 'val'), {})
+        # style-level numbering (e.g. ListNumber)
+        self.style_num = {}
+        if 'word/styles.xml' in z.namelist():
+            for st in ET.fromstring(z.read('word/styles.xml')).findall(W + 'style'):
+                np_ = st.find(W + 'pPr/' + W + 'numPr') if st.find(W + 'pPr') is not None else None
+                if np_ is not None and np_.find(W + 'numId') is not None:
+                    lv = np_.find(W + 'ilvl')
+                    self.style_num[st.get(W + 'styleId')] = (np_.find(W + 'numId').get(W + 'val'), int(lv.get(W + 'val')) if lv is not None else 0)
+        self.counters = {}
+        self.imgdir = f'public/manual-images/{slug}'
+        shutil.rmtree(self.imgdir, ignore_errors=True)
+        os.makedirs(self.imgdir, exist_ok=True)
+        self.used = {}
+
+    def runs_of(self, p):
+        out = []
+
+        def add(txt, b, i, href):
+            if not txt:
+                return
+            last = out[-1] if out else None
+            if last and last.get('b', False) == b and last.get('i', False) == i and last.get('href') == href:
+                last['t'] += txt
+            else:
+                d = {'t': txt}
+                if b: d['b'] = True
+                if i: d['i'] = True
+                if href: d['href'] = href
+                out.append(d)
+
+        def run(r, href):
+            rpr = r.find(W + 'rPr')
+            txt = ''
+            for c in r:
+                if c.tag == W + 't':
+                    txt += c.text or ''
+                elif c.tag in (W + 'tab', W + 'br'):
+                    txt += ' '
+            add(txt, flag(rpr, 'b'), flag(rpr, 'i'), href)
+
+        hl = {}
+        for h in p.iter(W + 'hyperlink'):
+            rid = h.get(R + 'id')
+            if rid in self.rels and self.rels[rid][1] == 'External':
+                for r in h.iter(W + 'r'):
+                    hl[r] = self.rels[rid][0]
+        for r in p.iter(W + 'r'):  # includes runs inside fields (fldSimple), hyperlinks, ins, etc.
+            run(r, hl.get(r))
+        if out:
+            out[0]['t'] = out[0]['t'].lstrip()
+            out[-1]['t'] = out[-1]['t'].rstrip()
+            out = [o for o in out if o['t']]
+        return out
+
+    def images_of(self, p):
+        res = []
+        for blip in p.iter(A + 'blip'):
+            rid = blip.get(R + 'embed')
+            if rid not in self.rels:
+                continue
+            src = 'word/' + self.rels[rid][0].lstrip('/').replace('word/', '', 1)
+            if not src.lower().endswith(IMG_EXT) or src not in self.z.namelist():
+                continue
+            if src not in self.used:
+                fn = os.path.basename(src)
+                with open(f'{self.imgdir}/{fn}', 'wb') as f:
+                    f.write(self.z.read(src))
+                self.used[src] = fn
+            alt = ''
+            for d in p.iter(WP + 'docPr'):
+                alt = (d.get('descr') or '').strip()
+                break
+            res.append({'type': 'image', 'src': f'/manual-images/{self.slug}/{self.used[src]}', 'alt': alt})
+        return res
+
+    def list_info(self, p, style):
+        ppr = p.find(W + 'pPr')
+        np_ = ppr.find(W + 'numPr') if ppr is not None else None
+        nid, lvl = None, 0
+        if np_ is not None and np_.find(W + 'numId') is not None:
+            nid = np_.find(W + 'numId').get(W + 'val')
+            l = np_.find(W + 'ilvl')
+            lvl = int(l.get(W + 'val')) if l is not None else 0
+        elif style in self.style_num:
+            nid, lvl = self.style_num[style]
+        if nid is None or nid == '0':
+            return None
+        fmt = self.numfmt.get(nid, {}).get(lvl, 'bullet')
+        if fmt in ('bullet', 'none'):
+            return {'ordered': False, 'level': lvl, 'label': '•'}
+        c = self.counters.setdefault(nid, {})
+        c[lvl] = c.get(lvl, 0) + 1
+        for k in [k for k in c if k > lvl]:
+            del c[k]
+        return {'ordered': True, 'level': lvl, 'label': fmt_num(c[lvl], fmt)}
+
+    def para(self, p, h1_is_title, state):
+        """Return list of blocks for one paragraph."""
+        ppr = p.find(W + 'pPr')
+        style = None
+        if ppr is not None and ppr.find(W + 'pStyle') is not None:
+            style = ppr.find(W + 'pStyle').get(W + 'val')
+        if style and (style.startswith('TOC') or style == 'TOCHeading'):
+            return []
+        runs = self.runs_of(p)
+        text = ''.join(r['t'] for r in runs)
+        blocks = []
+        if runs:
+            if style == 'Heading1':
+                if h1_is_title and state['title'] is None:
+                    state['title'] = text
+                else:
+                    blocks.append({'type': 'h2' if not h1_is_title else 'h2', 'text': text})
+            elif style in ('Heading2', 'Heading3', 'Heading4', 'Heading5'):
+                shift = {'Heading2': 'h2', 'Heading3': 'h3', 'Heading4': 'h4', 'Heading5': 'h4'}
+                if not h1_is_title:  # H1 are sections, so push everything one level down
+                    shift = {'Heading2': 'h3', 'Heading3': 'h4', 'Heading4': 'h4', 'Heading5': 'h4'}
+                blocks.append({'type': shift[style], 'text': text})
+            elif style == 'Caption':
+                blocks.append({'type': 'caption', 'runs': runs})
+            elif style == 'Quote':
+                blocks.append({'type': 'callout', 'runs': runs})
+            else:
+                li = self.list_info(p, style)
+                if li:
+                    blocks.append({'type': 'li', **li, 'runs': runs})
+                else:
+                    blocks.append({'type': 'p', 'runs': runs})
+        blocks += self.images_of(p)
+        return blocks
+
+    def table(self, tbl, h1_is_title, state):
+        rows = []
+        for tr in tbl.findall(W + 'tr'):
+            row = []
+            for tc in tr.findall(W + 'tc'):
+                cell = []
+                for p in tc.findall(W + 'p'):
+                    rs = self.runs_of(p)
+                    if rs:
+                        cell.append(rs)
+                row.append(cell)
+            if any(row):
+                rows.append(row)
+        return [{'type': 'table', 'rows': rows}] if rows else []
+
+
+def convert(rel):
+    path = f'public/manuals/{rel}.docx'
+    name = os.path.basename(rel)
+    slug = slugify(name)
+    group, role, desc = MANUALS.get(rel, ('Other', name, ''))
+    cv = Converter(path, slug)
+    body = ET.fromstring(cv.z.read('word/document.xml')).find(W + 'body')
+    h1s = [p for p in body.iter(W + 'p')
+           if p.find(W + 'pPr') is not None and p.find(W + 'pPr').find(W + 'pStyle') is not None
+           and p.find(W + 'pPr').find(W + 'pStyle').get(W + 'val') == 'Heading1']
+    h1_is_title = len(h1s) == 1
+    state = {'title': None}
+    blocks = []
+    for child in body:
+        if child.tag == W + 'p':
+            blocks += cv.para(child, h1_is_title, state)
+        elif child.tag == W + 'tbl':
+            blocks += cv.table(child, h1_is_title, state)
+        # w:sdt (Word's built-in table of contents) is skipped on purpose
+    # a plain "Contents" paragraph followed by TOC lines, before the first heading
+    if blocks and blocks[0]['type'] == 'p' and ''.join(r['t'] for r in blocks[0]['runs']).strip().lower() in ('contents', 'table of contents'):
+        while blocks and blocks[0]['type'] not in ('h2', 'h3', 'h4'):
+            blocks.pop(0)
+    # drop a short untitled document-title line sitting right before the first section heading
+    if len(blocks) > 1 and blocks[0]['type'] == 'p' and blocks[1]['type'] == 'h2' and len(''.join(r['t'] for r in blocks[0]['runs']).split()) <= 6:
+        blocks.pop(0)
+    cleaned, skip = [], False
+    for b in blocks:
+        if b['type'] == 'h2':
+            skip = b['text'].strip().lower() in ('table of contents', 'contents')
+        if not skip:
+            cleaned.append(b)
+    blocks = cleaned
+    seen = {}
+    for b in blocks:
+        if b['type'] in ('h2', 'h3', 'h4'):
+            s = slugify(b['text']) or 'section'
+            seen[s] = seen.get(s, 0) + 1
+            b['id'] = s if seen[s] == 1 else f'{s}-{seen[s]}'
+    title = state['title'] or (f'{role} (Business Central)' if group == FIN else name)
+    if group == FIN:
+        title = f'Business Central: {role}'
+    return {'slug': slug, 'group': group, 'role': role, 'title': title, 'description': desc,
+            'source': f'{rel}.docx', 'blocks': blocks}
+
+
+if __name__ == '__main__':
+    os.makedirs('content/manuals', exist_ok=True)
+    for f in glob.glob('content/manuals/*.json'):
+        os.remove(f)
+    found = {os.path.relpath(f, 'public/manuals').replace('\\', '/')[:-5] for f in glob.glob('public/manuals/**/*.docx', recursive=True)}
+    index = []
+    for rel in ORDER + sorted(found - set(ORDER)):
+        if rel not in found:
+            continue
+        m = convert(rel)
+        with open(f'content/manuals/{m["slug"]}.json', 'w', encoding='utf8') as fh:
+            json.dump(m, fh, indent=2, ensure_ascii=False)
+        index.append(m['slug'])
+        print(m['slug'], len(m['blocks']), 'blocks')
+    with open('content/manuals/_index.json', 'w') as fh:
+        json.dump(index, fh, indent=2)

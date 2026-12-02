@@ -1,0 +1,564 @@
+{
+  "slug": "request-reviewer-user-manual",
+  "group": "Requisition",
+  "role": "Request Reviewer",
+  "title": "Request Reviewer User Manual",
+  "description": "Review submitted requisitions and approve, reject or return them for changes.",
+  "source": "Request Reviewer User Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers the Request Reviewer role in the Purchase Requisition Portal: checking submitted requests and moving them forward. It has three sections: A. sending a request to approval (all request types), B. requesting a change of location, and C. other features on the request page."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 4a, 4b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Sending a Request to Approval",
+      "id": "a-sending-a-request-to-approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for every request type. Review each Pending Review request, then send it to approval."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the request type.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then the category, for example "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Non-Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then the request type, for example "
+        },
+        {
+          "t": "Consumables",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Repair",
+          "b": true
+        },
+        {
+          "t": " (1c). For CAPEX requests, click "
+        },
+        {
+          "t": "CAPEX",
+          "b": true
+        },
+        {
+          "t": ", then the request type ("
+        },
+        {
+          "t": "Fixed Asset",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Construction in Progress",
+          "b": true
+        },
+        {
+          "t": ")."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image1.jpg",
+      "alt": "Step 1: OPEX, Stock and Consumables in the sidebar; CAPEX request types above"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Find a request with the status "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": " and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image2.jpg",
+      "alt": "Step 2: a Pending Review request number in the list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Review the request.",
+          "b": true
+        },
+        {
+          "t": " Check the details and the Request Items. If everything is correct, go to Step 4. If something is wrong, see "
+        },
+        {
+          "t": "Exception Handling: Sending a Request Back for Correction (Request Reviewer)",
+          "i": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image3.jpg",
+      "alt": "Step 3: request details and Request Items to review"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Send for Approval.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image4.jpg",
+      "alt": "Step 4: Send for Approval button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Choose the approver.",
+          "b": true
+        },
+        {
+          "t": " The Select Approver window opens. Click the dropdown (5a) and select the approver (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image5.jpg",
+      "alt": "Step 5a: approver dropdown"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image6.jpg",
+      "alt": "Step 5b: selecting the approver"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Some request types already have a preconfigured approver (for example, Consumables uses "
+        },
+        {
+          "t": "Operations",
+          "b": true
+        },
+        {
+          "t": "). For these, just double-click the dropdown to select it. Request types without one (for example, Warehouse requests) list all approvers, so click the dropdown and pick the right one."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image7.png",
+      "alt": "Approver list for a request type without a preconfigured approver"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Click OK.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image8.jpg",
+      "alt": "Step 6: OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Check the status.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "Send For Approval Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears at the top. The request's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": ", and the "
+        },
+        {
+          "t": "Approver",
+          "b": true
+        },
+        {
+          "t": " field shows the approver you chose."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image9.jpg",
+      "alt": "Step 7: Status is Pending Approval and the Approver is filled in"
+    },
+    {
+      "type": "h2",
+      "text": "B. Requesting a Change of Location",
+      "id": "b-requesting-a-change-of-location"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to switch to a different location (site). The change is sent for approval before it takes effect."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Change Location.",
+          "b": true
+        },
+        {
+          "t": " At the bottom of the sidebar, click the "
+        },
+        {
+          "t": "⋮",
+          "b": true
+        },
+        {
+          "t": " next to your name (1a), then click "
+        },
+        {
+          "t": "Change Location",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image13.jpg",
+      "alt": "Steps 1a and 1b: the menu and Change Location"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Choose the location.",
+          "b": true
+        },
+        {
+          "t": " The Change Location window opens. Click the "
+        },
+        {
+          "t": "Select a location",
+          "b": true
+        },
+        {
+          "t": " dropdown (2a) and select the location you need (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image14.jpg",
+      "alt": "Step 2a: Select a location dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Request Change.",
+          "b": true
+        },
+        {
+          "t": " Your request is sent for approval."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image15.jpg",
+      "alt": "Steps 2b and 3: selected location and the Request Change button"
+    },
+    {
+      "type": "h2",
+      "text": "C. Other Features",
+      "id": "c-other-features"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These buttons are on every request's page, next to "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "C.1 Viewing the Request Form",
+      "id": "c-1-viewing-the-request-form"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click View Request Form.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image16.jpg",
+      "alt": "Step 1: View Request Form button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View, download or print the form.",
+          "b": true
+        },
+        {
+          "t": " The request form opens as a PDF in a new tab. To save a copy, click "
+        },
+        {
+          "t": "Download",
+          "b": true
+        },
+        {
+          "t": " (2a). To print it, click "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image17.jpg",
+      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer"
+    },
+    {
+      "type": "h3",
+      "text": "C.2 Viewing and Uploading Attachments",
+      "id": "c-2-viewing-and-uploading-attachments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Attachments icon",
+          "b": true
+        },
+        {
+          "t": " (paperclip)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image18.jpg",
+      "alt": "Step 1: Attachments icon"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View or upload files.",
+          "b": true
+        },
+        {
+          "t": " The Attachments panel opens and lists the files attached to the request. To add a file, click "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " and choose the file from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image19.jpg",
+      "alt": "Step 2: Upload files in the Attachments panel"
+    },
+    {
+      "type": "h3",
+      "text": "C.3 Viewing Activities and Adding Comments",
+      "id": "c-3-viewing-activities-and-adding-comments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Activities icon",
+          "b": true
+        },
+        {
+          "t": " (speech bubble)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the panel does not open, click near the edge of the icon."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image20.jpg",
+      "alt": "Step 1: Activities icon"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View the history or add a comment.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel lists everything done on the request, such as submitting, sending for approval or sending back for correction, with comments in between. To comment, type in the comment box (2a) and click "
+        },
+        {
+          "t": "Send",
+          "b": true
+        },
+        {
+          "t": " (2b). Use "
+        },
+        {
+          "t": "@",
+          "b": true
+        },
+        {
+          "t": " to mention someone. To answer a comment, click "
+        },
+        {
+          "t": "Reply",
+          "b": true
+        },
+        {
+          "t": " under it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/request-reviewer-user-manual/image21.jpg",
+      "alt": "Steps 2a and 2b: comment box and Send button"
+    }
+  ]
+}

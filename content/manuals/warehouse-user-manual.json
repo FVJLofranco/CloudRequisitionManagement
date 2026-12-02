@@ -1,0 +1,5087 @@
+{
+  "slug": "warehouse-user-manual",
+  "group": "Requisition",
+  "role": "Warehouse",
+  "title": "Warehouse User Manual",
+  "description": "Receive goods, manage inventory movements and fulfil requisitions.",
+  "source": "Warehouse User Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers the Warehouse role in the Dynamics 365 Business Central Warehouse dashboard: processing approved requests. It has four sections: A. requests with stock (Picking List), B. requests with no stock (sent to Purchasing), C. Non-stock requests, and D. Request for Stock."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 4a, 4b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Processing a Request with Stock",
+      "id": "a-processing-a-request-with-stock"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the requested items are in stock. The Picking List tells the picker which bins to take items from, then moves the picked items to the Dispatch Area."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "A.1 Creating and Processing a Picking List",
+      "id": "a-1-creating-and-processing-a-picking-list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the requests to process.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, under "
+        },
+        {
+          "t": "REQUISITION",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "TO PROCESS",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image1.jpeg",
+      "alt": "Step 1: TO PROCESS card"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " In the Request List, click the request's number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image2.jpeg",
+      "alt": "Step 2: request number in the Request List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Create Picking List.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image3.jpeg",
+      "alt": "Step 3: Create Picking List button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Choose the lines to pick.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Get Request Lines",
+          "i": true
+        },
+        {
+          "t": " window opens. To pick a single line, select it (the → arrow marks the selected line) and click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": ". To pick several lines, click the "
+        },
+        {
+          "t": "⋮",
+          "b": true
+        },
+        {
+          "t": " next to a line and choose "
+        },
+        {
+          "t": "Select More",
+          "b": true
+        },
+        {
+          "t": " (4a). Tick the lines you need (4b), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (4c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image4.jpeg",
+      "alt": "Step 4a: Select More in the row menu"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image5.jpeg",
+      "alt": "Steps 4b and 4c: lines ticked and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5 (optional). Assign a picker.",
+          "b": true
+        },
+        {
+          "t": " The new Picking List opens. On the "
+        },
+        {
+          "t": "General",
+          "b": true
+        },
+        {
+          "t": " tab, type the picker's name in "
+        },
+        {
+          "t": "Assigned Picker",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image6.jpeg",
+      "alt": "Step 5: Assigned Picker field"
+    },
+    {
+      "type": "h4",
+      "text": "Optional: Print the Picking List",
+      "id": "optional-print-the-picking-list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Print the list if the picker needs a paper copy. You can do this any time before picking."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "P1.",
+          "b": true
+        },
+        {
+          "t": " On the Picking List, click "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image7.jpeg",
+      "alt": "P1: Print button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "P2.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Picking List",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image8.jpeg",
+      "alt": "P2: Picking List report in the Print menu"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "P3.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " to send it to a printer, or "
+        },
+        {
+          "t": "Preview & Close",
+          "b": true
+        },
+        {
+          "t": " to view it on screen first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image9.jpeg",
+      "alt": "P3: Preview & Close button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "P4.",
+          "b": true
+        },
+        {
+          "t": " When you're done, click the "
+        },
+        {
+          "t": "X",
+          "b": true
+        },
+        {
+          "t": " at the top right to return to the Picking List."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image10.jpeg",
+      "alt": "P4: close button on the print preview"
+    },
+    {
+      "type": "h4",
+      "text": "Pick the items",
+      "id": "pick-the-items"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Find the Quantity Picked column.",
+          "b": true
+        },
+        {
+          "t": " Scroll down to "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ". Drag the horizontal scroll bar to the right until "
+        },
+        {
+          "t": "Quantity Picked",
+          "b": true
+        },
+        {
+          "t": " appears."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image11.jpeg",
+      "alt": "Step 6: horizontal scroll bar under Lines"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click the number under Quantity Picked",
+          "b": true
+        },
+        {
+          "t": " for the line you're picking."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image12.jpeg",
+      "alt": "Step 7: Quantity Picked value"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Enter the picked quantity per bin.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Process Quantity Picked",
+          "i": true
+        },
+        {
+          "t": " window lists the bins that hold the item. Type the quantity taken from each bin in the "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " column (8a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (8b). Repeat Steps 7 and 8 for each line."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " An item can be stored in more than one bin, so you may see several rows. The total across bins must not exceed the requested quantity."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image13.jpeg",
+      "alt": "Step 8: Quantity entered and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Mark the line as picked.",
+          "b": true
+        },
+        {
+          "t": " Select the line (the → arrow marks it) (9a), then click "
+        },
+        {
+          "t": "Picked",
+          "b": true
+        },
+        {
+          "t": " on the Lines action bar (9b). Repeat for each line."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image14.jpeg",
+      "alt": "Step 9: selected line and the Picked button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10. Release the Picking List.",
+          "b": true
+        },
+        {
+          "t": " Check that every line's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " shows "
+        },
+        {
+          "t": "Picked",
+          "b": true
+        },
+        {
+          "t": ", then click "
+        },
+        {
+          "t": "Release",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image15.jpeg",
+      "alt": "Step 10: lines showing Picked and the Release button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Click Move to Dispatch Area.",
+          "b": true
+        },
+        {
+          "t": " This button appears after you release the list."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image16.jpeg",
+      "alt": "Step 11: Move to Dispatch Area button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Click Yes",
+          "b": true
+        },
+        {
+          "t": " to move the picked items to the dispatch area bin."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image17.jpeg",
+      "alt": "Step 12: Yes on the confirmation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 13. Click OK",
+          "b": true
+        },
+        {
+          "t": " on the message confirming the items were moved."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image18.jpeg",
+      "alt": "Step 13: OK on the confirmation message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Picking List's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "In Dispatch Area",
+          "b": true
+        },
+        {
+          "t": ". The items are now in the dispatch area bin and ready for a Packing List (see A.2)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image19.jpeg",
+      "alt": "Picking List with status In Dispatch Area"
+    },
+    {
+      "type": "h3",
+      "text": "A.2 Moving Items from the Dispatch Area to a Packing List",
+      "id": "a-2-moving-items-from-the-dispatch-area-to-a-packing-list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After items reach the Dispatch Area, group them on a Packing List and dispatch them to the requesting location."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Dispatch Area.",
+          "b": true
+        },
+        {
+          "t": " On the sidebar, click "
+        },
+        {
+          "t": "Dispatch Area",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image20.jpeg",
+      "alt": "Step 1: Dispatch Area in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the location.",
+          "b": true
+        },
+        {
+          "t": " Click the location's name under "
+        },
+        {
+          "t": "Request Location",
+          "b": true
+        },
+        {
+          "t": " (for example, DIDIPIO)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image21.jpeg",
+      "alt": "Step 2: request location in the Dispatch Areas list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Create the Packing List.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ", select the item to pack. The → arrow marks the selected line (3a). To select several, hold "
+        },
+        {
+          "t": "Ctrl",
+          "b": true
+        },
+        {
+          "t": " and click each line. Then click "
+        },
+        {
+          "t": "Create Packing List",
+          "b": true
+        },
+        {
+          "t": " (3b)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the location already has an open Packing List, the selected items are added to that list instead of a new one. Check "
+        },
+        {
+          "t": "No. of Open Packing Lists",
+          "b": true
+        },
+        {
+          "t": " on the Dispatch Area page first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image22.jpeg",
+      "alt": "Step 3: selected line and the Create Packing List button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Add more items.",
+          "b": true
+        },
+        {
+          "t": " The new Packing List opens. To add more items from the Dispatch Area, click "
+        },
+        {
+          "t": "Get Items to Pack",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image23.jpeg",
+      "alt": "Step 4: Get Items to Pack button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Choose the items.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Items in Dispatch Area",
+          "i": true
+        },
+        {
+          "t": " window, select one item, or hold "
+        },
+        {
+          "t": "Ctrl",
+          "b": true
+        },
+        {
+          "t": " to select several (5a). Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image24.jpeg",
+      "alt": "Step 5: item selected and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6 (optional). Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " The added item now appears under Lines. Type any note for the Packing List in "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image25.jpeg",
+      "alt": "Step 6: Remarks filled in and the added line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click Dispatch.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image26.jpeg",
+      "alt": "Step 7: Dispatch button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Click Yes",
+          "b": true
+        },
+        {
+          "t": " to dispatch the Packing List. This issues the packed items out of the dispatch area bin."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image27.jpeg",
+      "alt": "Step 8: Yes on the confirmation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Click OK",
+          "b": true
+        },
+        {
+          "t": " on the message confirming the Packing List was dispatched."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image28.jpeg",
+      "alt": "Step 9: OK on the confirmation message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Packing List's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Dispatched",
+          "b": true
+        },
+        {
+          "t": ", with the Dispatch Date and Dispatched By filled in."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image29.jpeg",
+      "alt": "Packing List with status Dispatched"
+    },
+    {
+      "type": "h3",
+      "text": "A.3 Receiving the Packing List on the Portal",
+      "id": "a-3-receiving-the-packing-list-on-the-portal"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After the Packing List is dispatched, the requesting location confirms in the Portal that the items arrived. Only receive items in the Portal after they have physically arrived."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Packing List.",
+          "b": true
+        },
+        {
+          "t": " In the Portal sidebar, click "
+        },
+        {
+          "t": "Reports",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Packing list",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image30.jpeg",
+      "alt": "Step 1: Reports > Packing list in the Portal sidebar"
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "FOR RECEIVING",
+          "b": true
+        },
+        {
+          "t": " card on the Portal Dashboard also lists the Packing Lists coming to your location. You can click a Packing List there instead."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A "
+        },
+        {
+          "t": "Dispatched",
+          "b": true
+        },
+        {
+          "t": " status means the items are on their way. Click the Packing List number under "
+        },
+        {
+          "t": "Packing No.",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image31.jpeg",
+      "alt": "Step 1c: Packing List with Dispatched status"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ", click the request number under "
+        },
+        {
+          "t": "Request No.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image32.jpeg",
+      "alt": "Step 2: Request No. on the Packing List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Receive Requested Items.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image36.jpg",
+      "alt": "Step 3: Receive Requested Items button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Load the Packing List.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Receive Requested Items",
+          "i": true
+        },
+        {
+          "t": " window, type the Packing List number under "
+        },
+        {
+          "t": "Packing List No.",
+          "b": true
+        },
+        {
+          "t": " (4a), then click "
+        },
+        {
+          "t": "Enter",
+          "b": true
+        },
+        {
+          "t": " (4b). The matching lines are ticked and "
+        },
+        {
+          "t": "Qty To Receive",
+          "b": true
+        },
+        {
+          "t": " fills in automatically."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image37.jpg",
+      "alt": "Step 4: entering the Packing List No."
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Check that the lines you physically received are ticked (5a). Under "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": ", enter the quantity that actually arrived (5b). Then click "
+        },
+        {
+          "t": "Receive [number] selected item(s)",
+          "b": true
+        },
+        {
+          "t": " (5c)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Example:",
+          "b": true
+        },
+        {
+          "t": " You requested 10 and Qty To Receive shows 10, but only 6 arrived. Enter 6 in Qty Received so the Portal matches what you actually received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image38.jpg",
+      "alt": "Step 5: Qty Received and the Receive button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Confirm Receipt",
+          "i": true
+        },
+        {
+          "t": " message, click "
+        },
+        {
+          "t": "Yes, Confirm",
+          "b": true
+        },
+        {
+          "t": " (5d)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image39.jpg",
+      "alt": "Step 5d: Yes, Confirm"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the Qty Received column.",
+          "b": true
+        },
+        {
+          "t": " The message \"Receipt Confirmed\" appears, and "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": " under Request Items updates to match what you received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image40.jpg",
+      "alt": "Step 6: Qty Received updated"
+    },
+    {
+      "type": "h3",
+      "text": "A.4 Completing a Request",
+      "id": "a-4-completing-a-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Once the requester has received the items, close the request so it no longer shows as in progress."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the request.",
+          "b": true
+        },
+        {
+          "t": " You can complete a request in Business Central or in the Portal:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Business Central:",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) at the top, type "
+        },
+        {
+          "t": "Request List",
+          "b": true
+        },
+        {
+          "t": ", and open it. Find the request and click its number."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Portal:",
+          "b": true
+        },
+        {
+          "t": " Open the request from the Portal."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click Complete.",
+          "b": true
+        },
+        {
+          "t": " The request is concluded."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Only click "
+        },
+        {
+          "t": "Complete",
+          "b": true
+        },
+        {
+          "t": " after the items have been received. Completing the request closes it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image41.png",
+      "alt": "Step 2: Complete button on the request"
+    },
+    {
+      "type": "h2",
+      "text": "B. Processing a Request with No Stock",
+      "id": "b-processing-a-request-with-no-stock"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when a Stock request needs items bought. It applies to all Stock request types except Warehouse requests. If the items are already in stock, skip this section and process it with a Picking List instead (Section A)."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "B.1 Sending a Request to Purchasing",
+      "id": "b-1-sending-a-request-to-purchasing"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the requests to process.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, under "
+        },
+        {
+          "t": "REQUISITION",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "TO PROCESS",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image42.jpg",
+      "alt": "Step 1: TO PROCESS card on the Warehouse Dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " In the Request list, find the request and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image43.jpg",
+      "alt": "Step 2: request number in the Request List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Request to Purchase.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image44.jpg",
+      "alt": "Step 3: Request to Purchase button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Select the lines to purchase.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Purchase Request",
+          "i": true
+        },
+        {
+          "t": " window, tick the item lines you want to send to Purchasing under the "
+        },
+        {
+          "t": "Select",
+          "b": true
+        },
+        {
+          "t": " column (4a). Then drag the horizontal scroll bar to the right until "
+        },
+        {
+          "t": "Purchase Request Qty",
+          "b": true
+        },
+        {
+          "t": " appears (4b)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " Before ticking a line, check its "
+        },
+        {
+          "t": "Inventory Qty",
+          "b": true
+        },
+        {
+          "t": " column. If there is enough stock, don't send it to Purchasing. Create a Picking List instead (see Section A)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image45.jpg",
+      "alt": "Step 4: Select column ticked and the horizontal scroll bar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter the quantity.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Purchase Request Qty",
+          "b": true
+        },
+        {
+          "t": ", type the quantity to purchase."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " Purchase Request Qty can only be edited on lines ticked in the Select column. If you can't type in it, tick the line first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image46.jpg",
+      "alt": "Steps 5 and 6a: Purchase Request Qty filled in and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Confirm.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (6a). A message lists the items sent to Purchasing. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " again to close it (6b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image47.jpg",
+      "alt": "Step 6b: message confirming the request was sent to purchasing"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Check that it was sent.",
+          "b": true
+        },
+        {
+          "t": " Open the request's "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": " and look for the log entry showing it was sent to Purchasing."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image48.jpg",
+      "alt": "Step 7: Activities entry showing the request was sent to purchasing"
+    },
+    {
+      "type": "h3",
+      "text": "B.2 Receiving Purchased Items",
+      "id": "b-2-receiving-purchased-items"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "When purchased items arrive at the warehouse, record them on the Warehouse Receipt so they are added to stock."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the receipts waiting to be received.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, under "
+        },
+        {
+          "t": "WAREHOUSE RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "TO RECEIVE",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image49.jpg",
+      "alt": "Step 1: TO RECEIVE card under Warehouse Receiving"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Find the Warehouse Receipt.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) and type the Purchase Order number from the physical document (2a). Then click the receipt number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image50.jpg",
+      "alt": "Step 2: search by PO number and the receipt number"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3 (optional). Attach documents.",
+          "b": true
+        },
+        {
+          "t": " To attach a scan of the physical PO or delivery receipt, open the "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " tab on the right (3a). Click the large "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " heading (3b), then choose "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " (3c) and select the file."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image51.jpg",
+      "alt": "Steps 3a and 3b: Attachments tab and heading"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image52.jpg",
+      "alt": "Step 3c: Upload files"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Go to the Lines.",
+          "b": true
+        },
+        {
+          "t": " Scroll down to "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ". Drag the horizontal scroll bar to the right until "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Qty. to Receive",
+          "b": true
+        },
+        {
+          "t": " appear."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the Lines area is too narrow, click the "
+        },
+        {
+          "t": "ⓘ",
+          "b": true
+        },
+        {
+          "t": " icon at the top right of the page to hide the side panel."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image53.jpg",
+      "alt": "Step 4: horizontal scroll bar under Lines"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Choose the bin.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " cell for each line (5a) and select the bin where the item will be stored (5b)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the item has been received before, its Bin Code is already filled in with its default bin. You can keep it or choose a different one. New items have no default, so you must select a bin."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image54.jpg",
+      "alt": "Step 5: Bin Code dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Compare "
+        },
+        {
+          "t": "Qty. to Receive",
+          "b": true
+        },
+        {
+          "t": " with the actual quantities on the physical document. If fewer items arrived, change the number to match."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If you receive less than the full quantity (for example, 5 of 10), the Warehouse Receipt stays open after posting until the rest arrives. Each partial receipt creates its own Posted Warehouse Receipt, so search by the PO number to find all of them."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click Post Receipt.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image55.jpg",
+      "alt": "Steps 6 and 7: Qty. to Receive and the Post Receipt button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Click Yes",
+          "b": true
+        },
+        {
+          "t": " to post the receipt."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image56.jpg",
+      "alt": "Step 8: Yes on the confirmation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Click OK.",
+          "b": true
+        },
+        {
+          "t": " The message confirms the receipt was posted. When the full quantity is received, the Warehouse Receipt is removed from the TO RECEIVE list."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image57.jpg",
+      "alt": "Step 9: OK on the posted message"
+    },
+    {
+      "type": "h3",
+      "text": "B.3 Sending Received Items to the Dispatch Area",
+      "id": "b-3-sending-received-items-to-the-dispatch-area"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After purchased items are received, move them to the Dispatch Area so they can be packed and sent to the requesting site."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the received receipts.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, under "
+        },
+        {
+          "t": "WAREHOUSE RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "RECEIVED",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image58.jpg",
+      "alt": "Step 1: RECEIVED card under Warehouse Receiving"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Find the Posted Warehouse Receipt.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) and type the Purchase Order number (2a). Then click the receipt number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image59.jpg",
+      "alt": "Step 2: search by PO number and the receipt number"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Issuance (Move to Dispatch Area).",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Use "
+        },
+        {
+          "t": "Issuance (Move to Dispatch Area)",
+          "b": true
+        },
+        {
+          "t": " when the items are going to a project site. Use "
+        },
+        {
+          "t": "Move to Warehouse Storage Bin",
+          "b": true
+        },
+        {
+          "t": " instead when the items are company stock to be kept for later use."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image60.jpg",
+      "alt": "Step 3: Issuance (Move to Dispatch Area) and Move to Warehouse Storage Bin buttons"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Choose the lines.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Get Request Lines",
+          "i": true
+        },
+        {
+          "t": " window, tick the lines to move (4a). To select several, click the "
+        },
+        {
+          "t": "⋮",
+          "b": true
+        },
+        {
+          "t": " next to a line and choose "
+        },
+        {
+          "t": "Select More",
+          "b": true
+        },
+        {
+          "t": ". Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image61.jpg",
+      "alt": "Step 4: lines ticked and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Click Yes.",
+          "b": true
+        },
+        {
+          "t": " The message lists the items about to be moved. Check them, then click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image62.jpg",
+      "alt": "Step 5: Yes on the confirmation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Click OK.",
+          "b": true
+        },
+        {
+          "t": " The message confirms the items were moved and shows the Picking List number created for them."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image63.jpg",
+      "alt": "Step 6: OK on the confirmation message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Dispatch Area for the requesting location opens, and the received items now appear in its Lines. To pack and dispatch them, continue to B.4 below (same steps as "
+        },
+        {
+          "t": "A.2 Moving Items from the Dispatch Area to a Packing List)",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image64.jpg",
+      "alt": "Dispatch Area showing the moved items"
+    },
+    {
+      "type": "h3",
+      "text": "B.4 Moving Items from the Dispatch Area to a Packing List",
+      "id": "b-4-moving-items-from-the-dispatch-area-to-a-packing-list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After the received items reach the Dispatch Area, group them on a Packing List and dispatch them to the requesting location."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Dispatch Area.",
+          "b": true
+        },
+        {
+          "t": " On the sidebar, click "
+        },
+        {
+          "t": "Dispatch Area",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image65.jpg",
+      "alt": "Step 1: Dispatch Area in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the location.",
+          "b": true
+        },
+        {
+          "t": " Click the location's name under "
+        },
+        {
+          "t": "Request Location",
+          "b": true
+        },
+        {
+          "t": " (for example, DIDIPIO)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image66.jpg",
+      "alt": "Step 2: request location in the Dispatch Areas list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Create the Packing List.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ", select the item to pack. The → arrow marks the selected line (3a). To select several, hold "
+        },
+        {
+          "t": "Ctrl",
+          "b": true
+        },
+        {
+          "t": " and click each line. Then click "
+        },
+        {
+          "t": "Create Packing List",
+          "b": true
+        },
+        {
+          "t": " (3b)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the location already has an open Packing List, the selected items are added to that list instead of a new one. Check "
+        },
+        {
+          "t": "No. of Open Packing Lists",
+          "b": true
+        },
+        {
+          "t": " on the Dispatch Area page first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image67.jpg",
+      "alt": "Step 3: selected line and the Create Packing List button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Add more items.",
+          "b": true
+        },
+        {
+          "t": " The new Packing List opens. To add more items from the Dispatch Area, click "
+        },
+        {
+          "t": "Get Items to Pack",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image68.jpg",
+      "alt": "Step 4: Get Items to Pack button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Choose the items.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Items in Dispatch Area",
+          "i": true
+        },
+        {
+          "t": " window, select one item, or hold "
+        },
+        {
+          "t": "Ctrl",
+          "b": true
+        },
+        {
+          "t": " to select several (5a). Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image69.jpg",
+      "alt": "Step 5: item selected and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6 (optional). Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " The added item now appears under Lines. Type any note for the Packing List in "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image70.jpg",
+      "alt": "Step 6: Remarks filled in and the added line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click Dispatch.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image71.jpg",
+      "alt": "Step 7: Dispatch button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Click Yes",
+          "b": true
+        },
+        {
+          "t": " to dispatch the Packing List. This issues the packed items out of the dispatch area bin."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image72.jpg",
+      "alt": "Step 8: Yes on the confirmation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Click OK",
+          "b": true
+        },
+        {
+          "t": " on the message confirming the Packing List was dispatched."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image73.jpg",
+      "alt": "Step 9: OK on the confirmation message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Packing List's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Dispatched",
+          "b": true
+        },
+        {
+          "t": ", with the Dispatch Date and Dispatched By filled in."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image74.jpg",
+      "alt": "Packing List with status Dispatched"
+    },
+    {
+      "type": "h3",
+      "text": "B.5 Receiving the Packing List on the Portal",
+      "id": "b-5-receiving-the-packing-list-on-the-portal"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After the Packing List is dispatched, the requesting location confirms in the Portal that the items arrived. Only receive items in the Portal after they have physically arrived."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Packing List.",
+          "b": true
+        },
+        {
+          "t": " In the Portal sidebar, click "
+        },
+        {
+          "t": "Reports",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Packing list",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image33.jpeg",
+      "alt": "Step 1: Reports > Packing list in the Portal sidebar"
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "FOR RECEIVING",
+          "b": true
+        },
+        {
+          "t": " card on the Portal Dashboard also lists the Packing Lists coming to your location. You can click a Packing List there instead."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A "
+        },
+        {
+          "t": "Dispatched",
+          "b": true
+        },
+        {
+          "t": " status means the items are on their way. Click the Packing List number under "
+        },
+        {
+          "t": "Packing No.",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image34.jpeg",
+      "alt": "Step 1c: Packing List with Dispatched status"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ", click the request number under "
+        },
+        {
+          "t": "Request No.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image35.jpeg",
+      "alt": "Step 2: Request No. on the Packing List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Receive Requested Items.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image36.jpg",
+      "alt": "Step 3: Receive Requested Items button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Load the Packing List.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Receive Requested Items",
+          "i": true
+        },
+        {
+          "t": " window, type the Packing List number under "
+        },
+        {
+          "t": "Packing List No.",
+          "b": true
+        },
+        {
+          "t": " (4a), then click "
+        },
+        {
+          "t": "Enter",
+          "b": true
+        },
+        {
+          "t": " (4b). The matching lines are ticked and "
+        },
+        {
+          "t": "Qty To Receive",
+          "b": true
+        },
+        {
+          "t": " fills in automatically."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image37.jpg",
+      "alt": "Step 4: entering the Packing List No."
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Check that the lines you physically received are ticked (5a). Under "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": ", enter the quantity that actually arrived (5b). Then click "
+        },
+        {
+          "t": "Receive [number] selected item(s)",
+          "b": true
+        },
+        {
+          "t": " (5c)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Example:",
+          "b": true
+        },
+        {
+          "t": " You requested 10 and Qty To Receive shows 10, but only 6 arrived. Enter 6 in Qty Received so the Portal matches what you actually received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image38.jpg",
+      "alt": "Step 5: Qty Received and the Receive button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Confirm Receipt",
+          "i": true
+        },
+        {
+          "t": " message, click "
+        },
+        {
+          "t": "Yes, Confirm",
+          "b": true
+        },
+        {
+          "t": " (5d)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image39.jpg",
+      "alt": "Step 5d: Yes, Confirm"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the Qty Received column.",
+          "b": true
+        },
+        {
+          "t": " The message \"Receipt Confirmed\" appears, and "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": " under Request Items updates to match what you received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image40.jpg",
+      "alt": "Step 6: Qty Received updated"
+    },
+    {
+      "type": "h3",
+      "text": "B.6 Completing a Request",
+      "id": "b-6-completing-a-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Once the requester has received the items, close the request so it no longer shows as in progress."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the request.",
+          "b": true
+        },
+        {
+          "t": " You can complete a request in Business Central or in the Portal:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Business Central:",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) at the top, type "
+        },
+        {
+          "t": "Request List",
+          "b": true
+        },
+        {
+          "t": ", and open it. Find the request and click its number."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Portal:",
+          "b": true
+        },
+        {
+          "t": " Open the request from the Portal."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click Complete.",
+          "b": true
+        },
+        {
+          "t": " The request is concluded."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Only click "
+        },
+        {
+          "t": "Complete",
+          "b": true
+        },
+        {
+          "t": " after the items have been received. Completing the request closes it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image41.png",
+      "alt": "Step 2: Complete button on the request"
+    },
+    {
+      "type": "h2",
+      "text": "C. Processing Non-stock Items",
+      "id": "c-processing-non-stock-items"
+    },
+    {
+      "type": "h3",
+      "text": "C.1 Receiving Non-stock Items",
+      "id": "c-1-receiving-non-stock-items"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Non-stock items (G/L Account lines) are received directly on the Purchase Order, not through a Warehouse Receipt."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Purchase Orders waiting to be received.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, under "
+        },
+        {
+          "t": "NON-STOCK RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "TO RECEIVE",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image75.jpg",
+      "alt": "Step 1: TO RECEIVE card under Non-stock Receiving"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Find the Purchase Order.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) and type the Purchase Order number (2a). Then click the PO number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image76.jpg",
+      "alt": "Step 2: search by PO number and the PO number"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3 (optional). Attach documents.",
+          "b": true
+        },
+        {
+          "t": " To attach a scan of the physical PO or delivery receipt, click the "
+        },
+        {
+          "t": "∨",
+          "b": true
+        },
+        {
+          "t": " next to "
+        },
+        {
+          "t": "Details",
+          "b": true
+        },
+        {
+          "t": " on the right (3a) and choose "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " (3b). Click the "
+        },
+        {
+          "t": "Documents",
+          "b": true
+        },
+        {
+          "t": " heading (3c), then choose "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " (3d) and select the file."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image77.jpg",
+      "alt": "Steps 3a and 3b: switch the side panel to Attachments"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image78.jpg",
+      "alt": "Steps 3c and 3d: Documents heading and Upload files"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Show all General fields.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "General",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Show more",
+          "b": true
+        },
+        {
+          "t": " if you can't see "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image79.jpg",
+      "alt": "Step 4: Show more on the General tab"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Set the Posting Date.",
+          "b": true
+        },
+        {
+          "t": " Change "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " to the date on the physical PO or delivery document."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image80.jpg",
+      "alt": "Step 5: Posting Date field"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Scroll down to "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ". Drag the horizontal scroll bar to the right until "
+        },
+        {
+          "t": "Qty. to Receive",
+          "b": true
+        },
+        {
+          "t": " appears. Compare it with the physical document and change it if fewer items arrived."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the Lines area is too narrow, click the "
+        },
+        {
+          "t": "ⓘ",
+          "b": true
+        },
+        {
+          "t": " icon at the top right of the page to hide the side panel."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image81.jpg",
+      "alt": "Step 6: horizontal scroll bar under Lines"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image82.jpg",
+      "alt": "Step 6: Qty. to Receive column"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Post the receipt.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Post...",
+          "b": true
+        },
+        {
+          "t": " (7a). In the dialog, select "
+        },
+        {
+          "t": "Receive",
+          "b": true
+        },
+        {
+          "t": " (7b), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (7c)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Important:",
+          "b": true
+        },
+        {
+          "t": " Select "
+        },
+        {
+          "t": "Receive",
+          "b": true
+        },
+        {
+          "t": " only. The dialog may default to "
+        },
+        {
+          "t": "Receive and Invoice",
+          "b": true
+        },
+        {
+          "t": ". Invoicing is handled by the Purchasing department."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image83.jpg",
+      "alt": "Step 7a: Post... button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image84.jpg",
+      "alt": "Steps 7b and 7c: Receive option and the OK button"
+    },
+    {
+      "type": "h3",
+      "text": "C.2 Sending Non-stock Items to the Dispatch Area",
+      "id": "c-2-sending-non-stock-items-to-the-dispatch-area"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After the Purchase Order is received, move the non-stock items to the Dispatch Area from the Posted Purchase Receipt."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the received non-stock receipts.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, under "
+        },
+        {
+          "t": "NON-STOCK RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "RECEIVED",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image85.jpg",
+      "alt": "Step 1: RECEIVED card under Non-stock Receiving"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Find the Posted Purchase Receipt.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) and type the Purchase Order number (2a). Then click the receipt number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image86.jpg",
+      "alt": "Step 2: search by PO number and the receipt number"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Issuance (Move to Dispatch Area).",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image87.jpg",
+      "alt": "Step 3: Issuance (Move to Dispatch Area) button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Choose the lines.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Get Receipt Lines Without Request",
+          "i": true
+        },
+        {
+          "t": " window, tick the lines to move under "
+        },
+        {
+          "t": "Select",
+          "b": true
+        },
+        {
+          "t": " (4a). Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image88.jpg",
+      "alt": "Step 4: lines ticked and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Click Yes.",
+          "b": true
+        },
+        {
+          "t": " The message lists the items about to be moved. Check them, then click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image89.jpg",
+      "alt": "Step 5: Yes on the confirmation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Click OK.",
+          "b": true
+        },
+        {
+          "t": " The message confirms the items were moved and shows the Picking List number created for them."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image90.jpg",
+      "alt": "Step 6: OK on the confirmation message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Return to the Posted Purchase Receipt.",
+          "b": true
+        },
+        {
+          "t": " The Dispatch Area page opens. Click the "
+        },
+        {
+          "t": "back arrow",
+          "b": true
+        },
+        {
+          "t": " at the top left to return to the receipt."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image91.jpg",
+      "alt": "Step 7: back arrow on the Dispatch Area page"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Mark the receipt as Received.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "General",
+          "b": true
+        },
+        {
+          "t": " tab, turn on "
+        },
+        {
+          "t": "Received",
+          "b": true
+        },
+        {
+          "t": ". The "
+        },
+        {
+          "t": "Issuance (Move to Dispatch Area)",
+          "b": true
+        },
+        {
+          "t": " button is then disabled, and the receipt moves to the "
+        },
+        {
+          "t": "ISSUANCE CREATED",
+          "b": true
+        },
+        {
+          "t": " card on the dashboard."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image92.jpg",
+      "alt": "Step 8: Received turned on and Issuance disabled"
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " To check whether a receipt has been issued, look at "
+        },
+        {
+          "t": "Picking Lists",
+          "b": true
+        },
+        {
+          "t": " in the side panel on the right. It shows the Picking List created for the items and its status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image93.jpg",
+      "alt": "Picking Lists in the side panel"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The items are now in the Dispatch Area. To pack and dispatch them, continue to C.3 below."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "C.3 Moving Items from the Dispatch Area to a Packing List",
+      "id": "c-3-moving-items-from-the-dispatch-area-to-a-packing-list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After the non-stock items reach the Dispatch Area, group them on a Packing List and dispatch them to the requesting location."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Dispatch Area.",
+          "b": true
+        },
+        {
+          "t": " On the sidebar, click "
+        },
+        {
+          "t": "Dispatch Area",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image65.jpg",
+      "alt": "Step 1: Dispatch Area in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the location.",
+          "b": true
+        },
+        {
+          "t": " Click the location's name under "
+        },
+        {
+          "t": "Request Location",
+          "b": true
+        },
+        {
+          "t": " (for example, DIDIPIO)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image66.jpg",
+      "alt": "Step 2: request location in the Dispatch Areas list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Create the Packing List.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ", select the item to pack. The → arrow marks the selected line (3a). To select several, hold "
+        },
+        {
+          "t": "Ctrl",
+          "b": true
+        },
+        {
+          "t": " and click each line. Then click "
+        },
+        {
+          "t": "Create Packing List",
+          "b": true
+        },
+        {
+          "t": " (3b)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the location already has an open Packing List, the selected items are added to that list instead of a new one. Check "
+        },
+        {
+          "t": "No. of Open Packing Lists",
+          "b": true
+        },
+        {
+          "t": " on the Dispatch Area page first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image94.jpg",
+      "alt": "Step 3: selected line and the Create Packing List button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Add more items.",
+          "b": true
+        },
+        {
+          "t": " The new Packing List opens. To add more items from the Dispatch Area, click "
+        },
+        {
+          "t": "Get Items to Pack",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image95.jpg",
+      "alt": "Step 4: Get Items to Pack button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Choose the items.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Items in Dispatch Area",
+          "i": true
+        },
+        {
+          "t": " window, select one item, or hold "
+        },
+        {
+          "t": "Ctrl",
+          "b": true
+        },
+        {
+          "t": " to select several (5a). Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image96.jpg",
+      "alt": "Step 5: item selected and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6 (optional). Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " The added item now appears under Lines. Type any note for the Packing List in "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image97.jpg",
+      "alt": "Step 6: Remarks filled in and the added line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click Dispatch.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image98.jpg",
+      "alt": "Step 7: Dispatch button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Click Yes",
+          "b": true
+        },
+        {
+          "t": " to dispatch the Packing List. This issues the packed items out of the dispatch area bin."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image99.jpg",
+      "alt": "Step 8: Yes on the confirmation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Click OK",
+          "b": true
+        },
+        {
+          "t": " on the message confirming the Packing List was dispatched."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image100.jpg",
+      "alt": "Step 9: OK on the confirmation message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Packing List's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Dispatched",
+          "b": true
+        },
+        {
+          "t": ", with the Dispatch Date and Dispatched By filled in."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image101.jpg",
+      "alt": "Packing List with status Dispatched"
+    },
+    {
+      "type": "h3",
+      "text": "C.4 Receiving the Packing List on the Portal",
+      "id": "c-4-receiving-the-packing-list-on-the-portal"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After the Packing List is dispatched, the requesting location confirms in the Portal that the items arrived. Only receive items in the Portal after they have physically arrived."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Packing List.",
+          "b": true
+        },
+        {
+          "t": " In the Portal sidebar, click "
+        },
+        {
+          "t": "Reports",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Packing list",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image102.jpg",
+      "alt": "Step 1: Reports > Packing list in the Portal sidebar"
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "FOR RECEIVING",
+          "b": true
+        },
+        {
+          "t": " card on the Portal Dashboard also lists the Packing Lists coming to your location. You can click a Packing List there instead."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A "
+        },
+        {
+          "t": "Dispatched",
+          "b": true
+        },
+        {
+          "t": " status means the items are on their way. Click the Packing List number under "
+        },
+        {
+          "t": "Packing No.",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image103.jpg",
+      "alt": "Step 1c: Packing List with Dispatched status"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ", click the request number under "
+        },
+        {
+          "t": "Request No.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image104.jpg",
+      "alt": "Step 2: Request No. on the Packing List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Receive Requested Items.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image105.jpg",
+      "alt": "Step 3: Receive Requested Items button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Load the Packing List.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Receive Requested Items",
+          "i": true
+        },
+        {
+          "t": " window, type the Packing List number under "
+        },
+        {
+          "t": "Packing List No.",
+          "b": true
+        },
+        {
+          "t": " (4a), then click "
+        },
+        {
+          "t": "Enter",
+          "b": true
+        },
+        {
+          "t": " (4b). The matching lines are ticked and "
+        },
+        {
+          "t": "Qty To Receive",
+          "b": true
+        },
+        {
+          "t": " fills in automatically."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image106.jpg",
+      "alt": "Step 4: entering the Packing List No."
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the request has many lines, scroll down in the window. The lines from the Packing List are ticked and shown in green."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Check that the lines you physically received are ticked (5a). Under "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": ", enter the quantity that actually arrived (5b). Then click "
+        },
+        {
+          "t": "Receive [number] selected item(s)",
+          "b": true
+        },
+        {
+          "t": " (5c)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Example:",
+          "b": true
+        },
+        {
+          "t": " You requested 10 and Qty To Receive shows 10, but only 6 arrived. Enter 6 in Qty Received so the Portal matches what you actually received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image107.jpg",
+      "alt": "Step 5: Qty Received and the Receive button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Confirm Receipt",
+          "i": true
+        },
+        {
+          "t": " message, click "
+        },
+        {
+          "t": "Yes, Confirm",
+          "b": true
+        },
+        {
+          "t": " (5d)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image108.jpg",
+      "alt": "Step 5d: Yes, Confirm"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the Qty Received column.",
+          "b": true
+        },
+        {
+          "t": " The message \"Receipt Confirmed\" appears, and "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": " under Request Items updates to match what you received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image109.jpg",
+      "alt": "Step 6: Qty Received updated"
+    },
+    {
+      "type": "h3",
+      "text": "C.5 Completing a Request",
+      "id": "c-5-completing-a-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Once the requester has received the items, close the request so it no longer shows as in progress."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the request.",
+          "b": true
+        },
+        {
+          "t": " You can complete a request in Business Central or in the Portal:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Business Central:",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) at the top, type "
+        },
+        {
+          "t": "Request List",
+          "b": true
+        },
+        {
+          "t": ", and open it. Find the request and click its number."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Portal:",
+          "b": true
+        },
+        {
+          "t": " Open the request from the Portal."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click Complete.",
+          "b": true
+        },
+        {
+          "t": " The request is concluded."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Only click "
+        },
+        {
+          "t": "Complete",
+          "b": true
+        },
+        {
+          "t": " after the items have been received. Completing the request closes it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image41.png",
+      "alt": "Step 2: Complete button on the request"
+    },
+    {
+      "type": "h2",
+      "text": "D. Request for Stock",
+      "id": "d-request-for-stock"
+    },
+    {
+      "type": "h3",
+      "text": "D.1 Sending a Request to Stock",
+      "id": "d-1-sending-a-request-to-stock"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to replenish warehouse stock. Request to Stock doesn't go to Purchasing yet. It adds the selected lines to a pool on the Portal's Warehouse request page. The Warehouse then pulls them into a Warehouse request and sends that for approval (see D.2). Once approved, it goes to Purchasing automatically. These items can't be issued or dispatched from the original request."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the requests to process.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse dashboard, under "
+        },
+        {
+          "t": "REQUISITION",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "TO PROCESS",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image110.jpg",
+      "alt": "Step 1: TO PROCESS card on the Warehouse dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Request List",
+          "b": true
+        },
+        {
+          "t": ", click the highlighted request number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image111.jpg",
+      "alt": "Step 2: request number in the Request List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Request to Stock.",
+          "b": true
+        },
+        {
+          "t": " On the request page, click "
+        },
+        {
+          "t": "Request to Stock",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image112.jpg",
+      "alt": "Step 3: Request to Stock button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Select the lines to request.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Replenishment Request",
+          "i": true
+        },
+        {
+          "t": " window, tick the item lines you want to request under the "
+        },
+        {
+          "t": "Select",
+          "b": true
+        },
+        {
+          "t": " column (4a). Then drag the horizontal scroll bar to the right until "
+        },
+        {
+          "t": "Stock Request Qty",
+          "b": true
+        },
+        {
+          "t": " appears (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image113.jpg",
+      "alt": "Step 4: Select checkbox and horizontal scroll bar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter the quantity.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Stock Request Qty",
+          "b": true
+        },
+        {
+          "t": ", type the quantity to request."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " Stock Request Qty can only be edited on lines ticked in the Select column. If you can't type in it, tick the line first."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Click OK.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " to send the request (6a in the screenshot below)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image114.jpg",
+      "alt": "Steps 5 and 6: Stock Request Qty and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Check the Activities log.",
+          "b": true
+        },
+        {
+          "t": " In the side panel, under "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": ", a new entry \"requested stock replenishment\" appears. Click "
+        },
+        {
+          "t": "See more",
+          "b": true
+        },
+        {
+          "t": " to see the item and the Stock Request Qty that was sent. Then continue to D.2 below."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image115.jpg",
+      "alt": "Step 7: Activities entry for the stock replenishment"
+    },
+    {
+      "type": "h3",
+      "text": "D.2 Creating a Warehouse Request",
+      "id": "d-2-creating-a-warehouse-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This is done in the Portal. Every Request to Stock (D.1) is pooled on the Warehouse request page. Clicking "
+        },
+        {
+          "t": "Get Stock Request",
+          "b": true
+        },
+        {
+          "t": " fills in the request lines from all the Requests to Stock that were sent."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Get Stock Request can only pull the pooled lines once. If you delete the warehouse request after getting the lines, you can't get them again on a new request, so check everything before you continue."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Warehouse request page.",
+          "b": true
+        },
+        {
+          "t": " In the Portal sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Warehouse",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image116.jpg",
+      "alt": "Step 1: OPEX > Stock > Warehouse in the Portal sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create a new warehouse request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Warehouse",
+          "b": true
+        },
+        {
+          "t": " (2a)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image117.jpg",
+      "alt": "Step 2a: Create Warehouse button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Create Warehouse",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in Draft status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image118.jpg",
+      "alt": "Step 2b: Confirm in the Create Warehouse dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image119.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Enter the remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": ", type a short description of the request."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image120.jpg",
+      "alt": "Step 4: Remarks field"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Get the stock request lines.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Get Stock Request",
+          "b": true
+        },
+        {
+          "t": " (5a)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image121.jpg",
+      "alt": "Step 5a: Get Stock Request button"
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If you just typed in Remarks, the first click may only save the remarks (\"Remarks Updated\"). Click "
+        },
+        {
+          "t": "Get Stock Request",
+          "b": true
+        },
+        {
+          "t": " again to open the dialog."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In the dialog, click "
+        },
+        {
+          "t": "Get Stock Request",
+          "b": true
+        },
+        {
+          "t": " again to confirm (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image122.jpg",
+      "alt": "Step 5b: confirming Get Stock Request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The items from the Requests to Stock appear under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image123.jpg",
+      "alt": "Request Items filled in from the Requests to Stock"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Fill in the required fields on each line.",
+          "b": true
+        },
+        {
+          "t": " Drag the horizontal scroll bar under Request Items to the right. On every line, select the "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (6a) and "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (6b). Both are required (marked with *)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image124.jpg",
+      "alt": "Step 6: Project and Asset ID on each line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Send for approval.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Send for Approval",
+          "b": true
+        },
+        {
+          "t": " (7a)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image125.jpg",
+      "alt": "Step 7a: Send for Approval button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Select Approver",
+          "i": true
+        },
+        {
+          "t": " dialog, choose "
+        },
+        {
+          "t": "Operations",
+          "b": true
+        },
+        {
+          "t": " (7b), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (7c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image126.jpg",
+      "alt": "Steps 7b and 7c: choosing the approver and clicking OK"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The status changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " and the Approver shows "
+        },
+        {
+          "t": "Operations",
+          "b": true
+        },
+        {
+          "t": ". Once approved, the request goes to Purchasing automatically. There's no need to click Request to Purchase."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image127.jpg",
+      "alt": "Request now Pending Approval, routed to Operations"
+    },
+    {
+      "type": "h3",
+      "text": "D.3 Receiving Warehouse Stock Items",
+      "id": "d-3-receiving-warehouse-stock-items"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Once Purchasing creates the Purchase Order and Warehouse Receipt, the Warehouse receives the items the same way as in B.2. On these receipts, "
+        },
+        {
+          "t": "Whse. Replenishment",
+          "b": true
+        },
+        {
+          "t": " is turned on."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the receipts waiting to be received.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, under "
+        },
+        {
+          "t": "WAREHOUSE RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "TO RECEIVE",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image128.jpg",
+      "alt": "Step 1: TO RECEIVE card"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Find the Warehouse Receipt.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) and type the Purchase Order number from the physical document (2a). Then click the receipt number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image129.jpg",
+      "alt": "Step 2: searching by PO number and opening the receipt"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3 (optional). Attach documents.",
+          "b": true
+        },
+        {
+          "t": " To attach a scan of the physical PO or delivery receipt, open the "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " tab on the right (3a). Click the large "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " heading (3b), then choose "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " (3c) and select the file."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image130.jpg",
+      "alt": "Steps 3a and 3b: Attachments tab and heading"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image131.jpg",
+      "alt": "Step 3c: Upload files"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Go to the Lines.",
+          "b": true
+        },
+        {
+          "t": " Scroll down to "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": ". Drag the horizontal scroll bar to the right until "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Qty. to Receive",
+          "b": true
+        },
+        {
+          "t": " appear."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the Lines area is too narrow, click the "
+        },
+        {
+          "t": "ⓘ",
+          "b": true
+        },
+        {
+          "t": " icon at the top right of the page to hide the side panel."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image132.jpg",
+      "alt": "Step 4: Bin Code and Qty. to Receive columns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Choose the bin.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " cell for each line (5a) and select the bin where the item will be stored (5b)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the item has been received before, its Bin Code is already filled in with its default bin. You can keep it or choose a different one. New items have no default, so you must select a bin."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image133.jpg",
+      "alt": "Step 5: choosing the bin"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Compare "
+        },
+        {
+          "t": "Qty. to Receive",
+          "b": true
+        },
+        {
+          "t": " with the actual quantities on the physical document. If fewer items arrived, change the number to match."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If you receive less than the full quantity (for example, 5 of 10), the Warehouse Receipt stays open after posting until the rest arrives. Each partial receipt creates its own Posted Warehouse Receipt, so search by the PO number to find all of them."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image134.jpg",
+      "alt": "Step 6: Qty. to Receive"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click Post Receipt.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image135.jpg",
+      "alt": "Step 7: Post Receipt"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Click Yes",
+          "b": true
+        },
+        {
+          "t": " to post the receipt."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image136.jpg",
+      "alt": "Step 8: Yes to post"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Click OK.",
+          "b": true
+        },
+        {
+          "t": " The message confirms the receipt was posted. When the full quantity is received, the Warehouse Receipt is removed from the TO RECEIVE list."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image137.jpg",
+      "alt": "Step 9: posting confirmation"
+    },
+    {
+      "type": "h3",
+      "text": "D.4 Moving Received Items to a Warehouse Storage Bin",
+      "id": "d-4-moving-received-items-to-a-warehouse-storage-bin"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Warehouse stock is kept for later use, so it is moved to a storage bin instead of the Dispatch Area."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the received receipts.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, under "
+        },
+        {
+          "t": "WAREHOUSE RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "RECEIVED",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image138.jpg",
+      "alt": "Step 1: RECEIVED card"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Find the Posted Warehouse Receipt.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " (magnifying glass) and type the Purchase Order number (2a). Then click the receipt number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image139.jpg",
+      "alt": "Step 2: searching by PO number and opening the posted receipt"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Move to Warehouse Storage Bin.",
+          "b": true
+        },
+        {
+          "t": " The side panel's "
+        },
+        {
+          "t": "Requests",
+          "b": true
+        },
+        {
+          "t": " list shows the Warehouse request the receipt belongs to."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image140.jpg",
+      "alt": "Step 3: Move to Warehouse Storage Bin"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Choose the lines.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Move to Warehouse Storage Bin",
+          "i": true
+        },
+        {
+          "t": " window, tick the lines to move under "
+        },
+        {
+          "t": "Select",
+          "b": true
+        },
+        {
+          "t": " (4a), or click "
+        },
+        {
+          "t": "Select All",
+          "b": true
+        },
+        {
+          "t": ". Then drag the horizontal scroll bar to the right until "
+        },
+        {
+          "t": "To Storage Bin Code",
+          "b": true
+        },
+        {
+          "t": " appears (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image141.jpg",
+      "alt": "Step 4: Select and the horizontal scroll bar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Choose the storage bin.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "To Storage Bin Code",
+          "b": true
+        },
+        {
+          "t": " cell (5a) and select the bin (5b). Use the same bin you chose on the Warehouse Receipt."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " To set the same bin on many lines at once, tick them and click "
+        },
+        {
+          "t": "Set To Bin on Selected Lines",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image142.jpg",
+      "alt": "Step 5: choosing the storage bin"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the quantity.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Qty. to Move",
+          "b": true
+        },
+        {
+          "t": " shows the quantity that will be moved. Change it if you are only moving part of it."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click OK.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image143.jpg",
+      "alt": "Steps 6 and 7: Qty. to Move and OK"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Click Yes.",
+          "b": true
+        },
+        {
+          "t": " The message lists the items, quantities and bins. Check them, then click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image144.jpg",
+      "alt": "Step 8: confirming the move"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Click OK.",
+          "b": true
+        },
+        {
+          "t": " The message confirms the lines were moved to the warehouse storage bin."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image145.jpg",
+      "alt": "Step 9: move confirmation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Where the receipt goes next.",
+          "b": true
+        },
+        {
+          "t": " After the move, the Posted Warehouse Receipt leaves the "
+        },
+        {
+          "t": "RECEIVED",
+          "b": true
+        },
+        {
+          "t": " card. To find it, go to the Warehouse Dashboard and, under "
+        },
+        {
+          "t": "WAREHOUSE RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "WAREHOUSE INVENTORY",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image146.jpg",
+      "alt": "WAREHOUSE INVENTORY on the Warehouse Dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The receipt is listed there, and "
+        },
+        {
+          "t": "Whse. Repl.",
+          "b": true
+        },
+        {
+          "t": " is ticked."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image147.jpg",
+      "alt": "The moved receipt listed under Warehouse Inventory"
+    }
+  ]
+}

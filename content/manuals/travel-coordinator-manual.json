@@ -1,0 +1,931 @@
+{
+  "slug": "travel-coordinator-manual",
+  "group": "Requisition",
+  "role": "Travel Coordinator",
+  "title": "Travel Coordinator Manual",
+  "description": "Handle travel-related requisitions and bookings.",
+  "source": "Travel Coordinator Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers sending Travel requests to the Travel Coordinator in the Purchase Requisition Portal. Travel requests ("
+        },
+        {
+          "t": "Travel - Site",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Travel - Admin",
+          "b": true
+        },
+        {
+          "t": ") are sent to the Travel Coordinator, then sent for approval. It has five sections: A. sending a request to the Travel Coordinator, B. sending a request for approval, C. sending a travel request to Finance, D. sending a travel request to Purchasing, and E. other features on the request page. Sections C and D are done in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 1a, 1b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Sending a Request to the Travel Coordinator",
+      "id": "a-sending-a-request-to-the-travel-coordinator"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for Travel - Site and Travel - Admin requests. Review each Pending Review request, then send it to the Travel Coordinator."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the request type.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Service",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Travel - Site",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Travel - Admin",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image1.png",
+      "alt": "Step 1: OPEX, Service, and Travel - Site or Travel - Admin in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Find a request with the status "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": " and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image2.png",
+      "alt": "Step 2: a Pending Review request number in the list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Review the request.",
+          "b": true
+        },
+        {
+          "t": " Check the details and the Request Items. If everything is correct, go to Step 4. If something is wrong, see "
+        },
+        {
+          "t": "Exception Handling: Sending a Request Back for Correction (Travel Coordinator)",
+          "i": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image3.png",
+      "alt": "Step 3: request details and Request Items to review"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Send to Travel Coordinator.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image4.png",
+      "alt": "Step 4: Send to Travel Coordinator button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Confirm.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Send to Travel Coordinator document?",
+          "i": true
+        },
+        {
+          "t": " window opens. Click "
+        },
+        {
+          "t": "Send to Travel Coordinator",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image5.png",
+      "alt": "Step 5: confirming in the Send to Travel Coordinator window"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the result.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "Send To Travel Coordinator Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears at the top. The "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " stays "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ", and the button changes to "
+        },
+        {
+          "t": "Send for Approval",
+          "b": true
+        },
+        {
+          "t": ". Next, send the request for approval (see B. Sending a Request for Approval)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image6.png",
+      "alt": "Step 6: confirmation message and the Send for Approval button"
+    },
+    {
+      "type": "h2",
+      "text": "B. Sending a Request for Approval",
+      "id": "b-sending-a-request-for-approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the request has been sent to the Travel Coordinator. The request is still Pending Review, and its page shows the "
+        },
+        {
+          "t": "Send for Approval",
+          "b": true
+        },
+        {
+          "t": " button."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the request type.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Service",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Travel - Site",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Travel - Admin",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image7.png",
+      "alt": "Step 1: OPEX, Service, and Travel - Site or Travel - Admin in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Find a request with the status "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": " and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image8.png",
+      "alt": "Step 2: a Pending Review request number in the list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Send for Approval.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image9.png",
+      "alt": "Step 3: Send for Approval button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Choose the approver.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Select Approver",
+          "i": true
+        },
+        {
+          "t": " window opens. Click the dropdown and choose the approver (4a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image10.png",
+      "alt": "Steps 4a and 4b: choosing the approver and clicking OK"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the result.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "Send For Approval Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears at the top. The "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": ", and the "
+        },
+        {
+          "t": "Approver",
+          "b": true
+        },
+        {
+          "t": " field shows the approver you chose. The request now waits for that approver."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image11.png",
+      "alt": "Step 5: confirmation message, Pending Approval status, and the approver"
+    },
+    {
+      "type": "h2",
+      "text": "C. Sending a Travel Request to Finance",
+      "id": "c-sending-a-travel-request-to-finance"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this in Business Central for approved travel requests."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the approved requests.",
+          "b": true
+        },
+        {
+          "t": " On the Travel dashboard, click "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image12.png",
+      "alt": "Step 1: the Approved tile on the Travel dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Click the highlighted request number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image13.png",
+      "alt": "Step 2: a request number in the Request List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3 (optional). Upload the travel documents.",
+          "b": true
+        },
+        {
+          "t": " If travel documents need to be attached, click "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " (3a), then "
+        },
+        {
+          "t": "Documents",
+          "b": true
+        },
+        {
+          "t": " (3b), then "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " (3c), and choose the files from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image14.png",
+      "alt": "Steps 3a to 3c: Attachments, Documents, and Upload files"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Send to Finance.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image15.png",
+      "alt": "Step 4: Send to Finance button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the result.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Details",
+          "b": true
+        },
+        {
+          "t": " (5a). Under "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": ", the message "
+        },
+        {
+          "t": "sent to finance",
+          "i": true
+        },
+        {
+          "t": " appears at the top (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image16.png",
+      "alt": "Steps 5a and 5b: Details tab and the sent to finance activity"
+    },
+    {
+      "type": "h2",
+      "text": "D. Sending a Travel Request to Purchasing",
+      "id": "d-sending-a-travel-request-to-purchasing"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this in Business Central for approved travel requests. The steps are the same as for Finance, but you click "
+        },
+        {
+          "t": "Send to Purchasing",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the approved requests.",
+          "b": true
+        },
+        {
+          "t": " On the Travel dashboard, click "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image17.png",
+      "alt": "Step 1: the Approved tile on the Travel dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Click the highlighted request number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image18.png",
+      "alt": "Step 2: a request number in the Request List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3 (optional). Upload the travel documents.",
+          "b": true
+        },
+        {
+          "t": " If travel documents need to be attached, click "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " (3a), then "
+        },
+        {
+          "t": "Documents",
+          "b": true
+        },
+        {
+          "t": " (3b), then "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " (3c), and choose the files from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image19.png",
+      "alt": "Steps 3a to 3c: Attachments, Documents, and Upload files"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Send to Purchasing.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image20.png",
+      "alt": "Step 4: Send to Purchasing button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the result.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Details",
+          "b": true
+        },
+        {
+          "t": " (5a). Under "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": ", the message "
+        },
+        {
+          "t": "Sent the request to purchasing",
+          "i": true
+        },
+        {
+          "t": " appears at the top (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image21.png",
+      "alt": "Steps 5a and 5b: Details tab and the sent to purchasing activity"
+    },
+    {
+      "type": "h2",
+      "text": "E. Other Features",
+      "id": "e-other-features"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These buttons are on every request's page, next to "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "E.1 Viewing the Request Form",
+      "id": "e-1-viewing-the-request-form"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click View Request Form.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image22.png",
+      "alt": "Step 1: View Request Form button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View, download or print the form.",
+          "b": true
+        },
+        {
+          "t": " The request form opens as a PDF in a new tab. To save a copy, click "
+        },
+        {
+          "t": "Download",
+          "b": true
+        },
+        {
+          "t": " (2a). To print it, click "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image23.png",
+      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer"
+    },
+    {
+      "type": "h3",
+      "text": "E.2 Viewing and Uploading Attachments",
+      "id": "e-2-viewing-and-uploading-attachments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Attachments icon",
+          "b": true
+        },
+        {
+          "t": " (paperclip)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image24.png",
+      "alt": "Step 1: Attachments icon"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View or upload files.",
+          "b": true
+        },
+        {
+          "t": " The Attachments panel opens and lists the files attached to the request. To add a file, click "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " and choose the file from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image25.jpg",
+      "alt": "Step 2: Upload files in the Attachments panel"
+    },
+    {
+      "type": "h3",
+      "text": "E.3 Viewing Activities and Adding Comments",
+      "id": "e-3-viewing-activities-and-adding-comments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Activities icon",
+          "b": true
+        },
+        {
+          "t": " (speech bubble)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the panel does not open, click near the edge of the icon."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image26.png",
+      "alt": "Step 1: Activities icon"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View the history or add a comment.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel lists everything done on the request, such as submitting, sending for approval or sending back for correction, with comments in between. To comment, type in the comment box (2a) and click "
+        },
+        {
+          "t": "Send",
+          "b": true
+        },
+        {
+          "t": " (2b). Use "
+        },
+        {
+          "t": "@",
+          "b": true
+        },
+        {
+          "t": " to mention someone. To answer a comment, click "
+        },
+        {
+          "t": "Reply",
+          "b": true
+        },
+        {
+          "t": " under it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual/image27.jpg",
+      "alt": "Steps 2a and 2b: comment box and Send button"
+    }
+  ]
+}

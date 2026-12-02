@@ -1,0 +1,1730 @@
+{
+  "slug": "travel-coordinator-manual-with-purchase-order-abilities",
+  "group": "Requisition",
+  "role": "Travel Coordinator (with PO)",
+  "title": "Travel Coordinator Manual (PNG)",
+  "description": "Travel coordination plus the ability to create and manage purchase orders.",
+  "source": "Travel Coordinator Manual with Purchase Order abilities.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers the Travel Coordinator role that has Purchasing Role permissions."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A travel request goes through these steps: the Requestor submits it ("
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ") → the request is sent to the Travel Coordinator with an approver chosen ("
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": ") → the approver approves it ("
+        },
+        {
+          "t": "To Process",
+          "b": true
+        },
+        {
+          "t": ") → the Travel Coordinator processes it like a Non-Stock request → "
+        },
+        {
+          "t": "Completed",
+          "b": true
+        },
+        {
+          "t": ", with a purchase order created."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "It has eight sections: A. sending a request to the Travel Coordinator, B. creating a Purchase Quote Worksheet, C. creating a Request for Quotation, D. sending the worksheet for approval, E. sending the purchase order for approval, F. processing the purchase order, G. processing the posted purchase receipt, and H. other features on the request page. Sections B to G are done in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 1a, 1b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Sending a Request to the Travel Coordinator",
+      "id": "a-sending-a-request-to-the-travel-coordinator"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for Travel - Site and Travel - Admin requests. After a request is submitted, its status is "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". Review it, choose the approver, then send it to the Travel Coordinator."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the request type.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Service",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Travel - Site",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Travel - Admin",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image1.png",
+      "alt": "Steps 1a to 1c"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Find a request with the status "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": " and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image2.png",
+      "alt": "Step 2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Review the request.",
+          "b": true
+        },
+        {
+          "t": " Check the details and the Request Items. If everything is correct, go to Step 4. If something is wrong, see "
+        },
+        {
+          "t": "Exception Handling: Sending a Request Back for Correction (Travel Coordinator)",
+          "i": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image3.png",
+      "alt": "Step 3"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Send to Travel Coordinator.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image4.png",
+      "alt": "Step 4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Choose the approver.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Select Approver",
+          "i": true
+        },
+        {
+          "t": " window opens. Click the dropdown and choose the approver, for example "
+        },
+        {
+          "t": "Operations",
+          "b": true
+        },
+        {
+          "t": " (5a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image5.png",
+      "alt": "Steps 5a and 5b"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Check the result.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "Send To Travel Coordinator Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears at the top. The "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": ", and the "
+        },
+        {
+          "t": "Approver",
+          "b": true
+        },
+        {
+          "t": " field shows the approver you chose."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image6.png",
+      "alt": "Step 6"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Once the approver approves the request, it appears under "
+        },
+        {
+          "t": "To Process",
+          "b": true
+        },
+        {
+          "t": " on the Travel + Purchasing dashboard in Business Central. Continue with B. Creating a Purchase Quote Worksheet."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "B. Creating a Purchase Quote Worksheet",
+      "id": "b-creating-a-purchase-quote-worksheet"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this in Business Central once the travel request's status is "
+        },
+        {
+          "t": "To Process",
+          "b": true
+        },
+        {
+          "t": ". The "
+        },
+        {
+          "t": "To Process",
+          "b": true
+        },
+        {
+          "t": " tile on the Travel + Purchasing dashboard shows how many requests are waiting. A worksheet holds the request lines you will get quotations for."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Purchase Quote Worksheet.",
+          "b": true
+        },
+        {
+          "t": " In the sidebar, click "
+        },
+        {
+          "t": "Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image7.png",
+      "alt": "Step 1"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click +New.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image8.png",
+      "alt": "Step 2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Fill in the General FastTab.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Batch Type",
+          "b": true
+        },
+        {
+          "t": " is already set to "
+        },
+        {
+          "t": "Non-Stock / Services",
+          "b": true
+        },
+        {
+          "t": " (3a), so you don't need to change it. In "
+        },
+        {
+          "t": "Approver",
+          "b": true
+        },
+        {
+          "t": ", select the approver, for example "
+        },
+        {
+          "t": "Operations",
+          "b": true
+        },
+        {
+          "t": " (3b). In "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": ", type a short description, for example "
+        },
+        {
+          "t": "Flight Booking for",
+          "i": true
+        },
+        {
+          "t": " and the traveler's name (3c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image9.png",
+      "alt": "Steps 3a to 3c"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Get Request Lines.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Get Request Lines",
+          "b": true
+        },
+        {
+          "t": ". The Get Request Lines window opens and lists the travel request lines that are ready to process."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image10.png",
+      "alt": "Step 4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Select the request line and click OK.",
+          "b": true
+        },
+        {
+          "t": " Click the line of the travel request to select it (5a). To select several lines, Ctrl+click each one. Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image11.png",
+      "alt": "Steps 5a and 5b"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The request line appears on the worksheet's "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image12.png",
+      "alt": "Line added"
+    },
+    {
+      "type": "h2",
+      "text": "C. Creating a Request for Quotation",
+      "id": "c-creating-a-request-for-quotation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the request line is on the worksheet. A Request for Quotation (RFQ) asks one vendor, for example a travel agency, to quote on the worksheet's lines."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click Create Request for Quotation.",
+          "b": true
+        },
+        {
+          "t": " On the Purchase Quote Worksheet, click "
+        },
+        {
+          "t": "Create Request for Quotation",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image13.png",
+      "alt": "Step 1"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click Yes.",
+          "b": true
+        },
+        {
+          "t": " A message asks if you want to create a new Request for Quotation for the worksheet. Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": ". The new RFQ opens, numbered after the worksheet (for example, PB-000155 · 1)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image14.png",
+      "alt": "Step 2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Choose the vendor.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        },
+        {
+          "t": " FastTab, click "
+        },
+        {
+          "t": "Vendor No.",
+          "b": true
+        },
+        {
+          "t": " and type part of the vendor's name, for example "
+        },
+        {
+          "t": "travel",
+          "i": true
+        },
+        {
+          "t": " (3a). Select the vendor from the list (3b)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the fields cannot be edited, click the "
+        },
+        {
+          "t": "Edit",
+          "b": true
+        },
+        {
+          "t": " (pencil) icon at the top of the page first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image15.png",
+      "alt": "Steps 3a and 3b"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The vendor's number and name fill in."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image16.png",
+      "alt": "Vendor filled in"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Get Batch Lines.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Get Batch Lines",
+          "b": true
+        },
+        {
+          "t": ". The window lists the lines on the worksheet."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image17.png",
+      "alt": "Step 4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Select the line and click OK.",
+          "b": true
+        },
+        {
+          "t": " Click the line to select it (5a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image18.png",
+      "alt": "Steps 5a and 5b"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The line appears on the RFQ's "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab, with the trip details and the passenger's name in the descriptions."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image19.png",
+      "alt": "Line added"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Print the RFQ.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Print/Send",
+          "b": true
+        },
+        {
+          "t": " (6a), then "
+        },
+        {
+          "t": "Print...",
+          "b": true
+        },
+        {
+          "t": " (6b)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If "
+        },
+        {
+          "t": "Vendor E-mail",
+          "b": true
+        },
+        {
+          "t": " on the Vendor FastTab is filled in, you can click "
+        },
+        {
+          "t": "Send by Email...",
+          "b": true
+        },
+        {
+          "t": " instead to email the RFQ to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image20.png",
+      "alt": "Steps 6a and 6b"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click Preview & Close.",
+          "b": true
+        },
+        {
+          "t": " The Request For Quotation window opens with the worksheet and RFQ numbers already filled in. Click "
+        },
+        {
+          "t": "Preview & Close",
+          "b": true
+        },
+        {
+          "t": " to view the RFQ. From the preview, you can print or download it to send to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image21.png",
+      "alt": "Step 7"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Request for Quotation preview:"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image22.png",
+      "alt": "RFQ preview"
+    },
+    {
+      "type": "h3",
+      "text": "Entering the Vendor's Quotation",
+      "id": "entering-the-vendor-s-quotation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the vendor sends back their quotation. Scroll the RFQ's "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " tab to the right and fill in these columns, using the vendor's quotation."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Enter the Vendor Quantity.",
+          "b": true
+        },
+        {
+          "t": " Type the quantity the vendor quoted."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Enter the Vendor Unit Cost.",
+          "b": true
+        },
+        {
+          "t": " Type the vendor's price per unit."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10. Enter the Expected Receipt Date.",
+          "b": true
+        },
+        {
+          "t": " Type or pick the date of the booking or service. This field is required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image23.png",
+      "alt": "Steps 8 to 10"
+    },
+    {
+      "type": "h3",
+      "text": "Recording the Received Quote",
+      "id": "recording-the-received-quote"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Click Received Quote.",
+          "b": true
+        },
+        {
+          "t": " When the quoted details are filled in, click "
+        },
+        {
+          "t": "Received Quote",
+          "b": true
+        },
+        {
+          "t": " at the top of the RFQ."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image24.png",
+      "alt": "Step 11"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Click OK.",
+          "b": true
+        },
+        {
+          "t": " A message shows the number of the new purchase quote, for example "
+        },
+        {
+          "t": "Purchase Quote PQA0000142 was created",
+          "i": true
+        },
+        {
+          "t": ". Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image25.png",
+      "alt": "Step 12"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The quote is listed in the worksheet's "
+        },
+        {
+          "t": "Quotes",
+          "b": true
+        },
+        {
+          "t": " panel on the right."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image26.png",
+      "alt": "Quotes panel"
+    },
+    {
+      "type": "h2",
+      "text": "D. Sending the Worksheet for Approval",
+      "id": "d-sending-the-worksheet-for-approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the vendor's quote is received. Sending the worksheet for approval sends its purchase quote to the approver."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click Request Approval.",
+          "b": true
+        },
+        {
+          "t": " On the Purchase Quote Worksheet, click "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click Send Approval Request.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image27.png",
+      "alt": "Steps 1 and 2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click OK.",
+          "b": true
+        },
+        {
+          "t": " A message shows how many purchase quotes were sent for approval, for example "
+        },
+        {
+          "t": "1 purchase quote(s) from Purchase Quote Worksheet PB-000155 were sent for approval",
+          "i": true
+        },
+        {
+          "t": ". Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image28.png",
+      "alt": "Step 3"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The worksheet's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image29.png",
+      "alt": "Pending Approval"
+    },
+    {
+      "type": "h3",
+      "text": "After the Approver Approves",
+      "id": "after-the-approver-approves"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Once the approver approves the worksheet, its "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": ", a purchase order is created for the vendor's quote, and the travel request's status becomes "
+        },
+        {
+          "t": "Completed",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "To find the purchase order:"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Open the worksheet.",
+          "b": true
+        },
+        {
+          "t": " In "
+        },
+        {
+          "t": "Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": ", click the number of the worksheet with the status "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": ", for example "
+        },
+        {
+          "t": "PB-000155",
+          "b": true
+        },
+        {
+          "t": ". The Quote Approval Matrix opens and shows the quote the approver selected."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image30.png",
+      "alt": "Step 4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Open the worksheet from the matrix.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Actions",
+          "b": true
+        },
+        {
+          "t": " (5a), then "
+        },
+        {
+          "t": "Open Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image31.png",
+      "alt": "Steps 5a and 5b"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Find the purchase order.",
+          "b": true
+        },
+        {
+          "t": " On the right side of the worksheet, scroll down to "
+        },
+        {
+          "t": "Orders",
+          "b": true
+        },
+        {
+          "t": ". The purchase order number is listed there, for example "
+        },
+        {
+          "t": "POA0000476",
+          "b": true
+        },
+        {
+          "t": ". Click it to open the purchase order."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image32.png",
+      "alt": "Step 6"
+    },
+    {
+      "type": "h2",
+      "text": "E. Sending the Purchase Order for Approval",
+      "id": "e-sending-the-purchase-order-for-approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this on the purchase order you opened in D, Step 6. Its "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " is "
+        },
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click Request Approval.",
+          "b": true
+        },
+        {
+          "t": " On the purchase order, click the "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " tab."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Click Send Approval Request.",
+          "b": true
+        },
+        {
+          "t": " The purchase order is sent to the approver."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image33.png",
+      "alt": "Steps 1 and 2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Wait for the approval.",
+          "b": true
+        },
+        {
+          "t": " Once the approver approves it, the purchase order's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image34.png",
+      "alt": "Released"
+    },
+    {
+      "type": "h2",
+      "text": "F. Processing the Purchase Order",
+      "id": "f-processing-the-purchase-order"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the purchase order's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " is "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Check the Posting Date.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "General",
+          "b": true
+        },
+        {
+          "t": " FastTab, click "
+        },
+        {
+          "t": "Show more",
+          "b": true
+        },
+        {
+          "t": " to see all the fields. If needed, change "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " to match the "
+        },
+        {
+          "t": "Document Date",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image35.png",
+      "alt": "Step 1"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Turn on Issued.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "General",
+          "b": true
+        },
+        {
+          "t": " FastTab, turn on "
+        },
+        {
+          "t": "Issued",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image36.png",
+      "alt": "Step 2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Post the receipt.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Post...",
+          "b": true
+        },
+        {
+          "t": " (3a). In the window that opens, select "
+        },
+        {
+          "t": "Receive",
+          "b": true
+        },
+        {
+          "t": " (3b), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (3c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image37.png",
+      "alt": "Steps 3a to 3c"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The receipt is posted. Next, process the posted receipt (see G. Processing the Posted Purchase Receipt)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "G. Processing the Posted Purchase Receipt",
+      "id": "g-processing-the-posted-purchase-receipt"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this after the receipt is posted."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the receipts.",
+          "b": true
+        },
+        {
+          "t": " On the purchase order, click the "
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " tab (1a), then "
+        },
+        {
+          "t": "Receipts",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image38.png",
+      "alt": "Steps 1a and 1b"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the posted receipt.",
+          "b": true
+        },
+        {
+          "t": " Click the highlighted number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column, for example "
+        },
+        {
+          "t": "PRA0000211",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image39.png",
+      "alt": "Step 2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Turn on Received.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "General",
+          "b": true
+        },
+        {
+          "t": " FastTab, turn on "
+        },
+        {
+          "t": "Received",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image40.png",
+      "alt": "Step 3"
+    },
+    {
+      "type": "h2",
+      "text": "H. Other Features",
+      "id": "h-other-features"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These buttons are on every request's page, next to "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "H.1 Viewing the Request Form",
+      "id": "h-1-viewing-the-request-form"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click View Request Form.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image41.jpg",
+      "alt": "Step 1"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View, download or print the form.",
+          "b": true
+        },
+        {
+          "t": " The request form opens as a PDF in a new tab. To save a copy, click "
+        },
+        {
+          "t": "Download",
+          "b": true
+        },
+        {
+          "t": " (2a). To print it, click "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image42.jpg",
+      "alt": "Steps 2a and 2b"
+    },
+    {
+      "type": "h3",
+      "text": "H.2 Viewing and Uploading Attachments",
+      "id": "h-2-viewing-and-uploading-attachments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Attachments icon",
+          "b": true
+        },
+        {
+          "t": " (paperclip)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image43.jpg",
+      "alt": "Step 1"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View or upload files.",
+          "b": true
+        },
+        {
+          "t": " The Attachments panel opens and lists the files attached to the request. To add a file, click "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " and choose the file from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image44.jpg",
+      "alt": "Step 2"
+    },
+    {
+      "type": "h3",
+      "text": "H.3 Viewing Activities and Adding Comments",
+      "id": "h-3-viewing-activities-and-adding-comments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Activities icon",
+          "b": true
+        },
+        {
+          "t": " (speech bubble)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the panel does not open, click near the edge of the icon."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image45.jpg",
+      "alt": "Step 1"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View the history or add a comment.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel lists everything done on the request, such as submitting, sending for approval or sending back for correction, with comments in between. To comment, type in the comment box (2a) and click "
+        },
+        {
+          "t": "Send",
+          "b": true
+        },
+        {
+          "t": " (2b). Use "
+        },
+        {
+          "t": "@",
+          "b": true
+        },
+        {
+          "t": " to mention someone. To answer a comment, click "
+        },
+        {
+          "t": "Reply",
+          "b": true
+        },
+        {
+          "t": " under it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/travel-coordinator-manual-with-purchase-order-abilities/image46.jpg",
+      "alt": "Steps 2a and 2b"
+    }
+  ]
+}

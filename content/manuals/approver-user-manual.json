@@ -1,0 +1,997 @@
+{
+  "slug": "approver-user-manual",
+  "group": "Requisition",
+  "role": "Approver",
+  "title": "Approver User Manual",
+  "description": "Approve purchase requisitions and manage your approval queue.",
+  "source": "Approver User Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers the Approver role in the Purchase Requisition Portal: acting on requests that are pending approval. It has three sections: A. approving or rejecting a request, B. approving or rejecting a travel requisition, and C. approving or rejecting a Purchase Quote Worksheet."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 4a, 4b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Approving or Rejecting a Request",
+      "id": "a-approving-or-rejecting-a-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for every request that is Pending Approval. Review the request, then approve it or reject it."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Pending Approval.",
+          "b": true
+        },
+        {
+          "t": " On the Approver Dashboard, under "
+        },
+        {
+          "t": "REQUISITION",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " card (the first card)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image1.png",
+      "alt": "Step 1: Pending Approval card on the Approver Dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " In the Request List, click the request's number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image2.png",
+      "alt": "Step 2: a request number in the Request List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Review the request.",
+          "b": true
+        },
+        {
+          "t": " Check the details and the request lines. If everything is correct, go to Step 4. To reject it, see "
+        },
+        {
+          "t": "Rejecting a Request",
+          "i": true
+        },
+        {
+          "t": " below. If the requestor only needs to fix something, send it back for correction instead."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If "
+        },
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Reject",
+          "b": true
+        },
+        {
+          "t": " are greyed out, self-delegate the request first (see "
+        },
+        {
+          "t": "Exception Handling: Self-Delegating a Request (Approver)",
+          "i": true
+        },
+        {
+          "t": ")."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Approve.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image3.png",
+      "alt": "Step 4: Approve button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the status.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel shows "
+        },
+        {
+          "t": "Approved the request",
+          "i": true
+        },
+        {
+          "t": " (5a), and under "
+        },
+        {
+          "t": "Statuses",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Requisition",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image4.png",
+      "alt": "Steps 5a and 5b: Approved the request activity and the Approved status"
+    },
+    {
+      "type": "h4",
+      "text": "Rejecting a Request",
+      "id": "rejecting-a-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the request should not go forward."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "R1. Click Reject.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image5.png",
+      "alt": "R1: Reject button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "R2. Enter the reason and click OK.",
+          "b": true
+        },
+        {
+          "t": " The Reject window opens. In "
+        },
+        {
+          "t": "Reason / remarks",
+          "b": true
+        },
+        {
+          "t": ", type why you are rejecting the request (R2a). The reason is posted to the request's comments. Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (R2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image6.png",
+      "alt": "R2a and R2b: Reason / remarks and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "R3. Check the status.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel shows "
+        },
+        {
+          "t": "rejected the request",
+          "i": true
+        },
+        {
+          "t": ", with your reason as a comment (R3a). Under "
+        },
+        {
+          "t": "Statuses",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Requisition",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Rejected",
+          "b": true
+        },
+        {
+          "t": " (R3b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image7.png",
+      "alt": "R3a and R3b: rejected activity with the reason, and the Rejected status"
+    },
+    {
+      "type": "h2",
+      "text": "B. Approving or Rejecting a Travel Requisition",
+      "id": "b-approving-or-rejecting-a-travel-requisition"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for every travel request (for example, Travel - Site) that is Pending Approval. Review the request, then approve it or reject it."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Pending Approval.",
+          "b": true
+        },
+        {
+          "t": " On the Approver Dashboard, under "
+        },
+        {
+          "t": "REQUISITION (TRAVEL)",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image8.png",
+      "alt": "Step 1: Pending Approval card under Requisition (Travel)"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " In the Request List, click the request's number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image9.png",
+      "alt": "Step 2: a travel request number in the Request List"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Review the request and click Approve.",
+          "b": true
+        },
+        {
+          "t": " Check the details, the traveler information in "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " and the request lines. If everything is correct, click "
+        },
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": ". To reject it, see "
+        },
+        {
+          "t": "Rejecting a Travel Requisition",
+          "i": true
+        },
+        {
+          "t": " below."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image10.png",
+      "alt": "Step 3: Approve button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Check the status.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel shows "
+        },
+        {
+          "t": "Approved the request",
+          "i": true
+        },
+        {
+          "t": " (4a), and under "
+        },
+        {
+          "t": "Statuses",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Requisition",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image11.png",
+      "alt": "Steps 4a and 4b: Approved the request activity and the Approved status"
+    },
+    {
+      "type": "h4",
+      "text": "Rejecting a Travel Requisition",
+      "id": "rejecting-a-travel-requisition"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the travel request should not go forward."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "R1. Click Reject.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image12.png",
+      "alt": "R1: Reject button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "R2. Enter the reason and click OK.",
+          "b": true
+        },
+        {
+          "t": " The Reject window opens. In "
+        },
+        {
+          "t": "Reason / remarks",
+          "b": true
+        },
+        {
+          "t": ", type why you are rejecting the request (R2a). The reason is posted to the request's comments. Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (R2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image13.png",
+      "alt": "R2a and R2b: Reason / remarks and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "R3. Check the status.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel shows "
+        },
+        {
+          "t": "rejected the request",
+          "i": true
+        },
+        {
+          "t": ", with your reason as a comment (R3a). Under "
+        },
+        {
+          "t": "Statuses",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Requisition",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Rejected",
+          "b": true
+        },
+        {
+          "t": " (R3b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image14.png",
+      "alt": "R3a and R3b: rejected activity with the reason, and the Rejected status"
+    },
+    {
+      "type": "h2",
+      "text": "C. Approving or Rejecting a Purchase Quote Worksheet",
+      "id": "c-approving-or-rejecting-a-purchase-quote-worksheet"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for every Purchase Quote Worksheet that is Pending Approval. Select the best vendor quote for each line, then approve or reject the worksheet."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Pending Approval.",
+          "b": true
+        },
+        {
+          "t": " On the Approver Dashboard, scroll down to "
+        },
+        {
+          "t": "PURCHASE QUOTE WORKSHEET",
+          "b": true
+        },
+        {
+          "t": " and click the "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image15.png",
+      "alt": "Step 1: Pending Approval card under Purchase Quote Worksheet"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the worksheet.",
+          "b": true
+        },
+        {
+          "t": " Click the worksheet's number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column. The "
+        },
+        {
+          "t": "Quote Approval Matrix",
+          "b": true
+        },
+        {
+          "t": " opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image16.png",
+      "alt": "Step 2: a worksheet number in the Purchase Quote Worksheet list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If "
+        },
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Reject",
+          "b": true
+        },
+        {
+          "t": " are greyed out on the "
+        },
+        {
+          "t": "Approval",
+          "b": true
+        },
+        {
+          "t": " tab, self-delegate the worksheet first (see "
+        },
+        {
+          "t": "Exception Handling: Self-Delegating a Purchase Quote Worksheet (Approver)",
+          "i": true
+        },
+        {
+          "t": ")."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Select the best vendor quote.",
+          "b": true
+        },
+        {
+          "t": " Use one of the three options below. The selected quote for each line is shown in green."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Option A: Select All Cheapest.",
+          "b": true
+        },
+        {
+          "t": " Selects the quote with the lowest cost for every line. Click "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " (A1), then "
+        },
+        {
+          "t": "Select All Cheapest",
+          "b": true
+        },
+        {
+          "t": " (A2)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image17.png",
+      "alt": "A1 and A2: Home and Select All Cheapest"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "The cheapest quotation was selected for 2 line(s)…",
+          "i": true
+        },
+        {
+          "t": " appears. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (A3)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image18.png",
+      "alt": "A3: the cheapest quotation message and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The cheapest quote for each line is shown in green (A4)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image19.png",
+      "alt": "A4: the selected cheapest quote in green"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Option B: Select All Fastest.",
+          "b": true
+        },
+        {
+          "t": " Selects the quote with the earliest delivery for every line. Click "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " (B1), then "
+        },
+        {
+          "t": "Select All Fastest",
+          "b": true
+        },
+        {
+          "t": " (B2)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image20.png",
+      "alt": "B1 and B2: Home and Select All Fastest"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "The fastest quotation was selected for 2 line(s)…",
+          "i": true
+        },
+        {
+          "t": " appears. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (B3)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image21.png",
+      "alt": "B3: the fastest quotation message and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The fastest quote for each line is shown in green (B4)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image22.png",
+      "alt": "B4: the selected fastest quote in green"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Option C: Select manually.",
+          "b": true
+        },
+        {
+          "t": " Under each vendor's quote, tick the "
+        },
+        {
+          "t": "Select",
+          "b": true
+        },
+        {
+          "t": " box on the lines you want to buy from that vendor (C)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image23.png",
+      "alt": "C: the Select boxes"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Manual selection may not display correctly at the moment. If the Select boxes do not appear, use Option A or B."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Approve the worksheet.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Approval",
+          "b": true
+        },
+        {
+          "t": " (4a), then "
+        },
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": " (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image24.png",
+      "alt": "Steps 4a and 4b: Approval and Approve"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Every line needs a selected quote. If a line has none, a message says the line "
+        },
+        {
+          "t": "must have at least one selected quotation before the batch can be approved or released",
+          "i": true
+        },
+        {
+          "t": ". Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " and go back to Step 3."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image25.png",
+      "alt": "The message shown when a line has no selected quotation"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the status.",
+          "b": true
+        },
+        {
+          "t": " The Quote Approval Matrix closes, and the worksheet's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": " (5)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image26.png",
+      "alt": "Step 5: Status is Released"
+    },
+    {
+      "type": "h4",
+      "text": "Rejecting a Purchase Quote Worksheet",
+      "id": "rejecting-a-purchase-quote-worksheet"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "To reject the worksheet instead, click "
+        },
+        {
+          "t": "Approval",
+          "b": true
+        },
+        {
+          "t": " (R1), then "
+        },
+        {
+          "t": "Reject",
+          "b": true
+        },
+        {
+          "t": " (R2)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/approver-user-manual/image27.png",
+      "alt": "R1 and R2: Approval and Reject"
+    }
+  ]
+}

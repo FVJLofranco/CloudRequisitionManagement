@@ -1,0 +1,361 @@
+{
+  "slug": "bc-intercompany",
+  "group": "Finance (Business Central)",
+  "role": "Intercompany",
+  "title": "Business Central: Intercompany",
+  "description": "Handle transactions between group companies.",
+  "source": "finance/BC - Intercompany.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Create Intercompany Sales Invoice",
+      "id": "create-intercompany-sales-invoice"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Always initiate intercompany transactions from the Sales Invoice. Creating them from the Purchase Invoice will not trigger the intercompany transaction due to a current limitation in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": "   in the upper-right corner, enter "
+        },
+        {
+          "t": "Sales Invoices",
+          "b": true
+        },
+        {
+          "t": ", and then choose the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image2.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Choose "
+        },
+        {
+          "t": "New",
+          "b": true
+        },
+        {
+          "t": " to create a new sales invoice."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image3.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Fill in the fields as necessary. Make sure the customer is an intercompany partner."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image4.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Under the Lines tab, fill in the necessary fields. Use the "
+        },
+        {
+          "t": "Personalize",
+          "b": true
+        },
+        {
+          "t": " button to show the 3 IC partner fields in the column."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "IC Partner Reference",
+          "b": true
+        },
+        {
+          "t": " field enter the account in your partner's company that corresponds to the line."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image5.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Post the Sales invoice. Choose the "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " action."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image6.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "After posting the Sales invoice the document is automatically sent to IC partner."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image7.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "h2",
+      "text": "Process incoming intercompany transactions (using the inbox)",
+      "id": "process-incoming-intercompany-transactions-using-the-inbox"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "When your intercompany partners send you intercompany transactions, the transactions end up in your intercompany inbox. You must evaluate each transaction in your inbox and act on it."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": "   in the upper-right corner, enter "
+        },
+        {
+          "t": "Intercompany Inbox Transactions",
+          "b": true
+        },
+        {
+          "t": ", and then choose the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image8.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Intercompany Inbox Transactions",
+          "b": true
+        },
+        {
+          "t": " page, select a line and then choose home, click "
+        },
+        {
+          "t": "Details",
+          "b": true
+        },
+        {
+          "t": " to review the line."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image9.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "On the IC inbox Purchase Doc. Page – review the details and update the necessary dimension as needed."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image10.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Intercompany Inbox Transactions",
+          "b": true
+        },
+        {
+          "t": " page, select a line, and then choose an action, such as "
+        },
+        {
+          "t": "Accept",
+          "b": true
+        },
+        {
+          "t": ", to process the line."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image11.png",
+      "alt": "A screenshot of a computer screen\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Complete IC Inbox Action",
+          "b": true
+        },
+        {
+          "t": " page, fill in the fields as necessary. Hover over a field to read a short description."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-intercompany/image12.png",
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Choose the "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " button."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "For lines that you accept, purchase document or intercompany journal lines are created in your company."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Open each purchase document or intercompany journal, make any necessary changes, and then post them."
+        }
+      ]
+    }
+  ]
+}

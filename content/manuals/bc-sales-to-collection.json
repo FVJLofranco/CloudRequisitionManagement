@@ -1,0 +1,1995 @@
+{
+  "slug": "bc-sales-to-collection",
+  "group": "Finance (Business Central)",
+  "role": "Sales to Collection",
+  "title": "Business Central: Sales to Collection",
+  "description": "From sales invoicing through to collecting customer payments.",
+  "source": "finance/BC - Sales to Collection.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "A. Create a Customer",
+      "id": "a-create-a-customer"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "1. Open your Business Central, then click "
+        },
+        {
+          "t": "Customers",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "2.  Click ‘New’"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image2.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "3. On the "
+        },
+        {
+          "t": "Customer Card",
+          "b": true
+        },
+        {
+          "t": ", fill in the fields:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " – click keyboard tab to populate the next auto no."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Name ",
+          "b": true
+        },
+        {
+          "t": "–"
+        },
+        {
+          "t": " ",
+          "b": true
+        },
+        {
+          "t": "Name of the customer"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Credit Limit (LCY) ",
+          "b": true
+        },
+        {
+          "t": "– enter the credit limit amount (optional)"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image3.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Address, Country/Region Code, City, Province, Post Code ",
+          "b": true
+        },
+        {
+          "t": "– Fill in the address details of the customer"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Phone No., Email ",
+          "b": true
+        },
+        {
+          "t": "– Optional communication details"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image4.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "4. On the Invoicing Tab, fill in the following:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Gen. Bus. Posting Group",
+          "b": true
+        },
+        {
+          "t": " – Determines general ledger accounts for transactions."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Customer Posting Group",
+          "b": true
+        },
+        {
+          "t": " – Links customers to appropriate receivables accounts."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "VAT Bus",
+          "b": true
+        },
+        {
+          "t": "."
+        },
+        {
+          "t": " Posting Group",
+          "b": true
+        },
+        {
+          "t": " -"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image5.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment Terms Code",
+          "b": true
+        },
+        {
+          "t": " – Defines due dates and discount periods for invoices."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment Method Code",
+          "b": true
+        },
+        {
+          "t": " - Identifies how payments are made (e.g., bank, cash)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image6.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "5. Complete all the required fields on the Customer Card. Select a field to view a brief description or access additional details. All changes will be saved automatically."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image7.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "B. Create Sales Order",
+      "id": "b-create-sales-order"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "1. Click the Search icon and search Sales Orders"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image8.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "2. Click ‘New’ to create a new sales order."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image9.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "3. In the customer no. field, click the drop-down icon and choose the customer.  You can also type the customer no. or customer name in the customer no. field., and choose the customer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image10.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "4. In ‘Your Reference’ field, enter the contract number."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image11.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "5. In External Document No. field, enter the customer’s PO no."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image12.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "7. To attach the Coreplan file, click ‘Attachments’, then click the drop-down button from Documents."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image13.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "8. Click ‘Upload Files’"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image14.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "9. Select the file."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image15.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "10. The uploaded file will show under Documents."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image16.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "11. Click Attachment the choose AI Assisted File Reader. This will read and analyze the uploaded file."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image17.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "12. Sales line will be automatically populated based on the Coreplan uploaded file."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image18.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "11. To print the proforma invoice, click Print/Send >> Proforma Invoice"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image19.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "D. Post a Sales Invoice",
+      "id": "d-post-a-sales-invoice"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Go to Sales Order by using the global search function."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image20.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "From the Sales Order list, search for the sales order that you need to invoice and double click the sales order no. to open."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image21.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "To send for approval, click Request Approval >> Send Approval Request"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image22.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Once approved, sales order is ready to invoice. Click   Home >> Post >>  Ship and Invoice"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image23.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image24.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "A message prompt will appear that the order has been moved to posted sales invoice. Click Yes to check the posted sales invoice document."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image25.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "To print the sales invoice, click Print/Send >> Print Sales Invoice"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image26.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "E. Create Sales Invoice for the Intercompany Transaction",
+      "id": "e-create-sales-invoice-for-the-intercompany-transaction"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for Sales Invoice using the global search function and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image27.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click New"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image28.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "In the customer no. field, click the drop-down icon and choose the Intercompany customer.  You can also type the customer no. or customer name in the customer no. field., and choose the customer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image29.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Under the General tab, update the following details:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document Date – enter the original date of the transaction"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date – enter the transaction date when the entry is recorded in the general Leder entry"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Due Date – the date is auto populated based on the Document date and the payment terms"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "External Document No. – enter the reference no."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image30.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Under Lines tab, choose / enter the ff."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Type = choose ‘G/L Account’"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "No. = choose the Revenue G/l account"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Description – will be automatically populated based on the description of the G/L account name. Update if necessary."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "IC Partner Reference – Select the expense G/L account no. that will be recorded in the intercompany customer."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Quantity – input the quantity"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount – Enter the amount that will be charge to the intercompany customer."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Dimensions- update the dimension accordingly."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Click Post to post the intercompany transaction."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image31.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "F. Process incoming intercompany transactions (using the inbox)",
+      "id": "f-process-incoming-intercompany-transactions-using-the-inbox"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "1. Log in to the Intercompany"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image32.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "2. Choose the Search icon/field, enter  Intercompany Inbox Transactions and then choose the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image33.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "3. On the Intercompany Inbox Transactions page, select a line and then choose home, click Details to review the line."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image34.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "4. On the IC inbox Purchase Doc. Page – review the details and update the necessary dimension as needed."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image35.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "5. On the Intercompany Inbox Transactions page, select a line, and then choose an action, such as Accept, to process the line."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image36.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "6. On the Complete IC Inbox Action page, fill in the fields as necessary. Hover over a field to read a short description."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "7. Choose the OK button."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "8. For lines that you accept, Go to the Purchase Invoice"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image37.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "9. Look for the entries created from the intercompany inbox."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image38.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "10. Review the details of the invoices created."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image39.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "11. Click request Approval > Send approval request."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image40.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "12. Click Post."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image41.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "G. Cancel a Posted Sales Invoice",
+      "id": "g-cancel-a-posted-sales-invoice"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for Posted Sales Invoice using the global search function and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image42.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Find the posted sales invoice that you want to cancel. Double-click the posted sales invoice no. to open the posted sales invoice document."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image43.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Under Home tab, click the drop-down button in Correct function. Then click ‘Cancel’."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image44.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "A message prompt will appear. Click ‘Yes’."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image45.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "A confirmation message will appear that a posted credit memo was created."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image46.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "H. Create Sales Credit memo from the posted Sales invoice",
+      "id": "h-create-sales-credit-memo-from-the-posted-sales-invoice"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for Posted Sales Invoice using the global search function then click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image42.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "2. Find the Posted Sales Invoice you want to credit. Double click to open the Posted Sales Invoice."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image47.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Under the "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " tab, click the drop-down arrow next to "
+        },
+        {
+          "t": "Correct",
+          "b": true
+        },
+        {
+          "t": ", then select "
+        },
+        {
+          "t": "Create Corrective Credit Memo",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image48.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "4. A sales credit memo document will be created. Update the "
+        },
+        {
+          "t": "Sales Credit Memo ",
+          "b": true
+        },
+        {
+          "t": "details."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Adjust quantities if only part of the invoice is being credited."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Verify pricing, taxes, and discounts."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image49.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "To post the sales credit memo, click Home >> Post"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "7. A message prompt will appear that the sales credit memo has been moved to posted sales credit memo. Click Yes if you want to open the posted credit memo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image50.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image51.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "I. Create Sales Credit memo manually",
+      "id": "i-create-sales-credit-memo-manually"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "1. Go to the Sales Credit Memo by using the global search function and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image52.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "2. Click ‘New’ to create a sales credit memo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image53.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "3. Select the "
+        },
+        {
+          "t": "Customer Name",
+          "b": true
+        },
+        {
+          "t": " to auto populate the Sell-to fields."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image54.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "4. In the Lines section, enter each item, service, or G/L account being credited:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Type",
+          "b": true
+        },
+        {
+          "t": " – Choose Item, G/L Account, or Resource."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " – Select the item or account number."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " – Enter the quantity to be credited."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Unit Price Excl. VAT",
+          "b": true
+        },
+        {
+          "t": " – The system fills this automatically but can be adjusted."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Add any necessary discounts or dimensions."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image55.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "5. Update Credit Memo Details  and Billing Details."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Review Credit Memo Details, such as currency and payment terms."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Verify Shipping and Billing information, ensuring the correct addresses and locations are used."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "To preview post a sales credit memo, click home then click the drop-down button beside post, then click preview posting."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image56.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "To post a Sales Credit Memo, click Home, then click the drop-down button beside post, then click Post."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image57.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "A message prompt will appear that the credit memo is posted and moved to Posted Sales Credit Memo. Click Yes to open the posted credit memo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image58.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "J. Posting Cash Receipts",
+      "id": "j-posting-cash-receipts"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "1. Go to Cash Receipts Journal by using global search function and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image59.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "2. Click the 3 dots beside the batch name and choose the batch that you want to use."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image60.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image61.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "2. Enter the necessary fields."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting date",
+          "b": true
+        },
+        {
+          "t": " – defualts to the current work date. You can update if needed."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document Type",
+          "b": true
+        },
+        {
+          "t": " – Payment"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account Type",
+          "b": true
+        },
+        {
+          "t": " – defualts to customer"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account No",
+          "b": true
+        },
+        {
+          "t": ". – click the drop-down button and choose the customer"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " – enter the amount in negative"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image62.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "3. Update the necessary dimensions."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image63.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "4. To apply the entries, click Home >> Apply Entries"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image64.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "5.Choose the invoice to apply and click ‘Set Applies to ID’. And click OK"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image65.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "6. To preview post, click Home >> click the drop-down button beside Post and click ‘Preview Posting’"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image66.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "7. To post the cash receipt journal, click Home >> Post"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image67.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "8.A message prompt will appear confirming that the cash receipt journal has been succesfully posted."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image68.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "K.  Register Customer Payments",
+      "id": "k-register-customer-payments"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Go to ‘Register Customer Payments by using the global search function."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image69.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Mark check on the ‘Payment Made’ field if the payment for that invoice has been received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image70.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Update the ff. if necessary:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "a.",
+      "runs": [
+        {
+          "t": "Date Received"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "b.",
+      "runs": [
+        {
+          "t": "Amount Received"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 1,
+      "label": "c.",
+      "runs": [
+        {
+          "t": "External Document No."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image71.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "You can post the payment individually – payment will be posted per line."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Or you can post the payment as lump sum per customer "
+        },
+        {
+          "t": "(Note: Posting payment as lumpsum should have the same customer on all lines where ‘payment made’ is selected)",
+          "i": true
+        },
+        {
+          "t": "  To post, click Home and click the drop-down button beside Post Payments."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image72.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "L. Printing / Sending Customer Statement",
+      "id": "l-printing-sending-customer-statement"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Go the Customer list by using the global search function. Search for customers and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image73.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Choose the customer and double click to open the customer card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image74.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click Report >> Statement"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image75.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Enter the parameters:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Start Date – enter the start date for which the report processes information"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "End Date – enter the end date for which the report processes information"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Statement Style"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Balance – choose Balance if you want to send regular statement report showing the balance"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 1,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Open Item – choose Open Item if you want a customer statement with open reports only."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Overdue Entries – enable overdue entries if you want to see the overdue entries separately for each currencies."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image76.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Choose the Report Output and click OK."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image77.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "M. Process the Payment Reconciliation journal",
+      "id": "m-process-the-payment-reconciliation-journal"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Choose the Search icon/field, enter Payment Reconciliation, and then choose the related link."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image78.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click Import bank Transaction"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image79.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the Bank statement file location."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image80.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Detail will be auto populated on the Payment reconciliation Journal. Review Bank Statement Lines."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image81.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Match Bank Transaction. Select "
+        },
+        {
+          "t": "Apply Automatically",
+          "b": true
+        },
+        {
+          "t": " or the applicable matching action. Business Central will attempt to match bank transactions with existing customer payments, vendor payments, or other ledger entries."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image82.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Review the proposed matches before accepting them."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Manually Match Transactions. Select Apply Manually."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image83.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "For transactions that Business Central cannot automatically match, select the bank statement line and use Find Entries or the applicable matching action. Search for the related customer, vendor, document number, amount, or ledger entry. Select the appropriate entry by selecting the "
+        },
+        {
+          "t": "Applied",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image84.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Click Accept Application to apply the match"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image85.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Review the Reconciliation. Update details and application if necessary."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "Once all applicable transactions have been matched and reviewed, select Post Payments Only."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-sales-to-collection/image86.png",
+      "alt": ""
+    }
+  ]
+}

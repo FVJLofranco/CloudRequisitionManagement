@@ -1,0 +1,74 @@
+{
+  "slug": "bc-how-to-login",
+  "group": "Finance (Business Central)",
+  "role": "How to Login",
+  "title": "Business Central: How to Login",
+  "description": "Sign in to Business Central and get oriented before you start.",
+  "source": "finance/BC - How to Login.docx",
+  "blocks": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "1. Click "
+        },
+        {
+          "t": "https://businesscentral.dynamics.com/8ec50b45-1695-4084-af89-b69da3afae11/",
+          "href": "https://businesscentral.dynamics.com/8ec50b45-1695-4084-af89-b69da3afae11/"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "2. Enter email"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-how-to-login/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "3. Enter the password. Then click Sign in"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-how-to-login/image2.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "4. Click Yes"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-how-to-login/image3.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "5. After signing in, your Profile page will show up."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-how-to-login/image4.png",
+      "alt": ""
+    }
+  ]
+}

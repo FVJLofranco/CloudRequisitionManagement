@@ -1,0 +1,2792 @@
+{
+  "slug": "bc-vendor-payment",
+  "group": "Finance (Business Central)",
+  "role": "Vendor Payment",
+  "title": "Business Central: Vendor Payment",
+  "description": "Prepare, post and reconcile vendor payments.",
+  "source": "finance/BC - Vendor Payment.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "A. Suggest Vendor Payment",
+      "id": "a-suggest-vendor-payment"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Suggest Vendor Payment",
+          "b": true
+        },
+        {
+          "t": " functionality helps users identify vendor invoices that are due for payment and prepare the appropriate payment entries. It can save time by automatically suggesting outstanding vendor transactions based on the selected payment date and other payment criteria."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Payment Journals",
+          "b": true
+        },
+        {
+          "t": " using the "
+        },
+        {
+          "t": "Tell Me",
+          "b": true
+        },
+        {
+          "t": " search."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 1. Role Center"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Under the Batch Name click the assist button to open the "
+        },
+        {
+          "t": "Payment Journal",
+          "b": true
+        },
+        {
+          "t": " batch."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image2.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 2. Payment Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the appropriate Payment Journal Batch. Then click OK."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 3. Payment Journal",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image3.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Suggest Vendor Payments",
+          "b": true
+        },
+        {
+          "t": " from the "
+        },
+        {
+          "t": "Prepare",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Actions",
+          "b": true
+        },
+        {
+          "t": " menu."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image4.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 4. Payment Journal"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Enter the required payment proposal criteria, such as:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Last Payment Date",
+          "b": true
+        },
+        {
+          "t": " – the date up to which invoices should be considered for payment."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Summarize per Vendor",
+          "b": true
+        },
+        {
+          "t": " – combine payments for the same vendor, if required."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting date",
+          "b": true
+        },
+        {
+          "t": " - the date for the posting of this batch job"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Starting Document No.",
+          "b": true
+        },
+        {
+          "t": " - the next available number in the number series for the journal batch that is linked to the payment journal."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "New Doc.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "No. per Line",
+          "b": true
+        },
+        {
+          "t": " – enable if you want the batch job to fill in the payment journal lines with consecutive document numbers, starting with the document number specified in the Starting Document No. field."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal",
+          "b": true
+        },
+        {
+          "t": ". Account type – Select Bank Account"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal",
+          "b": true
+        },
+        {
+          "t": ". Account No. – Select the appropriate bank account for the payment"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment Method Code –",
+          "b": true
+        },
+        {
+          "t": " filter the payment method code if required."
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 5. Payment Journal"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image5.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Review the suggested vendor transactions generated by the system."
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 6. Payment Journal"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image6.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Remove any invoices that should not be included in the current payment run or adjust the "
+        },
+        {
+          "t": "Payment Amount",
+          "b": true
+        },
+        {
+          "t": " where necessary."
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 7. Payment Journal"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image6.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Once reviewed, send the payment journal for approval, select "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Send Approval Request",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Journal Batch.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 8. Payment Journal"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image7.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "9. After approval, select "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " to record the vendor payment"
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 9. Payment Journal"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image8.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "B. Establish a Cash Advance or Petty cash",
+      "id": "b-establish-a-cash-advance-or-petty-cash"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Payment Journal is used to record and process payments to vendors, customers, employees, or other payees. It can be used for vendor invoice payments, advance payments, refunds, and other bank-related transactions. Payment Journals can also be used to apply payments directly to outstanding vendor invoices."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Payment Journals",
+          "b": true
+        },
+        {
+          "t": " using the "
+        },
+        {
+          "t": "Tell Me",
+          "b": true
+        },
+        {
+          "t": " search."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image1.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Under the Batch Name click the assist button to open the "
+        },
+        {
+          "t": "Payment Journal",
+          "b": true
+        },
+        {
+          "t": " batch."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image2.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the appropriate Payment Journal Batch. Then click OK."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image3.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Enter the Payment Information:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " - Enter the date the payment should be recorded in Business Central."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document Type",
+          "b": true
+        },
+        {
+          "t": " - Select Payment."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " - Enter or allow Business Central to assign the payment document number based on the number series."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account Type",
+          "b": true
+        },
+        {
+          "t": " - Select Vendor when making a payment to a supplier."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Account No.",
+          "b": true
+        },
+        {
+          "t": " - Select the vendor receiving the payment."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " - Enter a description for the payment, if required."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " - Enter the payment amount. Vendor payments are normally entered as a negative amount in the payment journal."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal. Account Type",
+          "b": true
+        },
+        {
+          "t": " - Select Bank Account."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Bal. Account No.",
+          "b": true
+        },
+        {
+          "t": " - Select the bank account from which the payment will be made."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image9.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Once reviewed, send the payment journal for approval, select "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Send Approval Request",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Journal Batch.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image10.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "After approval, select "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " to record the vendor payment"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image11.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "C. Unapplied the vendor payment to invoice",
+      "id": "c-unapplied-the-vendor-payment-to-invoice"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Unapply Entries",
+          "b": true
+        },
+        {
+          "t": " functionality allows users to remove the application between a vendor payment and an invoice. This is useful when a payment was applied to the wrong invoice, the payment needs to be corrected, or the transaction needs to be reapplied to a different vendor invoice."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Vendors",
+          "b": true
+        },
+        {
+          "t": " and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 10.  Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image12.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Select the vendor whose payment needs to be corrected."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image13.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 11.  Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " to open the vendor's transaction history."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 12. Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image14.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Locate the "
+        },
+        {
+          "t": "payment entry",
+          "b": true
+        },
+        {
+          "t": " that was applied to the incorrect invoice."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 13. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image15.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Select the payment entry and choose "
+        },
+        {
+          "t": "Applied Entries",
+          "b": true
+        },
+        {
+          "t": " to review the invoice(s) to which the payment was applied."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 14. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image16.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Verify the payment and invoice details to ensure you have selected the correct transaction."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 15. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image17.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Close the Applied Entries page and select "
+        },
+        {
+          "t": "Unapply Entries",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 16. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image18.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Review the entries that will be unapplied, including the payment and related invoice."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 17. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image19.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Confirm the action by selecting "
+        },
+        {
+          "t": "Unapply",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 18. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image20.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to confirm the application"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 19. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image21.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "Business Central reverses the application while keeping the original payment and invoice transactions posted. Click "
+        },
+        {
+          "t": "Ok",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 20. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image22.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "12.",
+      "runs": [
+        {
+          "t": "Return to "
+        },
+        {
+          "t": "Vendor Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and verify that:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The payment is no longer applied to the invoice."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The invoice shows the appropriate "
+        },
+        {
+          "t": "Remaining Amount",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The payment is available to be applied to another outstanding invoice, if required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 21. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image23.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "D. Apply the vendor payment to invoice",
+      "id": "d-apply-the-vendor-payment-to-invoice"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Apply Entries",
+          "b": true
+        },
+        {
+          "t": " functionality allows users to apply an existing vendor payment to one or more outstanding vendor invoices. This ensures that the payment is properly matched to the correct invoice and that the vendor's outstanding balance is accurately maintained."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Vendors",
+          "b": true
+        },
+        {
+          "t": " and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 22.  Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image12.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Select the vendor whose payment needs to be applied."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image13.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 23.  Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " to open the vendor's transaction history."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 24.  Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image24.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Locate and select the "
+        },
+        {
+          "t": "payment entry",
+          "b": true
+        },
+        {
+          "t": " that needs to be applied."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 25.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image15.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Apply Entries",
+          "b": true
+        },
+        {
+          "t": " to open the application page."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 26.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image25.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Review the available open vendor transactions."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 27.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image26.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Select the invoice that the payment should be applied to. Select "
+        },
+        {
+          "t": "Set Applies-to ID",
+          "b": true
+        },
+        {
+          "t": " to mark the selected invoice(s) for application."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 28.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image27.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "If the payment needs to be applied to multiple invoices, select each applicable invoice and select "
+        },
+        {
+          "t": "Set Applies-to ID",
+          "b": true
+        },
+        {
+          "t": " to mark the selected invoice(s) for application."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 29.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image28.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Review the application details and confirm that the payment amount and invoice amount are correctly matched."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 30.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image29.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Post Application",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 31.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image30.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "11.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Ok ",
+          "b": true
+        },
+        {
+          "t": "to proceed the application."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 32.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image31.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "12.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Ok ",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 33.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image32.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "13.",
+      "runs": [
+        {
+          "t": "Return to "
+        },
+        {
+          "t": "Vendor Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and verify that:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The payment has been applied to the correct invoice(s)."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The invoice's "
+        },
+        {
+          "t": "Remaining Amount",
+          "b": true
+        },
+        {
+          "t": " has been reduced or fully cleared."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The payment no longer shows as unapplied, if the full amount has been applied."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 34.  Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image33.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "E. Void a Vendor Payment",
+      "id": "e-void-a-vendor-payment"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Void Check",
+          "b": true
+        },
+        {
+          "t": " functionality allows users to reverse a posted vendor payment when a payment needs to be cancelled or corrected. Voiding the payment reverses the related bank and vendor entries while maintaining the original transaction for audit purposes."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for the "
+        },
+        {
+          "t": "Bank Accounts",
+          "b": true
+        },
+        {
+          "t": " and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 35. Role Center"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image34.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Open the bank account from which the vendor payment was made."
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 36. Bank Account"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image35.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Ledger Entries",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image36.png",
+      "alt": ""
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 37. Bank Account"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Locate and select the vendor payment that needs to be voided."
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 38. Bank Ledger Entries"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image37.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Reverse Transactions ",
+          "b": true
+        },
+        {
+          "t": "from the Action menu."
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 39. Bank Ledger Entries"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image38.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Reverse",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 39. Bank Ledger Entries"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image39.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes ",
+          "b": true
+        },
+        {
+          "t": "to confirm"
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 40. Bank Ledger Entries"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image40.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes. ",
+          "b": true
+        },
+        {
+          "t": "Business Central creates the necessary reversing entries to offset the original payment."
+        }
+      ]
+    },
+    {
+      "type": "caption",
+      "runs": [
+        {
+          "t": "Figure 41. Bank Ledger Entries"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image41.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Review the "
+        },
+        {
+          "t": "Bank Account Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " to confirm that the payment has been reversed in the bank account."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 42. Bank Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image42.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "F. Check the Vendor Balance",
+      "id": "f-check-the-vendor-balance"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Vendor Balance",
+          "b": true
+        },
+        {
+          "t": " allows users to review the current outstanding balance for a vendor, including unpaid invoices, credit memos, and other open vendor transactions. This helps the Accounts Payable team monitor amounts owed to vendors and support account reconciliation."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Vendors",
+          "b": true
+        },
+        {
+          "t": " and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 43. Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image43.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Open the "
+        },
+        {
+          "t": "Vendor Card",
+          "b": true
+        },
+        {
+          "t": " for the vendor you want to review."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 44. Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image44.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Review the "
+        },
+        {
+          "t": "Balance",
+          "b": true
+        },
+        {
+          "t": " displayed on the Vendor Card to see the vendor's current outstanding amount."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 45. Vendors",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image45.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " to review the transactions that make up the vendor balance."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 46. Vendors",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image46.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Review the open transactions, including:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Invoice",
+          "b": true
+        },
+        {
+          "t": " – Outstanding vendor invoices."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Credit Memo",
+          "b": true
+        },
+        {
+          "t": " – Credits that reduce the amount payable."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment",
+          "b": true
+        },
+        {
+          "t": " – Payments made to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Remaining Amount",
+          "b": true
+        },
+        {
+          "t": " – The amount still outstanding for each transaction."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Due Date",
+          "b": true
+        },
+        {
+          "t": " – The date payment is due."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": " – Indicates whether the transaction is still outstanding."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 47. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image47.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Click the funnel icon and apply the "
+        },
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": " filter to display only transactions that have an outstanding balance."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 48. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image48.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Review the individual entries to confirm that payments and credit memos have been properly applied to the related invoices."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 49. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image49.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "G. View the Applied Entries",
+      "id": "g-view-the-applied-entries"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Applied Entries",
+          "b": true
+        },
+        {
+          "t": " functionality allows users to view the transactions that have been applied to a vendor payment or invoice. This is useful for verifying how a payment was applied, reviewing the related invoice, and supporting vendor account reconciliation."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Vendors",
+          "b": true
+        },
+        {
+          "t": " and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 50.  Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image12.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Select the vendor whose payment needs to be corrected."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image13.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 51.  Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " to open the vendor's transaction history."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 52. Vendor",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image14.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Locate the "
+        },
+        {
+          "t": "payment entry",
+          "b": true
+        },
+        {
+          "t": " that was applied to the incorrect invoice."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 53. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image15.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Select the payment entry and choose "
+        },
+        {
+          "t": "Applied Entries",
+          "b": true
+        },
+        {
+          "t": " to review the invoice(s) to which the payment was applied."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 54. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image16.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "Verify the payment and invoice details to ensure you have selected the correct transaction."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 55. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image17.png",
+      "alt": ""
+    },
+    {
+      "type": "h2",
+      "text": "H. Sending Vendor Remittance",
+      "id": "h-sending-vendor-remittance"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Vendor Remittance",
+          "b": true
+        },
+        {
+          "t": " functionality allows users to send vendors a confirmation of their payment details. The remittance advice typically includes the vendor invoices that have been paid, payment amounts, payment date, and other relevant information. This helps vendors identify which invoices have been settled and reduces payment reconciliation inquiries."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Search for "
+        },
+        {
+          "t": "Vendor Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and click the related link."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 56. Role Center",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image50.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Filter the entries to locate the vendor payment you want to send a remittance advice for."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 57. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image51.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Select the applicable "
+        },
+        {
+          "t": "Payment",
+          "b": true
+        },
+        {
+          "t": " entry."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 58. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image52.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Review the payment details to ensure the correct vendor, payment amount, posting date, and document number are selected."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Review the "
+        },
+        {
+          "t": "Applied Entries",
+          "b": true
+        },
+        {
+          "t": " to confirm which vendor invoices were included in the payment."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "From the applicable payment or vendor ledger entry, select "
+        },
+        {
+          "t": "Actions",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Functions",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Send Remittance Advice",
+          "b": true
+        },
+        {
+          "t": " or the configured remittance advice action."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 59. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image53.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "7.",
+      "runs": [
+        {
+          "t": "Select the appropriate sending method, such as "
+        },
+        {
+          "t": "Email",
+          "b": true
+        },
+        {
+          "t": ", if configured."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 60. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image54.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "8.",
+      "runs": [
+        {
+          "t": "Click on the Attachment and review the remittance advice before sending, including:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Vendor Name"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment Date"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment Reference/Document No."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Payment Amount"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Invoice Numbers"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Invoice Amounts"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Amount Applied"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Remaining Balance, if applicable"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 61. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image55.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "9.",
+      "runs": [
+        {
+          "t": "Confirm the vendor's email address and make sure the remittance advice is being sent to the correct recipient."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 62. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image56.png",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "10.",
+      "runs": [
+        {
+          "t": "Select "
+        },
+        {
+          "t": "Send",
+          "b": true
+        },
+        {
+          "t": " to email the remittance advice to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Figure 63. Vendor Ledger Entries",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/bc-vendor-payment/image57.png",
+      "alt": ""
+    }
+  ]
+}

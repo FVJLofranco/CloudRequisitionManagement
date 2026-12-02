@@ -1,0 +1,7544 @@
+{
+  "slug": "requestor-user-manual",
+  "group": "Requisition",
+  "role": "Requestor",
+  "title": "Requestor User Manual",
+  "description": "Create and submit purchase requisitions, track their status and manage your requests.",
+  "source": "Requestor User Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers how to create all types of request available in the Purchase Requisition Portal."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "It has six sections: A. CAPEX, B. OPEX – Stock, C. OPEX – Non-Stock, D. OPEX – Service, E. Master Data, and F. other features on the request page."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Your dashboard, sidebar menus and buttons may look slightly different from the screenshots, depending on your role and access. This is normal. The steps stay the same."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 1a, 1b, 1c). Steps marked "
+        },
+        {
+          "t": "(optional)",
+          "i": true
+        },
+        {
+          "t": " can be skipped."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. CAPEX",
+      "id": "a-capex"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use these requests for capital expenses, such as fixed assets and construction in progress (CIP). They are under "
+        },
+        {
+          "t": "CAPEX",
+          "b": true
+        },
+        {
+          "t": " in the left sidebar."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "A.1 Creating a Fixed Asset Request",
+      "id": "a-1-creating-a-fixed-asset-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request a fixed asset. The steps are like Non-Stock, but you pick a fixed asset instead of a G/L account."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to CAPEX › Fixed Asset.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "CAPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Fixed Asset",
+          "b": true
+        },
+        {
+          "t": " (1b). The list of Fixed Asset Requests opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image1.jpg",
+      "alt": "CAPEX menu"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Fixed Asset",
+          "b": true
+        },
+        {
+          "t": " (2a), then click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image2.jpg",
+      "alt": "Create Fixed Asset"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image3.jpg",
+      "alt": "Confirm dialog"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode",
+          "b": true
+        },
+        {
+          "t": " (3)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image4.jpg",
+      "alt": "Edit Mode"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Type your Remarks",
+          "b": true
+        },
+        {
+          "t": " (4)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image5.jpg",
+      "alt": "Remarks"
+    },
+    {
+      "type": "h4",
+      "text": "Add request lines",
+      "id": "add-request-lines"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Click + Add new item",
+          "b": true
+        },
+        {
+          "t": " (5)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image6.jpg",
+      "alt": "Add new item"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Pick the fixed asset.",
+          "b": true
+        },
+        {
+          "t": " Search for the asset (6a), select it (6b), then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image7.jpg",
+      "alt": "Select Fixed Asset"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Fill in the line.",
+          "b": true
+        },
+        {
+          "t": " Check the "
+        },
+        {
+          "t": "Qty",
+          "b": true
+        },
+        {
+          "t": " (7a) and pick the "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (7b). The Asset ID is filled in for you, so leave it as is."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image8.jpg",
+      "alt": "Line details"
+    },
+    {
+      "type": "h4",
+      "text": "Send the request for approval",
+      "id": "send-the-request-for-approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Send for Approval.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": ", then "
+        },
+        {
+          "t": "Send for Approval",
+          "b": true
+        },
+        {
+          "t": " (8a). Pick the approver (8b) and click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (8c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image9.jpg",
+      "alt": "Send for Approval"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image10.jpg",
+      "alt": "Select Approver"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Send For Approval Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Status changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image11.jpg",
+      "alt": "Pending Approval"
+    },
+    {
+      "type": "h3",
+      "text": "A.2 Creating a CIP Request",
+      "id": "a-2-creating-a-cip-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for Construction in Progress (CIP) items. The steps are the same as OPEX – Stock (Section B), plus a Project and Asset ID on each line."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to CAPEX › Construction in Progress.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "CAPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Construction in Progress",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image12.jpg",
+      "alt": "CAPEX menu"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Construction in Progress",
+          "b": true
+        },
+        {
+          "t": " (2a), then click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image13.jpg",
+      "alt": "Create Construction in Progress"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image14.jpg",
+      "alt": "Confirm dialog"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode",
+          "b": true
+        },
+        {
+          "t": " (3)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image15.jpg",
+      "alt": "Edit Mode"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Type your Remarks",
+          "b": true
+        },
+        {
+          "t": " (4)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image16.jpg",
+      "alt": "Remarks"
+    },
+    {
+      "type": "h4",
+      "text": "Add request items",
+      "id": "add-request-items"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Click + Add new item",
+          "b": true
+        },
+        {
+          "t": " (5)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image17.jpg",
+      "alt": "Add new item"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Pick the item.",
+          "b": true
+        },
+        {
+          "t": " Search for the item (6a), select it (6b), then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image18.jpg",
+      "alt": "Select Item"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Set the quantity",
+          "b": true
+        },
+        {
+          "t": " (7a), then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (7b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image19.jpg",
+      "alt": "Quantity"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Pick the Project and Asset ID.",
+          "b": true
+        },
+        {
+          "t": " Scroll the table to the right. Pick the "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8a) first, then the "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image20.jpg",
+      "alt": "Project and Asset ID"
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": ", then "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " (9a). Click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " (9b) to confirm."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image21.jpg",
+      "alt": "Submit"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image22.jpg",
+      "alt": "Confirm Submit"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image23.jpg",
+      "alt": "Pending Review"
+    },
+    {
+      "type": "h2",
+      "text": "B. OPEX – Stock",
+      "id": "b-opex-stock"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use these requests to ask the warehouse for stock items. They are under "
+        },
+        {
+          "t": "OPEX › Stock",
+          "b": true
+        },
+        {
+          "t": " in the left sidebar."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "B.1 Creating a Consumable Request",
+      "id": "b-1-creating-a-consumable-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request stock consumables for a project and asset, such as drill bits."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-3"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Stock › Consumables.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Consumables",
+          "b": true
+        },
+        {
+          "t": " (1c). The list of Consumable Requests opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image24.jpg",
+      "alt": "Step 1: OPEX, Stock and Consumables highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Consumables",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image25.jpg",
+      "alt": "Step 2a: Create Consumables button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image26.jpg",
+      "alt": "Step 2b: Confirm button in the Create Consumables dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image27.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-3"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site or Warehouse.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown (4a). To change the warehouse, pick one from the "
+        },
+        {
+          "t": "Warehouse",
+          "b": true
+        },
+        {
+          "t": " dropdown (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image28.jpg",
+      "alt": "Step 4: Site and Warehouse dropdowns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image29.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request items",
+      "id": "add-request-items-2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose an item.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select Item",
+          "i": true
+        },
+        {
+          "t": " window, select the item you need (6b). You can search by item no., description or manufacturer part no. Then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image30.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image31.jpg",
+      "alt": "Step 6b and 6c: item selected and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Set the quantity.",
+          "b": true
+        },
+        {
+          "t": " Type a number in "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": ", or use the "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "+",
+          "b": true
+        },
+        {
+          "t": " buttons (7a). Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (7b). The item appears as a new line under Request Items."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image32.jpg",
+      "alt": "Step 7: Quantity field and Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " On the new line, select a "
+        },
+        {
+          "t": "Part No.",
+          "b": true
+        },
+        {
+          "t": " if the item has one (8a, optional). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image33.jpg",
+      "alt": "Step 8: Part No., Project and Asset ID dropdowns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this item (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " is a button even though it looks like an empty value. If you can't see the Remarks column, scroll the item table to the right."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image34.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image35.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more items.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra item."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " For requests with many lines, use "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": " with the downloadable template instead of adding lines one by one."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image36.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image37.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image38.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears, and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image39.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h3",
+      "text": "B.2 Creating a Maintenance Request",
+      "id": "b-2-creating-a-maintenance-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request stock parts for maintenance work on an asset, such as filters, seals or bearings."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Stock › Maintenance.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Maintenance",
+          "b": true
+        },
+        {
+          "t": " (1c). The list of Maintenance Requests opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image40.jpg",
+      "alt": "Step 1: OPEX, Stock and Maintenance highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Maintenance",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image41.jpg",
+      "alt": "Step 2a: Create Maintenance button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image42.jpg",
+      "alt": "Step 2b: Confirm button in the Create Maintenance dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image43.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown. Maintenance Requests have no Warehouse field."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image44.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box, such as the job or equipment it is for. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image45.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request items",
+      "id": "add-request-items-3"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose an item.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select Item",
+          "i": true
+        },
+        {
+          "t": " window, select the item you need (6b). You can search by item no., description or manufacturer part no. Then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image46.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image47.jpg",
+      "alt": "Step 6b and 6c: item selected and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Set the quantity.",
+          "b": true
+        },
+        {
+          "t": " Type a number in "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": ", or use the "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "+",
+          "b": true
+        },
+        {
+          "t": " buttons (7a). Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (7b). The item appears as a new line under Request Items."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image48.jpg",
+      "alt": "Step 7: Quantity field and Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " On the new line, select a "
+        },
+        {
+          "t": "Part No.",
+          "b": true
+        },
+        {
+          "t": " if the item has one (8a, optional). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image49.jpg",
+      "alt": "Step 8: Part No., Project and Asset ID dropdowns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this item (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image50.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image51.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more items.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra item."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " For requests with many lines, use "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": " with the downloadable template instead of adding lines one by one."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-3"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image52.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image53.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image54.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears, and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image55.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h3",
+      "text": "B.3 Creating a Repair Request",
+      "id": "b-3-creating-a-repair-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request stock parts for repairing an asset, such as bearings or seals."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-5"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Stock › Repair.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Repair",
+          "b": true
+        },
+        {
+          "t": " (1c). The list of Repair Requests opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image56.jpg",
+      "alt": "Step 1: OPEX, Stock and Repair highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Repair",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image57.jpg",
+      "alt": "Step 2a: Create Repair button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image58.jpg",
+      "alt": "Step 2b: Confirm button in the Create Repair dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image59.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-5"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown. Repair Requests have no Warehouse field."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image60.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box, such as the equipment being repaired. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image61.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request items",
+      "id": "add-request-items-4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose an item.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select Item",
+          "i": true
+        },
+        {
+          "t": " window, select the item you need (6b). You can search by item no., description or manufacturer part no. Then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image62.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image63.jpg",
+      "alt": "Step 6b and 6c: item selected and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Set the quantity.",
+          "b": true
+        },
+        {
+          "t": " Type a number in "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": ", or use the "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "+",
+          "b": true
+        },
+        {
+          "t": " buttons (7a). Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (7b). The item appears as a new line under Request Items."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image64.jpg",
+      "alt": "Step 7: Quantity field and Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " On the new line, select a "
+        },
+        {
+          "t": "Part No.",
+          "b": true
+        },
+        {
+          "t": " if the item has one (8a, optional). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image65.jpg",
+      "alt": "Step 8: Part No., Project and Asset ID dropdowns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this item (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image66.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image67.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more items.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra item."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " For requests with many lines, use "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": " with the downloadable template instead of adding lines one by one."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image68.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image69.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image70.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image71.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h3",
+      "text": "B.4 Creating a Reimbursable Request",
+      "id": "b-4-creating-a-reimbursable-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This is where you create a Reimbursable Request."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-6"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Stock › Reimbursable.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Reimbursable",
+          "b": true
+        },
+        {
+          "t": " (1c). The list of Reimbursable Requests opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image72.jpg",
+      "alt": "Step 1: OPEX, Stock and Reimbursable highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Reimbursable",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image73.jpg",
+      "alt": "Step 2a: Create Reimbursable button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image74.jpg",
+      "alt": "Step 2b: Confirm button in the Create Reimbursable dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image75.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-6"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown. Reimbursable Requests have no Warehouse field."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image76.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image77.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request items",
+      "id": "add-request-items-5"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose an item.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select Item",
+          "i": true
+        },
+        {
+          "t": " window, select the item you need (6b). You can search by item no., description or manufacturer part no. Then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image78.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image79.jpg",
+      "alt": "Step 6b and 6c: item selected and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Set the quantity.",
+          "b": true
+        },
+        {
+          "t": " Type a number in "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": ", or use the "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "+",
+          "b": true
+        },
+        {
+          "t": " buttons (7a). Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (7b). The item appears as a new line under Request Items."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image80.jpg",
+      "alt": "Step 7: Quantity field and Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " On the new line, select a "
+        },
+        {
+          "t": "Part No.",
+          "b": true
+        },
+        {
+          "t": " if the item has one (8a, optional). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image81.jpg",
+      "alt": "Step 8: Part No., Project and Asset ID dropdowns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this item (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image82.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image83.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more items.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra item."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " For requests with many lines, use "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": " with the downloadable template instead of adding lines one by one."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-5"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image84.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image85.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image86.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image87.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h3",
+      "text": "B.5 Creating a Safety - Admin/Site Request",
+      "id": "b-5-creating-a-safety-admin-site-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request safety items, such as gloves, helmets or company polos. Safety - Admin and Safety - Site work the same way."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-7"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Stock › Safety - Admin or Safety - Site.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Safety - Admin",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Safety - Site",
+          "b": true
+        },
+        {
+          "t": " (1c). The request list opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image88.jpg",
+      "alt": "Step 1: OPEX, Stock and the two Safety options highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Safety - Admin",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "+ Create Safety - Site",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image89.jpg",
+      "alt": "Step 2a: Create Safety - Site button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image90.jpg",
+      "alt": "Step 2b: Confirm button in the Create Safety - Site dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image91.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-7"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown. Safety Requests have no Warehouse field."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image92.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image93.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request items",
+      "id": "add-request-items-6"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose an item.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select Item",
+          "i": true
+        },
+        {
+          "t": " window, select the item you need (6b). You can search by item no., description or manufacturer part no. Then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image94.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image95.jpg",
+      "alt": "Step 6b and 6c: item selected and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Set the quantity.",
+          "b": true
+        },
+        {
+          "t": " Type a number in "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": ", or use the "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "+",
+          "b": true
+        },
+        {
+          "t": " buttons (7a). Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (7b). The item appears as a new line under Request Items."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image96.jpg",
+      "alt": "Step 7: Quantity field and Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " On the new line, select a "
+        },
+        {
+          "t": "Part No.",
+          "b": true
+        },
+        {
+          "t": " if the item has one (8a, optional). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image97.jpg",
+      "alt": "Step 8: Part No., Project and Asset ID dropdowns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this item (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image98.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image99.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more items.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra item."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " For requests with many lines, use "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": " with the downloadable template instead of adding lines one by one."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-6"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image100.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image101.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image102.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image103.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h3",
+      "text": "B.6 Creating an Others Request",
+      "id": "b-6-creating-an-others-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for stock requests that don't fit any of the other request types."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-8"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Stock › Others.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Others",
+          "b": true
+        },
+        {
+          "t": " (1c). The list of Others Requests opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image104.jpg",
+      "alt": "Step 1: OPEX, Stock and Others highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Others",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image105.jpg",
+      "alt": "Step 2a: Create Others button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image106.jpg",
+      "alt": "Step 2b: Confirm button in the Create Others dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image107.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-8"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown. Others Requests have no Warehouse field."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image108.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image109.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request items",
+      "id": "add-request-items-7"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose an item.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select Item",
+          "i": true
+        },
+        {
+          "t": " window, select the item you need (6b). You can search by item no., description or manufacturer part no. Then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image110.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image111.jpg",
+      "alt": "Step 6b and 6c: item selected and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Set the quantity.",
+          "b": true
+        },
+        {
+          "t": " Type a number in "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": ", or use the "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "+",
+          "b": true
+        },
+        {
+          "t": " buttons (7a). Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (7b). The item appears as a new line under Request Items."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image112.jpg",
+      "alt": "Step 7: Quantity field and Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " On the new line, select a "
+        },
+        {
+          "t": "Part No.",
+          "b": true
+        },
+        {
+          "t": " if the item has one (8a, optional). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image113.jpg",
+      "alt": "Step 8: Part No., Project and Asset ID dropdowns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this item (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image114.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image115.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more items.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra item."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " For requests with many lines, use "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": " with the downloadable template instead of adding lines one by one."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-7"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image116.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image117.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image118.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image119.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h3",
+      "text": "B.7 Creating a Warehouse Request",
+      "id": "b-7-creating-a-warehouse-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to restock the company warehouse. Once approved, the request goes straight to Purchasing."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-9"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Stock › Warehouse.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Warehouse",
+          "b": true
+        },
+        {
+          "t": " (1c). The list of Warehouse Requests opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image120.jpg",
+      "alt": "Step 1: OPEX, Stock and Warehouse highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Warehouse",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image121.jpg",
+      "alt": "Step 2a: Create Warehouse button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image122.jpg",
+      "alt": "Step 2b: Confirm button in the Create Warehouse dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image123.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-9"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown. Warehouse Requests have no Warehouse field."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image124.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image125.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request items",
+      "id": "add-request-items-8"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Get Stock Request",
+          "b": true
+        },
+        {
+          "t": " at the top of the page retrieves all the Request to Stock lines sent by the Warehouse and adds them under Request Items. It can only retrieve them once. The steps below add items one by one instead."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image126.jpg",
+      "alt": "Get Stock Request button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose an item.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select Item",
+          "i": true
+        },
+        {
+          "t": " window, select the item you need (6b). You can search by item no., description or manufacturer part no. Then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image127.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image128.jpg",
+      "alt": "Step 6b and 6c: item selected and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Set the quantity.",
+          "b": true
+        },
+        {
+          "t": " Type a number in "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": ", or use the "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "+",
+          "b": true
+        },
+        {
+          "t": " buttons (7a). Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (7b). The item appears as a new line under Request Items."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image129.jpg",
+      "alt": "Step 7: Quantity field and Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " On the new line, select a "
+        },
+        {
+          "t": "Part No.",
+          "b": true
+        },
+        {
+          "t": " if the item has one (8a, optional). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image130.jpg",
+      "alt": "Step 8: Part No., Project and Asset ID dropdowns"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this item (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image131.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image132.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more items.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra item."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " For requests with many lines, use "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": " with the downloadable template instead of adding lines one by one."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Send the request for approval",
+      "id": "send-the-request-for-approval-2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Send for Approval.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Send for Approval",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image133.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image134.jpg",
+      "alt": "Step 11b: Send for Approval button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Choose the approver.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Select Approver",
+          "i": true
+        },
+        {
+          "t": " dialog, pick the approver from the dropdown, for example "
+        },
+        {
+          "t": "Operations",
+          "b": true
+        },
+        {
+          "t": " (12a). Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (12b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image135.jpg",
+      "alt": "Step 12: Select Approver dialog and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Send For Approval Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears. The Requisition Status changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " and the Approver shows the role you picked. The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image136.jpg",
+      "alt": "Request showing Pending Approval status, Operations as the approver and greyed-out buttons"
+    },
+    {
+      "type": "h2",
+      "text": "C. OPEX – Non-Stock",
+      "id": "c-opex-non-stock"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use these requests for things that aren't kept in stock. Instead of picking an item, you pick a G/L account and describe what you need. They are under "
+        },
+        {
+          "t": "OPEX › Non-Stock",
+          "b": true
+        },
+        {
+          "t": " in the left sidebar."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "C.1 Creating a Supplies & Others - Admin/Site Request",
+      "id": "c-1-creating-a-supplies-others-admin-site-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request non-stock supplies and other purchases. Supplies & Others - Admin and Supplies & Others - Site work the same way."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-10"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Non-Stock › Supplies & Others - Admin or Site.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Non-Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Supplies & Others - Admin",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Supplies & Others - Site",
+          "b": true
+        },
+        {
+          "t": " (1c). The request list opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image137.jpg",
+      "alt": "Step 1: OPEX, Non-Stock and the two Supplies & Others options highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Supplies & Others - Admin",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "+ Create Supplies & Others - Site",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image138.jpg",
+      "alt": "Step 2a: Create Supplies & Others - Site button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image139.jpg",
+      "alt": "Step 2b: Confirm button in the create dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image140.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-10"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image141.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image142.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request lines",
+      "id": "add-request-lines-2"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose a G/L account.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select G/L Account",
+          "i": true
+        },
+        {
+          "t": " window, select the account that fits what you need (6b). You can search by account no. or description. Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image143.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image144.jpg",
+      "alt": "Step 6b and 6c: G/L account selected and the Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Describe what you need.",
+          "b": true
+        },
+        {
+          "t": " On the new line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " under "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " (7a). In the "
+        },
+        {
+          "t": "Edit description",
+          "i": true
+        },
+        {
+          "t": " dialog, type the name of what you're requesting, such as the brand and model (7b). Then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (7c). Description is required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image145.jpg",
+      "alt": "Step 7a: the dash under Description"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image146.jpg",
+      "alt": "Step 7b and 7c: Edit description dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Qty",
+          "b": true
+        },
+        {
+          "t": " is 1 by default. Change it if you need more (8a). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image147.jpg",
+      "alt": "Step 8: Qty, Project and Asset ID on the line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this line (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image148.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image149.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more lines.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra line."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-8"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image150.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image151.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image152.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image153.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h3",
+      "text": "C.2 Creating an I.T. Supplies - Admin/Site Request",
+      "id": "c-2-creating-an-i-t-supplies-admin-site-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request IT equipment and supplies, such as phones or laptops. I.T. Supplies - Admin and I.T. Supplies - Site work the same way."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-11"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Non-Stock › I.T. Supplies - Admin or Site.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Non-Stock",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "I.T. Supplies - Admin",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "I.T. Supplies - Site",
+          "b": true
+        },
+        {
+          "t": " (1c). The request list opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image154.jpg",
+      "alt": "Step 1: OPEX, Non-Stock and the two I.T. Supplies options highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create I.T. Supplies - Admin",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "+ Create I.T. Supplies - Site",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image155.jpg",
+      "alt": "Step 2a: Create I.T. Supplies - Site button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image156.jpg",
+      "alt": "Step 2b: Confirm button in the create dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image157.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-11"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image158.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image159.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request lines",
+      "id": "add-request-lines-3"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose a G/L account.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select G/L Account",
+          "i": true
+        },
+        {
+          "t": " window, select the account (6b), then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image160.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image161.jpg",
+      "alt": "Step 6b and 6c: G/L account selected and the Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Describe what you need.",
+          "b": true
+        },
+        {
+          "t": " On the new line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " under "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " (7a). In the "
+        },
+        {
+          "t": "Edit description",
+          "i": true
+        },
+        {
+          "t": " dialog, type the name of what you're requesting, such as the brand and model (7b). Then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (7c). Description is required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image162.jpg",
+      "alt": "Step 7a: the dash under Description"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image163.jpg",
+      "alt": "Step 7b and 7c: Edit description dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Qty",
+          "b": true
+        },
+        {
+          "t": " is 1 by default. Change it if you need more (8a). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image164.jpg",
+      "alt": "Step 8: Qty, Project and Asset ID on the line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this line (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image165.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image166.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more lines.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra line."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-9"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image167.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image168.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image169.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image170.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h2",
+      "text": "D. OPEX – Service",
+      "id": "d-opex-service"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use these requests for services instead of goods. They are under "
+        },
+        {
+          "t": "OPEX › Service",
+          "b": true
+        },
+        {
+          "t": " in the left sidebar."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "D.1 Creating a Professional Fee - Site Request",
+      "id": "d-1-creating-a-professional-fee-site-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request professional services, such as a consultant's fee. The steps are the same as Non-Stock (Section C)."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-12"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Service › Professional Fee - Site.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Service",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Professional Fee - Site",
+          "b": true
+        },
+        {
+          "t": " (1c). The request list opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image171.jpg",
+      "alt": "Step 1: OPEX, Service and Professional Fee - Site highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Professional Fee - Site",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image172.jpg",
+      "alt": "Step 2a: Create Professional Fee - Site button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image173.jpg",
+      "alt": "Step 2b: Confirm button in the create dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image174.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-12"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image175.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter Remarks.",
+          "b": true
+        },
+        {
+          "t": " Type a short note about the request in the "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " box. Remarks are required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image176.jpg",
+      "alt": "Step 5: Remarks box"
+    },
+    {
+      "type": "h4",
+      "text": "Add request lines",
+      "id": "add-request-lines-4"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose a G/L account.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select G/L Account",
+          "i": true
+        },
+        {
+          "t": " window, select the account (6b), then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image177.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image178.jpg",
+      "alt": "Step 6b and 6c: G/L account selected and the Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Describe the service.",
+          "b": true
+        },
+        {
+          "t": " On the new line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " under "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " (7a). In the "
+        },
+        {
+          "t": "Edit description",
+          "i": true
+        },
+        {
+          "t": " dialog, type what the service is for (7b). Then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (7c). Description is required."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image179.jpg",
+      "alt": "Step 7a: the dash under Description"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image180.jpg",
+      "alt": "Step 7b and 7c: Edit description dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the line details.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Qty",
+          "b": true
+        },
+        {
+          "t": " is 1 by default. Change it if you need more (8a). Then select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (8b) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (8c). Project and Asset ID are required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " The Project and Asset ID lists load when you click them. If a list looks empty, wait a few seconds and click it again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image181.jpg",
+      "alt": "Step 8: Qty, Project and Asset ID on the line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Add line remarks.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Remarks",
+          "b": true
+        },
+        {
+          "t": " on the line, click the small "
+        },
+        {
+          "t": "–",
+          "b": true
+        },
+        {
+          "t": " sign (9a). In the "
+        },
+        {
+          "t": "Edit remarks",
+          "i": true
+        },
+        {
+          "t": " dialog, type a note for this line (9b), then click "
+        },
+        {
+          "t": "Save",
+          "b": true
+        },
+        {
+          "t": " (9c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image182.jpg",
+      "alt": "Step 9a: the dash under Remarks"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image183.jpg",
+      "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (optional). Add more lines.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 9 for each extra line."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Submit the request",
+      "id": "submit-the-request-10"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (11a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image184.jpg",
+      "alt": "Step 11a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image185.jpg",
+      "alt": "Step 11b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image186.jpg",
+      "alt": "Step 12: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image187.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h3",
+      "text": "D.2 Creating a Travel - Admin/Site Request",
+      "id": "d-2-creating-a-travel-admin-site-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to request flights, land or sea transport, and hotel stays for business travel. Travel - Admin and Travel - Site use the same steps until the end: Site is submitted for review, Admin is sent straight for approval."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-13"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Go to OPEX › Service › Travel - Admin or Travel - Site.",
+          "b": true
+        },
+        {
+          "t": " In the left sidebar, click "
+        },
+        {
+          "t": "OPEX",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Service",
+          "b": true
+        },
+        {
+          "t": " (1b), then "
+        },
+        {
+          "t": "Travel - Admin",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Travel - Site",
+          "b": true
+        },
+        {
+          "t": " (1c). The request list opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image188.jpg",
+      "alt": "Step 1: OPEX, Service and the two Travel options highlighted in the sidebar"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Create the request.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Travel - Admin",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "+ Create Travel - Site",
+          "b": true
+        },
+        {
+          "t": " at the top right (2a). In the dialog that appears, click "
+        },
+        {
+          "t": "Confirm",
+          "b": true
+        },
+        {
+          "t": " (2b). A new request opens in "
+        },
+        {
+          "t": "Draft",
+          "b": true
+        },
+        {
+          "t": " status."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image189.jpg",
+      "alt": "Step 2a: Create Travel - Site button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image190.jpg",
+      "alt": "Step 2b: Confirm button in the create dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Edit Mode.",
+          "b": true
+        },
+        {
+          "t": " The request is read-only until you do this."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " If the fields look greyed out or you can't type, you're still in View Mode. Click "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": " first."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image191.jpg",
+      "alt": "Step 3: Edit Mode button"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-13"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4 (optional). Change the Site.",
+          "b": true
+        },
+        {
+          "t": " The Site defaults to your current location, shown at the top left under your company name. To change it, pick another site from the "
+        },
+        {
+          "t": "Site",
+          "b": true
+        },
+        {
+          "t": " dropdown."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image192.jpg",
+      "alt": "Step 4: Site dropdown"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Leave Remarks blank.",
+          "b": true
+        },
+        {
+          "t": " Remarks fills in automatically with a summary of the traveler and trip once you add your first line."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Add travel lines",
+      "id": "add-travel-lines"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Choose a G/L account.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "+ Add new item",
+          "b": true
+        },
+        {
+          "t": " (6a). In the "
+        },
+        {
+          "t": "New Line - Select G/L Account",
+          "i": true
+        },
+        {
+          "t": " window, select "
+        },
+        {
+          "t": "Travel - Local",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Travel - Foreign",
+          "b": true
+        },
+        {
+          "t": " (6b), then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (6c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image193.jpg",
+      "alt": "Step 6a: Add new item"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image194.jpg",
+      "alt": "Step 6b and 6c: G/L account selected and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Choose the line type.",
+          "b": true
+        },
+        {
+          "t": " Pick one (7a), then click "
+        },
+        {
+          "t": "Next",
+          "b": true
+        },
+        {
+          "t": " (7b):"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Transport",
+          "b": true
+        },
+        {
+          "t": " for land or sea travel"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Travel",
+          "b": true
+        },
+        {
+          "t": " for flights"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Accommodation",
+          "b": true
+        },
+        {
+          "t": " for hotel or lodging"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image195.jpg",
+      "alt": "Step 7: Transport, Travel or Accommodation, and the Next button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Fill in the traveler's details.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Personal Information",
+          "b": true
+        },
+        {
+          "t": ", enter the "
+        },
+        {
+          "t": "First Name",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Surname",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Position",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Reason for Travel",
+          "b": true
+        },
+        {
+          "t": " (all required). Middle Initial, Passport, Birthday, Contact Number and Emergency Contact are optional."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " From the second line on, pick the traveler under "
+        },
+        {
+          "t": "Use a past traveler",
+          "b": true
+        },
+        {
+          "t": " to fill in their details automatically."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image196.jpg",
+      "alt": "Step 8: Personal Information section"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image197.jpg",
+      "alt": "Step 8: Reason for Travel field"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9 (Transport or Travel lines). Fill in the trip details.",
+          "b": true
+        },
+        {
+          "t": " Enter the "
+        },
+        {
+          "t": "Transport Details",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Flight Details",
+          "b": true
+        },
+        {
+          "t": ", then pick the "
+        },
+        {
+          "t": "Travel Type",
+          "b": true
+        },
+        {
+          "t": " and enter the "
+        },
+        {
+          "t": "Origin",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Destination",
+          "b": true
+        },
+        {
+          "t": " (9a):"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "One Way",
+          "b": true
+        },
+        {
+          "t": " needs only a "
+        },
+        {
+          "t": "Departure Date",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Return",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Rebooking",
+          "b": true
+        },
+        {
+          "t": " need both a "
+        },
+        {
+          "t": "Departure Date",
+          "b": true
+        },
+        {
+          "t": " and a "
+        },
+        {
+          "t": "Return Date",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image198.jpg",
+      "alt": "Return or Rebooking: Departure Date and Return Date are both required"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (9b). Transport lines have the same fields as Travel lines."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image199.jpg",
+      "alt": "Step 9: Flight details, travel type, origin, destination and dates, and the Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10 (Accommodation lines). Fill in the stay details.",
+          "b": true
+        },
+        {
+          "t": " Enter the "
+        },
+        {
+          "t": "Accommodation Details",
+          "b": true
+        },
+        {
+          "t": ", such as the hotel and number of nights, and the "
+        },
+        {
+          "t": "Check-in",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Check-out",
+          "b": true
+        },
+        {
+          "t": " dates (10a). Then click "
+        },
+        {
+          "t": "Add Line",
+          "b": true
+        },
+        {
+          "t": " (10b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image200.jpg",
+      "alt": "Step 10: Accommodation details, check-in and check-out, and the Add Line button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11 (optional). Add more lines.",
+          "b": true
+        },
+        {
+          "t": " Repeat Steps 6 to 10 for each extra flight, trip or stay."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Select the Project and Asset ID on every line.",
+          "b": true
+        },
+        {
+          "t": " On each line, select a "
+        },
+        {
+          "t": "Project",
+          "b": true
+        },
+        {
+          "t": " (12a) and an "
+        },
+        {
+          "t": "Asset ID",
+          "b": true
+        },
+        {
+          "t": " (12b). Both are required. Description, Travel Category and line Remarks fill in on their own."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image201.jpg",
+      "alt": "Step 12: Project and Asset ID on each line, with Remarks filled in automatically"
+    },
+    {
+      "type": "h4",
+      "text": "Finish the request: Travel - Site",
+      "id": "finish-the-request-travel-site"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 13. Switch to View Mode and click Submit.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (13a). Check the details, then click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " at the top left (13b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image202.jpg",
+      "alt": "Step 13a: View Mode button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image203.jpg",
+      "alt": "Step 13b: Submit button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 14. Confirm the submission.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Submit document?",
+          "i": true
+        },
+        {
+          "t": " dialog, click "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image204.jpg",
+      "alt": "Step 14: Submit button in the confirmation dialog"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Submit Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Requisition Status changes to "
+        },
+        {
+          "t": "Pending Review",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image205.jpg",
+      "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
+    },
+    {
+      "type": "h4",
+      "text": "Finish the request: Travel - Admin",
+      "id": "finish-the-request-travel-admin"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 13. Switch to View Mode and click Send for Approval.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode",
+          "b": true
+        },
+        {
+          "t": " to finish editing (13a, as above). Check the details, then click "
+        },
+        {
+          "t": "Send for Approval",
+          "b": true
+        },
+        {
+          "t": " at the top left (13b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image206.jpg",
+      "alt": "Step 13b: Send for Approval button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 14. Choose the approver.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Select Approver",
+          "i": true
+        },
+        {
+          "t": " dialog, pick the approver from the dropdown (14a). Then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (14b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image207.jpg",
+      "alt": "Step 14: Select Approver dialog and the OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Send For Approval Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears. The Requisition Status changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " and the Approver shows the role you picked. The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image208.jpg",
+      "alt": "Request showing Pending Approval status and the approver"
+    },
+    {
+      "type": "h2",
+      "text": "E. Master Data – Requesting a New Item Code",
+      "id": "e-master-data-requesting-a-new-item-code"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the item you need doesn't have an item code yet. Once approved, the item is added to the master list so it can be requested."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Start a new request",
+      "id": "start-a-new-request-14"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1.",
+          "b": true
+        },
+        {
+          "t": " On the sidebar, click "
+        },
+        {
+          "t": "Master Data (1a)",
+          "b": true
+        },
+        {
+          "t": ", then "
+        },
+        {
+          "t": "Add New Inventory Item (1b)",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Master Data is its own menu on the sidebar. It is not under OPEX."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image209.jpg",
+      "alt": "Master Data menu"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "+ Create Add New Inventory Item (2a)",
+          "b": true
+        },
+        {
+          "t": ", then click "
+        },
+        {
+          "t": "Confirm (2b)",
+          "b": true
+        },
+        {
+          "t": " on the dialog."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image210.jpg",
+      "alt": "Create button"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image211.jpg",
+      "alt": "Confirm dialog"
+    },
+    {
+      "type": "h4",
+      "text": "Fill in the request header",
+      "id": "fill-in-the-request-header-14"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Edit Mode (3)",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image212.jpg",
+      "alt": "Edit Mode"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4.",
+          "b": true
+        },
+        {
+          "t": " Check the "
+        },
+        {
+          "t": "Site (4)",
+          "b": true
+        },
+        {
+          "t": ". It defaults to your site."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image213.jpg",
+      "alt": "Site"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5.",
+          "b": true
+        },
+        {
+          "t": " Type your "
+        },
+        {
+          "t": "Remarks (5)",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image214.jpg",
+      "alt": "Remarks"
+    },
+    {
+      "type": "h4",
+      "text": "Add the item details",
+      "id": "add-the-item-details"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6.",
+          "b": true
+        },
+        {
+          "t": " Fill in the item details:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Description (6a)",
+          "b": true
+        },
+        {
+          "t": " – the name of the new item."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Unit of Measure (6b)",
+          "b": true
+        },
+        {
+          "t": " – pick one from the dropdown."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Part No. (6c)",
+          "b": true
+        },
+        {
+          "t": " – put N/A if there's none."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Line Remarks (6d)",
+          "b": true
+        },
+        {
+          "t": " – optional."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image215.jpg",
+      "alt": "Item details"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Upload Picture (7)",
+          "b": true
+        },
+        {
+          "t": " and choose a photo of the item (JPG, PNG or WEBP, max 5MB). "
+        },
+        {
+          "t": "Picture attached",
+          "i": true
+        },
+        {
+          "t": " shows once it's uploaded."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image216.jpg",
+      "alt": "Upload Picture"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image217.jpg",
+      "alt": "Picture attached"
+    },
+    {
+      "type": "h4",
+      "text": "Send the request for approval",
+      "id": "send-the-request-for-approval-3"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "View Mode (8a)",
+          "b": true
+        },
+        {
+          "t": ", then "
+        },
+        {
+          "t": "Send for Approval (8b)",
+          "b": true
+        },
+        {
+          "t": ". Click "
+        },
+        {
+          "t": "Send for Approval (8c)",
+          "b": true
+        },
+        {
+          "t": " on the dialog to confirm."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image218.jpg",
+      "alt": "View Mode and Send for Approval"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image219.jpg",
+      "alt": "Confirm Send for Approval"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The message "
+        },
+        {
+          "t": "Send For Approval Executed Successfully",
+          "i": true
+        },
+        {
+          "t": " appears and the Status changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": ". The next steps are handled by other roles."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image220.jpg",
+      "alt": "Pending Approval"
+    },
+    {
+      "type": "h2",
+      "text": "F. Other Features",
+      "id": "f-other-features"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These buttons are on every request's page, next to "
+        },
+        {
+          "t": "Edit Mode",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "F.1 Viewing the Request Form",
+      "id": "f-1-viewing-the-request-form"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click View Request Form.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image221.jpg",
+      "alt": "Step 1: View Request Form button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View, download or print the form.",
+          "b": true
+        },
+        {
+          "t": " The request form opens as a PDF in a new tab. To save a copy, click "
+        },
+        {
+          "t": "Download",
+          "b": true
+        },
+        {
+          "t": " (2a). To print it, click "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image222.jpg",
+      "alt": "Steps 2a and 2b: Download and Print"
+    },
+    {
+      "type": "h3",
+      "text": "F.2 Viewing and Uploading Attachments",
+      "id": "f-2-viewing-and-uploading-attachments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Attachments icon",
+          "b": true
+        },
+        {
+          "t": " (paperclip)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image223.jpg",
+      "alt": "Step 1: Attachments icon"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View or upload files.",
+          "b": true
+        },
+        {
+          "t": " The Attachments panel opens and lists the files attached to the request. To add a file, click "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " and choose the file from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image224.jpg",
+      "alt": "Step 2: Upload files"
+    },
+    {
+      "type": "h3",
+      "text": "F.3 Viewing Activities and Adding Comments",
+      "id": "f-3-viewing-activities-and-adding-comments"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click the Activities icon",
+          "b": true
+        },
+        {
+          "t": " (speech bubble)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If the panel does not open, click near the edge of the icon."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image225.jpg",
+      "alt": "Step 1: Activities icon"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. View the history or add a comment.",
+          "b": true
+        },
+        {
+          "t": " The Activities panel lists everything done on the request, such as submitting, sending for approval or sending back for correction, with comments in between. To comment, type in the comment box (2a) and click "
+        },
+        {
+          "t": "Send",
+          "b": true
+        },
+        {
+          "t": " (2b). Use "
+        },
+        {
+          "t": "@",
+          "b": true
+        },
+        {
+          "t": " to mention someone. To answer a comment, click "
+        },
+        {
+          "t": "Reply",
+          "b": true
+        },
+        {
+          "t": " under it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image226.jpg",
+      "alt": "Steps 2a and 2b: comment box and Send button"
+    },
+    {
+      "type": "h3",
+      "text": "F.4 Importing Request Lines from Excel",
+      "id": "f-4-importing-request-lines-from-excel"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to add many request lines at once from an Excel file instead of adding them one by one. Import is available while the request is a Draft and is disabled once the request is submitted."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click Import.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image227.jpg",
+      "alt": "Step 1: Import button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Read the instructions and download the template.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Import Request Lines from Excel",
+          "i": true
+        },
+        {
+          "t": " window opens. Read "
+        },
+        {
+          "t": "Before you import",
+          "b": true
+        },
+        {
+          "t": ", then click "
+        },
+        {
+          "t": "IMPORT-TEMPLATE.xlsx",
+          "b": true
+        },
+        {
+          "t": " to download the template (2)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Fill in the template.",
+          "b": true
+        },
+        {
+          "t": " In Excel, add one row per request line. "
+        },
+        {
+          "t": "No",
+          "b": true
+        },
+        {
+          "t": " (the item number) and "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " are required. Keep the column headers exactly as they are in the template."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Import the file.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Import",
+          "b": true
+        },
+        {
+          "t": " (4) and choose your filled-in template."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " The import is all or nothing: if any row has an error, no lines are added. Project and Asset ID can be left blank when importing, but you must select them on each line before you submit the request. To replace the lines already on the request, tick "
+        },
+        {
+          "t": "Delete existing lines first",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image228.jpg",
+      "alt": "Steps 2 and 4: the template download and the Import button"
+    },
+    {
+      "type": "h3",
+      "text": "F.5 Exporting Request Lines to Excel",
+      "id": "f-5-exporting-request-lines-to-excel"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to download the request lines as an Excel file. "
+        },
+        {
+          "t": "Export",
+          "b": true
+        },
+        {
+          "t": " is only enabled when the request has at least one line."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click Export.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "Export",
+          "b": true
+        },
+        {
+          "t": ". The request lines download as an Excel file."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/requestor-user-manual/image229.jpg",
+      "alt": "Step 1: Export button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Tip:",
+          "b": true
+        },
+        {
+          "t": " For requests with 20 or more items, the Project and Asset ID dropdowns can be slow to load. Add the items on the portal first, then click "
+        },
+        {
+          "t": "Export",
+          "b": true
+        },
+        {
+          "t": ". In the exported file, fill in Project and Asset ID for each line in Excel. Then import the file back with "
+        },
+        {
+          "t": "Delete existing lines first",
+          "b": true
+        },
+        {
+          "t": " ticked, so the edited lines replace the old ones."
+        }
+      ]
+    }
+  ]
+}
