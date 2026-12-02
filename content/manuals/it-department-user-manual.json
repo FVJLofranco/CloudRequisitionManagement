@@ -1,0 +1,926 @@
+{
+  "slug": "it-department-user-manual",
+  "group": "Requisition",
+  "role": "IT Department",
+  "title": "IT Department User Manual",
+  "description": "Approve IT requests, request purchases, send requests to Finance and receive items on a PO.",
+  "source": "IT Department User Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers the IT Department role in the Purchase Requisition Portal. It has four sections: A. approving IT requests (for example, "
+        },
+        {
+          "t": "ITSUPP-SITE",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "ITSUPP-ADMIN",
+          "b": true
+        },
+        {
+          "t": "), B. sending approved requests to Purchasing, C. sending approved requests to Finance, and D. receiving items on a purchase order (PO)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 3a, 3b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Approving an IT Request",
+      "id": "a-approving-an-it-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to approve IT requests that are waiting for your approval."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the pending requests.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Information Technology",
+          "b": true
+        },
+        {
+          "t": " dashboard, under "
+        },
+        {
+          "t": "IT REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image1.jpg",
+      "alt": "Step 1: Pending Approval card on the Information Technology dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Find the request and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image2.jpg",
+      "alt": "Step 2: a request number under the No. column"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Approve.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image3.jpg",
+      "alt": "Step 3: Approve button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Check the result.",
+          "b": true
+        },
+        {
+          "t": " Look at the "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": " panel on the right. A new log appears at the top: "
+        },
+        {
+          "t": "[User] Approved the request",
+          "i": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image4.jpg",
+      "alt": "Step 4: new Approved log in the Activities panel"
+    },
+    {
+      "type": "h2",
+      "text": "B. Requesting to Purchase",
+      "id": "b-requesting-to-purchase"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for approved IT requests whose items need to be purchased. Select the items, set the quantity to purchase, then send the request to Purchasing."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the approved requests.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Information Technology",
+          "b": true
+        },
+        {
+          "t": " dashboard, under "
+        },
+        {
+          "t": "IT REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image5.jpg",
+      "alt": "Step 1: Approved card on the Information Technology dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Find the request and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image6.jpg",
+      "alt": "Step 2: a request number under the No. column"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Add attachments (optional).",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " tab (3a), then "
+        },
+        {
+          "t": "Documents",
+          "b": true
+        },
+        {
+          "t": " (3b), then "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " (3c). Choose the file from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image7.jpg",
+      "alt": "Steps 3a to 3c: Attachments tab, Documents, Upload files"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Request to Purchase.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image8.jpg",
+      "alt": "Step 4: Request to Purchase button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Select the item.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Purchase Request",
+          "i": true
+        },
+        {
+          "t": " window opens. Under the "
+        },
+        {
+          "t": "Select",
+          "b": true
+        },
+        {
+          "t": " column, tick the box for each item to purchase."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image9.jpg",
+      "alt": "Step 5: Select box in the Purchase Request window"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Set the quantity.",
+          "b": true
+        },
+        {
+          "t": " Drag the horizontal scroll bar to the right (6a) until you see the "
+        },
+        {
+          "t": "Purchase Request Qty",
+          "b": true
+        },
+        {
+          "t": " column. Enter the quantity to purchase there (6b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image10.jpg",
+      "alt": "Steps 6a and 6b: horizontal scroll bar and Purchase Request Qty"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Click OK.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image11.jpg",
+      "alt": "Step 7: OK button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Close the message.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "Request [No.] was sent to purchasing",
+          "i": true
+        },
+        {
+          "t": " appears, listing the items and quantities sent. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image12.jpg",
+      "alt": "Step 8: sent to purchasing message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Check the result.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Details",
+          "b": true
+        },
+        {
+          "t": " tab, the "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": " panel shows a new log at the top: "
+        },
+        {
+          "t": "[User] sent the request to purchasing",
+          "i": true
+        },
+        {
+          "t": ". Click "
+        },
+        {
+          "t": "See more",
+          "b": true
+        },
+        {
+          "t": " to view the items and the Purchase Request Qty."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image13.jpg",
+      "alt": "Step 9: sent to purchasing log in the Activities panel"
+    },
+    {
+      "type": "h2",
+      "text": "C. Sending a Request to Finance",
+      "id": "c-sending-a-request-to-finance"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this for approved IT requests. Attach any supporting files, then send the request to Finance."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the approved requests.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Information Technology",
+          "b": true
+        },
+        {
+          "t": " dashboard, under "
+        },
+        {
+          "t": "IT REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image14.jpg",
+      "alt": "Step 1: Approved card on the Information Technology dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the request.",
+          "b": true
+        },
+        {
+          "t": " Find the request and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image15.jpg",
+      "alt": "Step 2: a request number under the No. column"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Add attachments (optional).",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " tab (3a), then "
+        },
+        {
+          "t": "Documents",
+          "b": true
+        },
+        {
+          "t": " (3b), then "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " (3c). Choose the file from your computer."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image16.jpg",
+      "alt": "Steps 3a to 3c: Attachments tab, Documents, Upload files"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Send to Finance.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image17.jpg",
+      "alt": "Step 4: Send to Finance button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the result.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "Details",
+          "b": true
+        },
+        {
+          "t": " tab, the "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": " panel shows a new log at the top: "
+        },
+        {
+          "t": "[User] sent to finance",
+          "i": true
+        },
+        {
+          "t": ". The "
+        },
+        {
+          "t": "Send to Finance",
+          "b": true
+        },
+        {
+          "t": " button is greyed out."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image18.jpg",
+      "alt": "Step 5: sent to finance log in the Activities panel"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " After you click "
+        },
+        {
+          "t": "Send to Finance",
+          "b": true
+        },
+        {
+          "t": ", the request is considered "
+        },
+        {
+          "t": "Completed",
+          "b": true
+        },
+        {
+          "t": ". To view completed requests, go to the "
+        },
+        {
+          "t": "Information Technology",
+          "b": true
+        },
+        {
+          "t": " dashboard and, under "
+        },
+        {
+          "t": "IT REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "Completed",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image19.jpg",
+      "alt": "Completed card on the Information Technology dashboard"
+    },
+    {
+      "type": "h2",
+      "text": "D. Receiving Items on a PO",
+      "id": "d-receiving-items-on-a-po"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when the items on a purchase order (PO) arrive. Enter the quantity received, then post the receipt."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the POs to receive.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Information Technology",
+          "b": true
+        },
+        {
+          "t": " dashboard, under "
+        },
+        {
+          "t": "NON-STOCK RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "To Receive",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image20.jpg",
+      "alt": "Step 1: To Receive card under Non-Stock Receiving"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the PO.",
+          "b": true
+        },
+        {
+          "t": " Find the PO and click its number under the "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " column."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image21.jpg",
+      "alt": "Step 2: a PO number under the No. column"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Add attachments (optional).",
+          "b": true
+        },
+        {
+          "t": " If the side panel is hidden, click the "
+        },
+        {
+          "t": "info icon (i)",
+          "b": true
+        },
+        {
+          "t": " at the top right (3a). Click the "
+        },
+        {
+          "t": "Attachments",
+          "b": true
+        },
+        {
+          "t": " tab (3b), then "
+        },
+        {
+          "t": "Documents",
+          "b": true
+        },
+        {
+          "t": " (3c), then "
+        },
+        {
+          "t": "Upload files",
+          "b": true
+        },
+        {
+          "t": " (3d). Choose the file from your computer, such as the delivery receipt."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image22.jpg",
+      "alt": "Steps 3a to 3d: info icon, Attachments tab, Documents, Upload files"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Enter the quantity received.",
+          "b": true
+        },
+        {
+          "t": " Scroll down to the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " FastTab. Drag the horizontal scroll bar (4a) until you see the "
+        },
+        {
+          "t": "Qty. to Receive",
+          "b": true
+        },
+        {
+          "t": " column. Enter the number of items received there (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image23.jpg",
+      "alt": "Steps 4a and 4b: horizontal scroll bar and Qty. to Receive"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Click Post...",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image24.jpg",
+      "alt": "Step 5: Post... button"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Select Receive and confirm.",
+          "b": true
+        },
+        {
+          "t": " In the window that opens, select "
+        },
+        {
+          "t": "Receive",
+          "b": true
+        },
+        {
+          "t": " (6a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (6b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image25.jpg",
+      "alt": "Steps 6a and 6b: Receive option and OK"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Check the result.",
+          "b": true
+        },
+        {
+          "t": " On the PO's lines, "
+        },
+        {
+          "t": "Quantity Received",
+          "b": true
+        },
+        {
+          "t": " now shows the posted quantity, and "
+        },
+        {
+          "t": "Qty. to Receive",
+          "b": true
+        },
+        {
+          "t": " is cleared."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image26.jpg",
+      "alt": "Step 7: Quantity Received on the PO line"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " After posting, the receipt appears under "
+        },
+        {
+          "t": "NON-STOCK RECEIVING",
+          "b": true
+        },
+        {
+          "t": " in the "
+        },
+        {
+          "t": "Received",
+          "b": true
+        },
+        {
+          "t": " card on the dashboard. Opening it shows the "
+        },
+        {
+          "t": "Posted Purchase Receipt",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/it-department-user-manual/image27.jpg",
+      "alt": "Received card on the dashboard"
+    }
+  ]
+}

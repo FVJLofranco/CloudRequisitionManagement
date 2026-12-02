@@ -23,6 +23,7 @@ MANUALS = {
     'Travel Coordinator Manual with Purchase Order abilities': (PR, 'Travel Coordinator (with PO)', 'Travel coordination plus the ability to create and manage purchase orders.'),
     'Warehouse User Manual': (PR, 'Warehouse', 'Receive goods, manage inventory movements and fulfil requisitions.'),
     'Site User Manual': (PR, 'Site', 'Site-level requisition workflows and receiving.'),
+    'IT Department User Manual': (PR, 'IT Department', 'Approve IT requests, request purchases, send requests to Finance and receive items on a PO.'),
     'finance/BC - How to Login': (FIN, 'How to Login', 'Sign in to Business Central and get oriented before you start.'),
     'finance/BC - General Ledger': (FIN, 'General Ledger', 'Journals, postings and general ledger tasks in Business Central.'),
     'finance/BC - Accounts Payable': (FIN, 'Accounts Payable', 'Process purchase invoices and vendor liabilities.'),
