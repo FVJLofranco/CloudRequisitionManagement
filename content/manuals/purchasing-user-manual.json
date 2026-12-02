@@ -61,7 +61,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A1.jpg",
+      "src": "/manual-images/purchasing-user-manual/A1.webp",
       "alt": "Step 1: Purchase Quote Worksheet in the sidebar"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A2.jpg",
+      "src": "/manual-images/purchasing-user-manual/A2.webp",
       "alt": "Step 2: +New button"
     },
     {
@@ -160,12 +160,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A3_batch.jpg",
+      "src": "/manual-images/purchasing-user-manual/A3_batch.webp",
       "alt": "Step 3a: Batch Type options"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A3.jpg",
+      "src": "/manual-images/purchasing-user-manual/A3.webp",
       "alt": "Steps 3a to 3d: Batch Type, Approver, Warehouse Location and Description filled in"
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A4.jpg",
+      "src": "/manual-images/purchasing-user-manual/A4.webp",
       "alt": "Step 4: Get Request Lines on the Lines tab"
     },
     {
@@ -239,12 +239,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A5_menu.jpg",
+      "src": "/manual-images/purchasing-user-manual/A5_menu.webp",
       "alt": "Steps 5a and 5b: the ⋮ menu and Select More"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A5_sel.jpg",
+      "src": "/manual-images/purchasing-user-manual/A5_sel.webp",
       "alt": "Step 5c: ticking the request lines"
     },
     {
@@ -299,12 +299,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A6.jpg",
+      "src": "/manual-images/purchasing-user-manual/A6.webp",
       "alt": "Steps 6 and 7: Qty to Process and the OK button"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A7_result.jpg",
+      "src": "/manual-images/purchasing-user-manual/A7_result.webp",
       "alt": "Step 7: the request lines added to the worksheet"
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B1.jpg",
+      "src": "/manual-images/purchasing-user-manual/B1.webp",
       "alt": "Step 1: Create Request for Quotation button"
     },
     {
@@ -365,7 +365,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B2.jpg",
+      "src": "/manual-images/purchasing-user-manual/B2.webp",
       "alt": "Step 2: Yes on the confirmation message"
     },
     {
@@ -415,12 +415,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B3.jpg",
+      "src": "/manual-images/purchasing-user-manual/B3.webp",
       "alt": "Steps 3a and 3b: Vendor No. dropdown and selecting the vendor"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B3r.jpg",
+      "src": "/manual-images/purchasing-user-manual/B3r.webp",
       "alt": "Step 3: Vendor No. and Vendor Name filled in"
     },
     {
@@ -451,7 +451,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B4.jpg",
+      "src": "/manual-images/purchasing-user-manual/B4.webp",
       "alt": "Step 4: Get Batch Lines on the Lines tab"
     },
     {
@@ -482,12 +482,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B5.jpg",
+      "src": "/manual-images/purchasing-user-manual/B5.webp",
       "alt": "Steps 5a and 5b: selecting the batch lines and the OK button"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B5r.jpg",
+      "src": "/manual-images/purchasing-user-manual/B5r.webp",
       "alt": "Step 5: the batch lines added to the RFQ"
     },
     {
@@ -544,7 +544,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B6.jpg",
+      "src": "/manual-images/purchasing-user-manual/B6.webp",
       "alt": "Steps 6a and 6b: Print/Send, Print... and Send by Email..."
     },
     {
@@ -568,12 +568,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B7.jpg",
+      "src": "/manual-images/purchasing-user-manual/B7.webp",
       "alt": "Step 7: Preview & Close button"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B7r.jpg",
+      "src": "/manual-images/purchasing-user-manual/B7r.webp",
       "alt": "The Request for Quotation preview"
     },
     {
@@ -617,7 +617,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B8.jpg",
+      "src": "/manual-images/purchasing-user-manual/B8.webp",
       "alt": "Step 8: Add Other Charge on the Lines tab"
     },
     {
@@ -667,7 +667,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B9.jpg",
+      "src": "/manual-images/purchasing-user-manual/B9.webp",
       "alt": "Steps 9a and 9b: G/L Account No. and selecting the account"
     },
     {
@@ -754,7 +754,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B10.jpg",
+      "src": "/manual-images/purchasing-user-manual/B10.webp",
       "alt": "Steps 10 to 12: Amount, the Dimensions and the OK button"
     },
     {
@@ -785,7 +785,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B11all.jpg",
+      "src": "/manual-images/purchasing-user-manual/B11all.webp",
       "alt": "ALL PROJECTS in the Project Code list"
     },
     {
@@ -812,7 +812,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B12r.jpg",
+      "src": "/manual-images/purchasing-user-manual/B12r.webp",
       "alt": "The G/L Account line for the other charge on the Lines tab"
     },
     {
@@ -863,12 +863,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B13a.jpg",
+      "src": "/manual-images/purchasing-user-manual/B13a.webp",
       "alt": "Step 13a: the expand icon on the Lines tab"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B13b.jpg",
+      "src": "/manual-images/purchasing-user-manual/B13b.webp",
       "alt": "Step 13b: Description 2 on the line"
     },
     {
@@ -899,7 +899,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B14.jpg",
+      "src": "/manual-images/purchasing-user-manual/B14.webp",
       "alt": "Steps 14a and 14b: Manufacturer Part No. and the saved part numbers"
     },
     {
@@ -975,12 +975,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/BP.jpg",
+      "src": "/manual-images/purchasing-user-manual/BP.webp",
       "alt": "Steps P2 to P4: Reference No., Unit of Measure and the OK button"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/BPr.jpg",
+      "src": "/manual-images/purchasing-user-manual/BPr.webp",
       "alt": "Description 2 and the new Manufacturer Part No. on the line"
     },
     {
@@ -1024,7 +1024,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B15.jpg",
+      "src": "/manual-images/purchasing-user-manual/B15.webp",
       "alt": "Steps 15a and 15b: Vendor Unit of Measure and selecting the unit"
     },
     {
@@ -1110,7 +1110,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B16.jpg",
+      "src": "/manual-images/purchasing-user-manual/B16.webp",
       "alt": "Steps 16 to 19: Vendor Quantity, Vendor Unit Cost, Expected Receipt Date and Freight Type"
     },
     {
@@ -1123,7 +1123,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B19r.jpg",
+      "src": "/manual-images/purchasing-user-manual/B19r.webp",
       "alt": "The quoted details filled in on every line"
     },
     {
@@ -1175,7 +1175,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B20a.jpg",
+      "src": "/manual-images/purchasing-user-manual/B20a.webp",
       "alt": "Step 20: Prices Including VAT turned off, with the totals before the change"
     },
     {
@@ -1188,7 +1188,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B20b.jpg",
+      "src": "/manual-images/purchasing-user-manual/B20b.webp",
       "alt": "Prices Including VAT turned on, with the updated line amounts and totals"
     },
     {
@@ -1217,7 +1217,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B21.jpg",
+      "src": "/manual-images/purchasing-user-manual/B21.webp",
       "alt": "Step 21: Received Quote button"
     },
     {
@@ -1248,7 +1248,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B22.jpg",
+      "src": "/manual-images/purchasing-user-manual/B22.webp",
       "alt": "Step 22: the Purchase Quote created message and the OK button"
     },
     {
@@ -1268,7 +1268,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B22r.jpg",
+      "src": "/manual-images/purchasing-user-manual/B22r.webp",
       "alt": "The new purchase quote in the Quotes panel of the worksheet"
     },
     {
@@ -1314,7 +1314,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C1.jpg",
+      "src": "/manual-images/purchasing-user-manual/C1.webp",
       "alt": "Steps 1 and 2: Request Approval and Send Approval Request"
     },
     {
@@ -1345,7 +1345,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C3.jpg",
+      "src": "/manual-images/purchasing-user-manual/C3.webp",
       "alt": "Step 3: the sent for approval message and the OK button"
     },
     {
@@ -1372,7 +1372,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C3r.jpg",
+      "src": "/manual-images/purchasing-user-manual/C3r.webp",
       "alt": "Status is Pending Approval"
     },
     {
@@ -1416,7 +1416,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C4.jpg",
+      "src": "/manual-images/purchasing-user-manual/C4.webp",
       "alt": "Steps 4a and 4b: Request Approval and Cancel Approval Request"
     },
     {
@@ -1440,7 +1440,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C5.jpg",
+      "src": "/manual-images/purchasing-user-manual/C5.webp",
       "alt": "Step 5: the cancelled message and the OK button"
     },
     {
@@ -1467,7 +1467,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C5r.jpg",
+      "src": "/manual-images/purchasing-user-manual/C5r.webp",
       "alt": "Status is back to Open"
     },
     {
@@ -1516,7 +1516,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D1.jpg",
+      "src": "/manual-images/purchasing-user-manual/D1.webp",
       "alt": "Step 1: Purchase Quote Worksheet in the sidebar"
     },
     {
@@ -1547,7 +1547,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D2.jpg",
+      "src": "/manual-images/purchasing-user-manual/D2.webp",
       "alt": "Step 2: a Released worksheet number in the list"
     },
     {
@@ -1570,7 +1570,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D3.jpg",
+      "src": "/manual-images/purchasing-user-manual/D3.webp",
       "alt": "Steps 3 and 4: Actions and Open Purchase Quote Worksheet in the Quote Approval Matrix"
     },
     {
@@ -1601,7 +1601,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D5.jpg",
+      "src": "/manual-images/purchasing-user-manual/D5.webp",
       "alt": "Step 5: the purchase order number under Orders"
     },
     {
@@ -1637,7 +1637,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D6.jpg",
+      "src": "/manual-images/purchasing-user-manual/D6.webp",
       "alt": "Steps 6 and 7: the Request Approval tab and Send Approval Request"
     },
     {
@@ -1688,7 +1688,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D8.jpg",
+      "src": "/manual-images/purchasing-user-manual/D8.webp",
       "alt": "Step 8: the Edit icon on a Released purchase order"
     },
     {
@@ -1719,7 +1719,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D9.jpg",
+      "src": "/manual-images/purchasing-user-manual/D9.webp",
       "alt": "Step 9: the Issued toggle"
     },
     {
@@ -1780,12 +1780,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D9m.jpg",
+      "src": "/manual-images/purchasing-user-manual/D9m.webp",
       "alt": "The message after issuing a purchase order with Item lines"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D9r.jpg",
+      "src": "/manual-images/purchasing-user-manual/D9r.webp",
       "alt": "The Warehouse Receipt created from the purchase order"
     }
   ]

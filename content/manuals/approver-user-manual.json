@@ -68,7 +68,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image1.png",
+      "src": "/manual-images/approver-user-manual/image1.webp",
       "alt": "Step 1: Pending Approval card on the Approver Dashboard"
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image2.png",
+      "src": "/manual-images/approver-user-manual/image2.webp",
       "alt": "Step 2: a request number in the Request List"
     },
     {
@@ -158,7 +158,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image3.png",
+      "src": "/manual-images/approver-user-manual/image3.webp",
       "alt": "Step 4: Approve button"
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image4.png",
+      "src": "/manual-images/approver-user-manual/image4.webp",
       "alt": "Steps 5a and 5b: Approved the request activity and the Approved status"
     },
     {
@@ -230,7 +230,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image5.png",
+      "src": "/manual-images/approver-user-manual/image5.webp",
       "alt": "R1: Reject button"
     },
     {
@@ -261,7 +261,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image6.png",
+      "src": "/manual-images/approver-user-manual/image6.webp",
       "alt": "R2a and R2b: Reason / remarks and the OK button"
     },
     {
@@ -306,7 +306,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image7.png",
+      "src": "/manual-images/approver-user-manual/image7.webp",
       "alt": "R3a and R3b: rejected activity with the reason, and the Rejected status"
     },
     {
@@ -350,7 +350,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image8.png",
+      "src": "/manual-images/approver-user-manual/image8.webp",
       "alt": "Step 1: Pending Approval card under Requisition (Travel)"
     },
     {
@@ -374,7 +374,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image9.png",
+      "src": "/manual-images/approver-user-manual/image9.webp",
       "alt": "Step 2: a travel request number in the Request List"
     },
     {
@@ -412,7 +412,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image10.png",
+      "src": "/manual-images/approver-user-manual/image10.webp",
       "alt": "Step 3: Approve button"
     },
     {
@@ -457,7 +457,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image11.png",
+      "src": "/manual-images/approver-user-manual/image11.webp",
       "alt": "Steps 4a and 4b: Approved the request activity and the Approved status"
     },
     {
@@ -484,7 +484,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image12.png",
+      "src": "/manual-images/approver-user-manual/image12.webp",
       "alt": "R1: Reject button"
     },
     {
@@ -515,7 +515,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image13.png",
+      "src": "/manual-images/approver-user-manual/image13.webp",
       "alt": "R2a and R2b: Reason / remarks and the OK button"
     },
     {
@@ -560,7 +560,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image14.png",
+      "src": "/manual-images/approver-user-manual/image14.webp",
       "alt": "R3a and R3b: rejected activity with the reason, and the Rejected status"
     },
     {
@@ -604,7 +604,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image15.png",
+      "src": "/manual-images/approver-user-manual/image15.webp",
       "alt": "Step 1: Pending Approval card under Purchase Quote Worksheet"
     },
     {
@@ -635,7 +635,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image16.png",
+      "src": "/manual-images/approver-user-manual/image16.webp",
       "alt": "Step 2: a worksheet number in the Purchase Quote Worksheet list"
     },
     {
@@ -718,7 +718,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image17.png",
+      "src": "/manual-images/approver-user-manual/image17.webp",
       "alt": "A1 and A2: Home and Select All Cheapest"
     },
     {
@@ -745,7 +745,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image18.png",
+      "src": "/manual-images/approver-user-manual/image18.webp",
       "alt": "A3: the cheapest quotation message and the OK button"
     },
     {
@@ -758,7 +758,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image19.png",
+      "src": "/manual-images/approver-user-manual/image19.webp",
       "alt": "A4: the selected cheapest quote in green"
     },
     {
@@ -789,7 +789,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image20.png",
+      "src": "/manual-images/approver-user-manual/image20.webp",
       "alt": "B1 and B2: Home and Select All Fastest"
     },
     {
@@ -816,7 +816,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image21.png",
+      "src": "/manual-images/approver-user-manual/image21.webp",
       "alt": "B3: the fastest quotation message and the OK button"
     },
     {
@@ -829,7 +829,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image22.png",
+      "src": "/manual-images/approver-user-manual/image22.webp",
       "alt": "B4: the selected fastest quote in green"
     },
     {
@@ -853,7 +853,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image23.png",
+      "src": "/manual-images/approver-user-manual/image23.webp",
       "alt": "C: the Select boxes"
     },
     {
@@ -896,7 +896,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image24.png",
+      "src": "/manual-images/approver-user-manual/image24.webp",
       "alt": "Steps 4a and 4b: Approval and Approve"
     },
     {
@@ -927,7 +927,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image25.png",
+      "src": "/manual-images/approver-user-manual/image25.webp",
       "alt": "The message shown when a line has no selected quotation"
     },
     {
@@ -958,7 +958,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image26.png",
+      "src": "/manual-images/approver-user-manual/image26.webp",
       "alt": "Step 5: Status is Released"
     },
     {
@@ -990,7 +990,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/approver-user-manual/image27.png",
+      "src": "/manual-images/approver-user-manual/image27.webp",
       "alt": "R1 and R2: Approval and Reject"
     }
   ]

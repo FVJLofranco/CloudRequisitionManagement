@@ -66,7 +66,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/site-user-manual/image1.png",
+      "src": "/manual-images/site-user-manual/image1.webp",
       "alt": "Step 1: a Packing List in the FOR RECEIVING card"
     },
     {
@@ -140,7 +140,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/site-user-manual/image2.png",
+      "src": "/manual-images/site-user-manual/image2.webp",
       "alt": "Steps 1 and 2: Packing No. in the Packing List report"
     },
     {
@@ -185,7 +185,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/site-user-manual/image3.png",
+      "src": "/manual-images/site-user-manual/image3.webp",
       "alt": "Step 3: Status and Request No. on the Packing List page"
     },
     {
@@ -212,7 +212,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/site-user-manual/image4.png",
+      "src": "/manual-images/site-user-manual/image4.webp",
       "alt": "Step 1: Receive Requested Items button"
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/site-user-manual/image5.png",
+      "src": "/manual-images/site-user-manual/image5.webp",
       "alt": "Steps 2 to 4: Packing List No., Qty To Receive, Qty Received and the Receive button"
     },
     {
@@ -314,7 +314,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/site-user-manual/image6.png",
+      "src": "/manual-images/site-user-manual/image6.webp",
       "alt": "Step 5: Qty Received updated under Request Items"
     }
   ]

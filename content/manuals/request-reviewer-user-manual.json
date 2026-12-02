@@ -110,7 +110,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image1.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image1.webp",
       "alt": "Step 1: OPEX, Stock and Consumables in the sidebar; CAPEX request types above"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image2.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image2.webp",
       "alt": "Step 2: a Pending Review request number in the list"
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image3.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image3.webp",
       "alt": "Step 3: request details and Request Items to review"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image4.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image4.webp",
       "alt": "Step 4: Send for Approval button"
     },
     {
@@ -196,12 +196,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image5.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image5.webp",
       "alt": "Step 5a: approver dropdown"
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image6.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image6.webp",
       "alt": "Step 5b: selecting the approver"
     },
     {
@@ -225,7 +225,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image7.png",
+      "src": "/manual-images/request-reviewer-user-manual/image7.webp",
       "alt": "Approver list for a request type without a preconfigured approver"
     },
     {
@@ -239,7 +239,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image8.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image8.webp",
       "alt": "Step 6: OK button"
     },
     {
@@ -284,7 +284,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image9.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image9.webp",
       "alt": "Step 7: Status is Pending Approval and the Approver is filled in"
     },
     {
@@ -328,7 +328,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image13.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image13.webp",
       "alt": "Steps 1a and 1b: the menu and Change Location"
     },
     {
@@ -352,7 +352,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image14.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image14.webp",
       "alt": "Step 2a: Select a location dropdown"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image15.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image15.webp",
       "alt": "Steps 2b and 3: selected location and the Request Change button"
     },
     {
@@ -408,7 +408,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image16.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image16.webp",
       "alt": "Step 1: View Request Form button"
     },
     {
@@ -439,7 +439,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image17.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image17.webp",
       "alt": "Steps 2a and 2b: Download and Print in the PDF viewer"
     },
     {
@@ -461,7 +461,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image18.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image18.webp",
       "alt": "Step 1: Attachments icon"
     },
     {
@@ -485,7 +485,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image19.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image19.webp",
       "alt": "Step 2: Upload files in the Attachments panel"
     },
     {
@@ -519,7 +519,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image20.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image20.webp",
       "alt": "Step 1: Activities icon"
     },
     {
@@ -557,7 +557,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/request-reviewer-user-manual/image21.jpg",
+      "src": "/manual-images/request-reviewer-user-manual/image21.webp",
       "alt": "Steps 2a and 2b: comment box and Send button"
     }
   ]

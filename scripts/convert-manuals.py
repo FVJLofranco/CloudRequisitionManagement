@@ -1,7 +1,10 @@
 """Convert public/manuals/**/*.docx into static JSON (content/manuals/*.json) + extracted images.
 Run: python -I scripts/convert-manuals.py
 Replace the JSON with a DB/API later; lib/manuals.ts is the only consumer."""
-import zipfile, re, json, glob, os, shutil
+import zipfile, re, json, glob, os, shutil, io
+from PIL import Image  # pip install Pillow
+
+MAX_W = 1400
 import xml.etree.ElementTree as ET
 
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
@@ -150,8 +153,17 @@ class Converter:
                 continue
             if src not in self.used:
                 fn = os.path.basename(src)
+                data = self.z.read(src)
+                if fn.lower().endswith(('.png', '.jpg', '.jpeg', '.webp')):
+                    # shrink to WebP (max 1400px wide) so the images are small enough to commit
+                    im = Image.open(io.BytesIO(data))
+                    if im.width > MAX_W:
+                        im = im.resize((MAX_W, round(im.height * MAX_W / im.width)), Image.LANCZOS)
+                    buf = io.BytesIO()
+                    im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB').save(buf, 'WEBP', quality=80)
+                    data, fn = buf.getvalue(), os.path.splitext(fn)[0] + '.webp'
                 with open(f'{self.imgdir}/{fn}', 'wb') as f:
-                    f.write(self.z.read(src))
+                    f.write(data)
                 self.used[src] = fn
             alt = ''
             for d in p.iter(WP + 'docPr'):

@@ -120,7 +120,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image1.jpg",
+      "src": "/manual-images/requestor-user-manual/image1.webp",
       "alt": "CAPEX menu"
     },
     {
@@ -151,12 +151,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image2.jpg",
+      "src": "/manual-images/requestor-user-manual/image2.webp",
       "alt": "Create Fixed Asset"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image3.jpg",
+      "src": "/manual-images/requestor-user-manual/image3.webp",
       "alt": "Confirm dialog"
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image4.jpg",
+      "src": "/manual-images/requestor-user-manual/image4.webp",
       "alt": "Edit Mode"
     },
     {
@@ -195,7 +195,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image5.jpg",
+      "src": "/manual-images/requestor-user-manual/image5.webp",
       "alt": "Remarks"
     },
     {
@@ -217,7 +217,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image6.jpg",
+      "src": "/manual-images/requestor-user-manual/image6.webp",
       "alt": "Add new item"
     },
     {
@@ -241,7 +241,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image7.jpg",
+      "src": "/manual-images/requestor-user-manual/image7.webp",
       "alt": "Select Fixed Asset"
     },
     {
@@ -272,7 +272,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image8.jpg",
+      "src": "/manual-images/requestor-user-manual/image8.webp",
       "alt": "Line details"
     },
     {
@@ -315,12 +315,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image9.jpg",
+      "src": "/manual-images/requestor-user-manual/image9.webp",
       "alt": "Send for Approval"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image10.jpg",
+      "src": "/manual-images/requestor-user-manual/image10.webp",
       "alt": "Select Approver"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image11.jpg",
+      "src": "/manual-images/requestor-user-manual/image11.webp",
       "alt": "Pending Approval"
     },
     {
@@ -396,7 +396,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image12.jpg",
+      "src": "/manual-images/requestor-user-manual/image12.webp",
       "alt": "CAPEX menu"
     },
     {
@@ -427,12 +427,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image13.jpg",
+      "src": "/manual-images/requestor-user-manual/image13.webp",
       "alt": "Create Construction in Progress"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image14.jpg",
+      "src": "/manual-images/requestor-user-manual/image14.webp",
       "alt": "Confirm dialog"
     },
     {
@@ -454,7 +454,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image15.jpg",
+      "src": "/manual-images/requestor-user-manual/image15.webp",
       "alt": "Edit Mode"
     },
     {
@@ -471,7 +471,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image16.jpg",
+      "src": "/manual-images/requestor-user-manual/image16.webp",
       "alt": "Remarks"
     },
     {
@@ -493,7 +493,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image17.jpg",
+      "src": "/manual-images/requestor-user-manual/image17.webp",
       "alt": "Add new item"
     },
     {
@@ -517,7 +517,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image18.jpg",
+      "src": "/manual-images/requestor-user-manual/image18.webp",
       "alt": "Select Item"
     },
     {
@@ -541,7 +541,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image19.jpg",
+      "src": "/manual-images/requestor-user-manual/image19.webp",
       "alt": "Quantity"
     },
     {
@@ -572,7 +572,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image20.jpg",
+      "src": "/manual-images/requestor-user-manual/image20.webp",
       "alt": "Project and Asset ID"
     },
     {
@@ -615,12 +615,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image21.jpg",
+      "src": "/manual-images/requestor-user-manual/image21.webp",
       "alt": "Submit"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image22.jpg",
+      "src": "/manual-images/requestor-user-manual/image22.webp",
       "alt": "Confirm Submit"
     },
     {
@@ -647,7 +647,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image23.jpg",
+      "src": "/manual-images/requestor-user-manual/image23.webp",
       "alt": "Pending Review"
     },
     {
@@ -723,7 +723,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image24.jpg",
+      "src": "/manual-images/requestor-user-manual/image24.webp",
       "alt": "Step 1: OPEX, Stock and Consumables highlighted in the sidebar"
     },
     {
@@ -761,12 +761,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image25.jpg",
+      "src": "/manual-images/requestor-user-manual/image25.webp",
       "alt": "Step 2a: Create Consumables button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image26.jpg",
+      "src": "/manual-images/requestor-user-manual/image26.webp",
       "alt": "Step 2b: Confirm button in the Create Consumables dialog"
     },
     {
@@ -802,7 +802,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image27.jpg",
+      "src": "/manual-images/requestor-user-manual/image27.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -838,7 +838,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image28.jpg",
+      "src": "/manual-images/requestor-user-manual/image28.webp",
       "alt": "Step 4: Site and Warehouse dropdowns"
     },
     {
@@ -862,7 +862,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image29.jpg",
+      "src": "/manual-images/requestor-user-manual/image29.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -912,12 +912,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image30.jpg",
+      "src": "/manual-images/requestor-user-manual/image30.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image31.jpg",
+      "src": "/manual-images/requestor-user-manual/image31.webp",
       "alt": "Step 6b and 6c: item selected and the Next button"
     },
     {
@@ -962,7 +962,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image32.jpg",
+      "src": "/manual-images/requestor-user-manual/image32.webp",
       "alt": "Step 7: Quantity field and Add Line button"
     },
     {
@@ -1012,7 +1012,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image33.jpg",
+      "src": "/manual-images/requestor-user-manual/image33.webp",
       "alt": "Step 8: Part No., Project and Asset ID dropdowns"
     },
     {
@@ -1076,12 +1076,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image34.jpg",
+      "src": "/manual-images/requestor-user-manual/image34.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image35.jpg",
+      "src": "/manual-images/requestor-user-manual/image35.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -1148,12 +1148,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image36.jpg",
+      "src": "/manual-images/requestor-user-manual/image36.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image37.jpg",
+      "src": "/manual-images/requestor-user-manual/image37.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -1184,7 +1184,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image38.jpg",
+      "src": "/manual-images/requestor-user-manual/image38.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -1211,7 +1211,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image39.jpg",
+      "src": "/manual-images/requestor-user-manual/image39.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -1267,7 +1267,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image40.jpg",
+      "src": "/manual-images/requestor-user-manual/image40.webp",
       "alt": "Step 1: OPEX, Stock and Maintenance highlighted in the sidebar"
     },
     {
@@ -1305,12 +1305,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image41.jpg",
+      "src": "/manual-images/requestor-user-manual/image41.webp",
       "alt": "Step 2a: Create Maintenance button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image42.jpg",
+      "src": "/manual-images/requestor-user-manual/image42.webp",
       "alt": "Step 2b: Confirm button in the Create Maintenance dialog"
     },
     {
@@ -1346,7 +1346,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image43.jpg",
+      "src": "/manual-images/requestor-user-manual/image43.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -1375,7 +1375,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image44.jpg",
+      "src": "/manual-images/requestor-user-manual/image44.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -1399,7 +1399,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image45.jpg",
+      "src": "/manual-images/requestor-user-manual/image45.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -1449,12 +1449,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image46.jpg",
+      "src": "/manual-images/requestor-user-manual/image46.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image47.jpg",
+      "src": "/manual-images/requestor-user-manual/image47.webp",
       "alt": "Step 6b and 6c: item selected and the Next button"
     },
     {
@@ -1499,7 +1499,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image48.jpg",
+      "src": "/manual-images/requestor-user-manual/image48.webp",
       "alt": "Step 7: Quantity field and Add Line button"
     },
     {
@@ -1549,7 +1549,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image49.jpg",
+      "src": "/manual-images/requestor-user-manual/image49.webp",
       "alt": "Step 8: Part No., Project and Asset ID dropdowns"
     },
     {
@@ -1594,12 +1594,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image50.jpg",
+      "src": "/manual-images/requestor-user-manual/image50.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image51.jpg",
+      "src": "/manual-images/requestor-user-manual/image51.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -1666,12 +1666,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image52.jpg",
+      "src": "/manual-images/requestor-user-manual/image52.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image53.jpg",
+      "src": "/manual-images/requestor-user-manual/image53.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -1702,7 +1702,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image54.jpg",
+      "src": "/manual-images/requestor-user-manual/image54.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -1729,7 +1729,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image55.jpg",
+      "src": "/manual-images/requestor-user-manual/image55.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -1785,7 +1785,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image56.jpg",
+      "src": "/manual-images/requestor-user-manual/image56.webp",
       "alt": "Step 1: OPEX, Stock and Repair highlighted in the sidebar"
     },
     {
@@ -1823,12 +1823,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image57.jpg",
+      "src": "/manual-images/requestor-user-manual/image57.webp",
       "alt": "Step 2a: Create Repair button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image58.jpg",
+      "src": "/manual-images/requestor-user-manual/image58.webp",
       "alt": "Step 2b: Confirm button in the Create Repair dialog"
     },
     {
@@ -1864,7 +1864,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image59.jpg",
+      "src": "/manual-images/requestor-user-manual/image59.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -1893,7 +1893,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image60.jpg",
+      "src": "/manual-images/requestor-user-manual/image60.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -1917,7 +1917,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image61.jpg",
+      "src": "/manual-images/requestor-user-manual/image61.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -1967,12 +1967,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image62.jpg",
+      "src": "/manual-images/requestor-user-manual/image62.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image63.jpg",
+      "src": "/manual-images/requestor-user-manual/image63.webp",
       "alt": "Step 6b and 6c: item selected and the Next button"
     },
     {
@@ -2017,7 +2017,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image64.jpg",
+      "src": "/manual-images/requestor-user-manual/image64.webp",
       "alt": "Step 7: Quantity field and Add Line button"
     },
     {
@@ -2067,7 +2067,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image65.jpg",
+      "src": "/manual-images/requestor-user-manual/image65.webp",
       "alt": "Step 8: Part No., Project and Asset ID dropdowns"
     },
     {
@@ -2112,12 +2112,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image66.jpg",
+      "src": "/manual-images/requestor-user-manual/image66.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image67.jpg",
+      "src": "/manual-images/requestor-user-manual/image67.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -2184,12 +2184,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image68.jpg",
+      "src": "/manual-images/requestor-user-manual/image68.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image69.jpg",
+      "src": "/manual-images/requestor-user-manual/image69.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -2220,7 +2220,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image70.jpg",
+      "src": "/manual-images/requestor-user-manual/image70.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -2247,7 +2247,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image71.jpg",
+      "src": "/manual-images/requestor-user-manual/image71.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -2303,7 +2303,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image72.jpg",
+      "src": "/manual-images/requestor-user-manual/image72.webp",
       "alt": "Step 1: OPEX, Stock and Reimbursable highlighted in the sidebar"
     },
     {
@@ -2341,12 +2341,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image73.jpg",
+      "src": "/manual-images/requestor-user-manual/image73.webp",
       "alt": "Step 2a: Create Reimbursable button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image74.jpg",
+      "src": "/manual-images/requestor-user-manual/image74.webp",
       "alt": "Step 2b: Confirm button in the Create Reimbursable dialog"
     },
     {
@@ -2382,7 +2382,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image75.jpg",
+      "src": "/manual-images/requestor-user-manual/image75.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -2411,7 +2411,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image76.jpg",
+      "src": "/manual-images/requestor-user-manual/image76.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -2435,7 +2435,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image77.jpg",
+      "src": "/manual-images/requestor-user-manual/image77.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -2485,12 +2485,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image78.jpg",
+      "src": "/manual-images/requestor-user-manual/image78.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image79.jpg",
+      "src": "/manual-images/requestor-user-manual/image79.webp",
       "alt": "Step 6b and 6c: item selected and the Next button"
     },
     {
@@ -2535,7 +2535,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image80.jpg",
+      "src": "/manual-images/requestor-user-manual/image80.webp",
       "alt": "Step 7: Quantity field and Add Line button"
     },
     {
@@ -2585,7 +2585,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image81.jpg",
+      "src": "/manual-images/requestor-user-manual/image81.webp",
       "alt": "Step 8: Part No., Project and Asset ID dropdowns"
     },
     {
@@ -2630,12 +2630,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image82.jpg",
+      "src": "/manual-images/requestor-user-manual/image82.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image83.jpg",
+      "src": "/manual-images/requestor-user-manual/image83.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -2702,12 +2702,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image84.jpg",
+      "src": "/manual-images/requestor-user-manual/image84.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image85.jpg",
+      "src": "/manual-images/requestor-user-manual/image85.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -2738,7 +2738,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image86.jpg",
+      "src": "/manual-images/requestor-user-manual/image86.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -2765,7 +2765,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image87.jpg",
+      "src": "/manual-images/requestor-user-manual/image87.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -2828,7 +2828,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image88.jpg",
+      "src": "/manual-images/requestor-user-manual/image88.webp",
       "alt": "Step 1: OPEX, Stock and the two Safety options highlighted in the sidebar"
     },
     {
@@ -2873,12 +2873,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image89.jpg",
+      "src": "/manual-images/requestor-user-manual/image89.webp",
       "alt": "Step 2a: Create Safety - Site button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image90.jpg",
+      "src": "/manual-images/requestor-user-manual/image90.webp",
       "alt": "Step 2b: Confirm button in the Create Safety - Site dialog"
     },
     {
@@ -2914,7 +2914,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image91.jpg",
+      "src": "/manual-images/requestor-user-manual/image91.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -2943,7 +2943,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image92.jpg",
+      "src": "/manual-images/requestor-user-manual/image92.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -2967,7 +2967,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image93.jpg",
+      "src": "/manual-images/requestor-user-manual/image93.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -3017,12 +3017,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image94.jpg",
+      "src": "/manual-images/requestor-user-manual/image94.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image95.jpg",
+      "src": "/manual-images/requestor-user-manual/image95.webp",
       "alt": "Step 6b and 6c: item selected and the Next button"
     },
     {
@@ -3067,7 +3067,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image96.jpg",
+      "src": "/manual-images/requestor-user-manual/image96.webp",
       "alt": "Step 7: Quantity field and Add Line button"
     },
     {
@@ -3117,7 +3117,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image97.jpg",
+      "src": "/manual-images/requestor-user-manual/image97.webp",
       "alt": "Step 8: Part No., Project and Asset ID dropdowns"
     },
     {
@@ -3162,12 +3162,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image98.jpg",
+      "src": "/manual-images/requestor-user-manual/image98.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image99.jpg",
+      "src": "/manual-images/requestor-user-manual/image99.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -3234,12 +3234,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image100.jpg",
+      "src": "/manual-images/requestor-user-manual/image100.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image101.jpg",
+      "src": "/manual-images/requestor-user-manual/image101.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -3270,7 +3270,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image102.jpg",
+      "src": "/manual-images/requestor-user-manual/image102.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -3297,7 +3297,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image103.jpg",
+      "src": "/manual-images/requestor-user-manual/image103.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -3353,7 +3353,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image104.jpg",
+      "src": "/manual-images/requestor-user-manual/image104.webp",
       "alt": "Step 1: OPEX, Stock and Others highlighted in the sidebar"
     },
     {
@@ -3391,12 +3391,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image105.jpg",
+      "src": "/manual-images/requestor-user-manual/image105.webp",
       "alt": "Step 2a: Create Others button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image106.jpg",
+      "src": "/manual-images/requestor-user-manual/image106.webp",
       "alt": "Step 2b: Confirm button in the Create Others dialog"
     },
     {
@@ -3432,7 +3432,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image107.jpg",
+      "src": "/manual-images/requestor-user-manual/image107.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -3461,7 +3461,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image108.jpg",
+      "src": "/manual-images/requestor-user-manual/image108.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -3485,7 +3485,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image109.jpg",
+      "src": "/manual-images/requestor-user-manual/image109.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -3535,12 +3535,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image110.jpg",
+      "src": "/manual-images/requestor-user-manual/image110.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image111.jpg",
+      "src": "/manual-images/requestor-user-manual/image111.webp",
       "alt": "Step 6b and 6c: item selected and the Next button"
     },
     {
@@ -3585,7 +3585,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image112.jpg",
+      "src": "/manual-images/requestor-user-manual/image112.webp",
       "alt": "Step 7: Quantity field and Add Line button"
     },
     {
@@ -3635,7 +3635,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image113.jpg",
+      "src": "/manual-images/requestor-user-manual/image113.webp",
       "alt": "Step 8: Part No., Project and Asset ID dropdowns"
     },
     {
@@ -3680,12 +3680,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image114.jpg",
+      "src": "/manual-images/requestor-user-manual/image114.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image115.jpg",
+      "src": "/manual-images/requestor-user-manual/image115.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -3752,12 +3752,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image116.jpg",
+      "src": "/manual-images/requestor-user-manual/image116.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image117.jpg",
+      "src": "/manual-images/requestor-user-manual/image117.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -3788,7 +3788,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image118.jpg",
+      "src": "/manual-images/requestor-user-manual/image118.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -3815,7 +3815,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image119.jpg",
+      "src": "/manual-images/requestor-user-manual/image119.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -3871,7 +3871,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image120.jpg",
+      "src": "/manual-images/requestor-user-manual/image120.webp",
       "alt": "Step 1: OPEX, Stock and Warehouse highlighted in the sidebar"
     },
     {
@@ -3909,12 +3909,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image121.jpg",
+      "src": "/manual-images/requestor-user-manual/image121.webp",
       "alt": "Step 2a: Create Warehouse button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image122.jpg",
+      "src": "/manual-images/requestor-user-manual/image122.webp",
       "alt": "Step 2b: Confirm button in the Create Warehouse dialog"
     },
     {
@@ -3950,7 +3950,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image123.jpg",
+      "src": "/manual-images/requestor-user-manual/image123.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -3979,7 +3979,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image124.jpg",
+      "src": "/manual-images/requestor-user-manual/image124.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -4003,7 +4003,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image125.jpg",
+      "src": "/manual-images/requestor-user-manual/image125.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -4032,7 +4032,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image126.jpg",
+      "src": "/manual-images/requestor-user-manual/image126.webp",
       "alt": "Get Stock Request button"
     },
     {
@@ -4077,12 +4077,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image127.jpg",
+      "src": "/manual-images/requestor-user-manual/image127.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image128.jpg",
+      "src": "/manual-images/requestor-user-manual/image128.webp",
       "alt": "Step 6b and 6c: item selected and the Next button"
     },
     {
@@ -4127,7 +4127,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image129.jpg",
+      "src": "/manual-images/requestor-user-manual/image129.webp",
       "alt": "Step 7: Quantity field and Add Line button"
     },
     {
@@ -4177,7 +4177,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image130.jpg",
+      "src": "/manual-images/requestor-user-manual/image130.webp",
       "alt": "Step 8: Part No., Project and Asset ID dropdowns"
     },
     {
@@ -4222,12 +4222,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image131.jpg",
+      "src": "/manual-images/requestor-user-manual/image131.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image132.jpg",
+      "src": "/manual-images/requestor-user-manual/image132.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -4294,12 +4294,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image133.jpg",
+      "src": "/manual-images/requestor-user-manual/image133.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image134.jpg",
+      "src": "/manual-images/requestor-user-manual/image134.webp",
       "alt": "Step 11b: Send for Approval button"
     },
     {
@@ -4337,7 +4337,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image135.jpg",
+      "src": "/manual-images/requestor-user-manual/image135.webp",
       "alt": "Step 12: Select Approver dialog and the OK button"
     },
     {
@@ -4364,7 +4364,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image136.jpg",
+      "src": "/manual-images/requestor-user-manual/image136.webp",
       "alt": "Request showing Pending Approval status, Operations as the approver and greyed-out buttons"
     },
     {
@@ -4447,7 +4447,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image137.jpg",
+      "src": "/manual-images/requestor-user-manual/image137.webp",
       "alt": "Step 1: OPEX, Non-Stock and the two Supplies & Others options highlighted in the sidebar"
     },
     {
@@ -4492,12 +4492,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image138.jpg",
+      "src": "/manual-images/requestor-user-manual/image138.webp",
       "alt": "Step 2a: Create Supplies & Others - Site button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image139.jpg",
+      "src": "/manual-images/requestor-user-manual/image139.webp",
       "alt": "Step 2b: Confirm button in the create dialog"
     },
     {
@@ -4533,7 +4533,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image140.jpg",
+      "src": "/manual-images/requestor-user-manual/image140.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -4562,7 +4562,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image141.jpg",
+      "src": "/manual-images/requestor-user-manual/image141.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -4586,7 +4586,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image142.jpg",
+      "src": "/manual-images/requestor-user-manual/image142.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -4636,12 +4636,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image143.jpg",
+      "src": "/manual-images/requestor-user-manual/image143.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image144.jpg",
+      "src": "/manual-images/requestor-user-manual/image144.webp",
       "alt": "Step 6b and 6c: G/L account selected and the Add Line button"
     },
     {
@@ -4686,12 +4686,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image145.jpg",
+      "src": "/manual-images/requestor-user-manual/image145.webp",
       "alt": "Step 7a: the dash under Description"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image146.jpg",
+      "src": "/manual-images/requestor-user-manual/image146.webp",
       "alt": "Step 7b and 7c: Edit description dialog and Save button"
     },
     {
@@ -4741,7 +4741,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image147.jpg",
+      "src": "/manual-images/requestor-user-manual/image147.webp",
       "alt": "Step 8: Qty, Project and Asset ID on the line"
     },
     {
@@ -4786,12 +4786,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image148.jpg",
+      "src": "/manual-images/requestor-user-manual/image148.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image149.jpg",
+      "src": "/manual-images/requestor-user-manual/image149.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -4839,12 +4839,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image150.jpg",
+      "src": "/manual-images/requestor-user-manual/image150.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image151.jpg",
+      "src": "/manual-images/requestor-user-manual/image151.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -4875,7 +4875,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image152.jpg",
+      "src": "/manual-images/requestor-user-manual/image152.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -4902,7 +4902,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image153.jpg",
+      "src": "/manual-images/requestor-user-manual/image153.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -4965,7 +4965,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image154.jpg",
+      "src": "/manual-images/requestor-user-manual/image154.webp",
       "alt": "Step 1: OPEX, Non-Stock and the two I.T. Supplies options highlighted in the sidebar"
     },
     {
@@ -5010,12 +5010,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image155.jpg",
+      "src": "/manual-images/requestor-user-manual/image155.webp",
       "alt": "Step 2a: Create I.T. Supplies - Site button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image156.jpg",
+      "src": "/manual-images/requestor-user-manual/image156.webp",
       "alt": "Step 2b: Confirm button in the create dialog"
     },
     {
@@ -5051,7 +5051,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image157.jpg",
+      "src": "/manual-images/requestor-user-manual/image157.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -5080,7 +5080,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image158.jpg",
+      "src": "/manual-images/requestor-user-manual/image158.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -5104,7 +5104,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image159.jpg",
+      "src": "/manual-images/requestor-user-manual/image159.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -5154,12 +5154,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image160.jpg",
+      "src": "/manual-images/requestor-user-manual/image160.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image161.jpg",
+      "src": "/manual-images/requestor-user-manual/image161.webp",
       "alt": "Step 6b and 6c: G/L account selected and the Add Line button"
     },
     {
@@ -5204,12 +5204,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image162.jpg",
+      "src": "/manual-images/requestor-user-manual/image162.webp",
       "alt": "Step 7a: the dash under Description"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image163.jpg",
+      "src": "/manual-images/requestor-user-manual/image163.webp",
       "alt": "Step 7b and 7c: Edit description dialog and Save button"
     },
     {
@@ -5259,7 +5259,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image164.jpg",
+      "src": "/manual-images/requestor-user-manual/image164.webp",
       "alt": "Step 8: Qty, Project and Asset ID on the line"
     },
     {
@@ -5304,12 +5304,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image165.jpg",
+      "src": "/manual-images/requestor-user-manual/image165.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image166.jpg",
+      "src": "/manual-images/requestor-user-manual/image166.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -5357,12 +5357,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image167.jpg",
+      "src": "/manual-images/requestor-user-manual/image167.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image168.jpg",
+      "src": "/manual-images/requestor-user-manual/image168.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -5393,7 +5393,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image169.jpg",
+      "src": "/manual-images/requestor-user-manual/image169.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -5420,7 +5420,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image170.jpg",
+      "src": "/manual-images/requestor-user-manual/image170.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -5496,7 +5496,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image171.jpg",
+      "src": "/manual-images/requestor-user-manual/image171.webp",
       "alt": "Step 1: OPEX, Service and Professional Fee - Site highlighted in the sidebar"
     },
     {
@@ -5534,12 +5534,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image172.jpg",
+      "src": "/manual-images/requestor-user-manual/image172.webp",
       "alt": "Step 2a: Create Professional Fee - Site button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image173.jpg",
+      "src": "/manual-images/requestor-user-manual/image173.webp",
       "alt": "Step 2b: Confirm button in the create dialog"
     },
     {
@@ -5575,7 +5575,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image174.jpg",
+      "src": "/manual-images/requestor-user-manual/image174.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -5604,7 +5604,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image175.jpg",
+      "src": "/manual-images/requestor-user-manual/image175.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -5628,7 +5628,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image176.jpg",
+      "src": "/manual-images/requestor-user-manual/image176.webp",
       "alt": "Step 5: Remarks box"
     },
     {
@@ -5678,12 +5678,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image177.jpg",
+      "src": "/manual-images/requestor-user-manual/image177.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image178.jpg",
+      "src": "/manual-images/requestor-user-manual/image178.webp",
       "alt": "Step 6b and 6c: G/L account selected and the Add Line button"
     },
     {
@@ -5728,12 +5728,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image179.jpg",
+      "src": "/manual-images/requestor-user-manual/image179.webp",
       "alt": "Step 7a: the dash under Description"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image180.jpg",
+      "src": "/manual-images/requestor-user-manual/image180.webp",
       "alt": "Step 7b and 7c: Edit description dialog and Save button"
     },
     {
@@ -5783,7 +5783,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image181.jpg",
+      "src": "/manual-images/requestor-user-manual/image181.webp",
       "alt": "Step 8: Qty, Project and Asset ID on the line"
     },
     {
@@ -5828,12 +5828,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image182.jpg",
+      "src": "/manual-images/requestor-user-manual/image182.webp",
       "alt": "Step 9a: the dash under Remarks"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image183.jpg",
+      "src": "/manual-images/requestor-user-manual/image183.webp",
       "alt": "Step 9b and 9c: Edit remarks dialog and Save button"
     },
     {
@@ -5881,12 +5881,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image184.jpg",
+      "src": "/manual-images/requestor-user-manual/image184.webp",
       "alt": "Step 11a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image185.jpg",
+      "src": "/manual-images/requestor-user-manual/image185.webp",
       "alt": "Step 11b: Submit button"
     },
     {
@@ -5917,7 +5917,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image186.jpg",
+      "src": "/manual-images/requestor-user-manual/image186.webp",
       "alt": "Step 12: Submit button in the confirmation dialog"
     },
     {
@@ -5944,7 +5944,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image187.jpg",
+      "src": "/manual-images/requestor-user-manual/image187.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -6007,7 +6007,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image188.jpg",
+      "src": "/manual-images/requestor-user-manual/image188.webp",
       "alt": "Step 1: OPEX, Service and the two Travel options highlighted in the sidebar"
     },
     {
@@ -6052,12 +6052,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image189.jpg",
+      "src": "/manual-images/requestor-user-manual/image189.webp",
       "alt": "Step 2a: Create Travel - Site button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image190.jpg",
+      "src": "/manual-images/requestor-user-manual/image190.webp",
       "alt": "Step 2b: Confirm button in the create dialog"
     },
     {
@@ -6093,7 +6093,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image191.jpg",
+      "src": "/manual-images/requestor-user-manual/image191.webp",
       "alt": "Step 3: Edit Mode button"
     },
     {
@@ -6122,7 +6122,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image192.jpg",
+      "src": "/manual-images/requestor-user-manual/image192.webp",
       "alt": "Step 4: Site dropdown"
     },
     {
@@ -6198,12 +6198,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image193.jpg",
+      "src": "/manual-images/requestor-user-manual/image193.webp",
       "alt": "Step 6a: Add new item"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image194.jpg",
+      "src": "/manual-images/requestor-user-manual/image194.webp",
       "alt": "Step 6b and 6c: G/L account selected and the Next button"
     },
     {
@@ -6272,7 +6272,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image195.jpg",
+      "src": "/manual-images/requestor-user-manual/image195.webp",
       "alt": "Step 7: Transport, Travel or Accommodation, and the Next button"
     },
     {
@@ -6343,12 +6343,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image196.jpg",
+      "src": "/manual-images/requestor-user-manual/image196.webp",
       "alt": "Step 8: Personal Information section"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image197.jpg",
+      "src": "/manual-images/requestor-user-manual/image197.webp",
       "alt": "Step 8: Reason for Travel field"
     },
     {
@@ -6458,7 +6458,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image198.jpg",
+      "src": "/manual-images/requestor-user-manual/image198.webp",
       "alt": "Return or Rebooking: Departure Date and Return Date are both required"
     },
     {
@@ -6478,7 +6478,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image199.jpg",
+      "src": "/manual-images/requestor-user-manual/image199.webp",
       "alt": "Step 9: Flight details, travel type, origin, destination and dates, and the Add Line button"
     },
     {
@@ -6523,7 +6523,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image200.jpg",
+      "src": "/manual-images/requestor-user-manual/image200.webp",
       "alt": "Step 10: Accommodation details, check-in and check-out, and the Add Line button"
     },
     {
@@ -6566,7 +6566,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image201.jpg",
+      "src": "/manual-images/requestor-user-manual/image201.webp",
       "alt": "Step 12: Project and Asset ID on each line, with Remarks filled in automatically"
     },
     {
@@ -6602,12 +6602,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image202.jpg",
+      "src": "/manual-images/requestor-user-manual/image202.webp",
       "alt": "Step 13a: View Mode button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image203.jpg",
+      "src": "/manual-images/requestor-user-manual/image203.webp",
       "alt": "Step 13b: Submit button"
     },
     {
@@ -6638,7 +6638,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image204.jpg",
+      "src": "/manual-images/requestor-user-manual/image204.webp",
       "alt": "Step 14: Submit button in the confirmation dialog"
     },
     {
@@ -6665,7 +6665,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image205.jpg",
+      "src": "/manual-images/requestor-user-manual/image205.webp",
       "alt": "Submitted request showing Pending Review status and a greyed-out Submit button"
     },
     {
@@ -6701,7 +6701,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image206.jpg",
+      "src": "/manual-images/requestor-user-manual/image206.webp",
       "alt": "Step 13b: Send for Approval button"
     },
     {
@@ -6732,7 +6732,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image207.jpg",
+      "src": "/manual-images/requestor-user-manual/image207.webp",
       "alt": "Step 14: Select Approver dialog and the OK button"
     },
     {
@@ -6759,7 +6759,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image208.jpg",
+      "src": "/manual-images/requestor-user-manual/image208.webp",
       "alt": "Request showing Pending Approval status and the approver"
     },
     {
@@ -6820,7 +6820,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image209.jpg",
+      "src": "/manual-images/requestor-user-manual/image209.webp",
       "alt": "Master Data menu"
     },
     {
@@ -6851,12 +6851,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image210.jpg",
+      "src": "/manual-images/requestor-user-manual/image210.webp",
       "alt": "Create button"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image211.jpg",
+      "src": "/manual-images/requestor-user-manual/image211.webp",
       "alt": "Confirm dialog"
     },
     {
@@ -6885,7 +6885,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image212.jpg",
+      "src": "/manual-images/requestor-user-manual/image212.webp",
       "alt": "Edit Mode"
     },
     {
@@ -6909,7 +6909,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image213.jpg",
+      "src": "/manual-images/requestor-user-manual/image213.webp",
       "alt": "Site"
     },
     {
@@ -6933,7 +6933,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image214.jpg",
+      "src": "/manual-images/requestor-user-manual/image214.webp",
       "alt": "Remarks"
     },
     {
@@ -7015,7 +7015,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image215.jpg",
+      "src": "/manual-images/requestor-user-manual/image215.webp",
       "alt": "Item details"
     },
     {
@@ -7046,12 +7046,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image216.jpg",
+      "src": "/manual-images/requestor-user-manual/image216.webp",
       "alt": "Upload Picture"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image217.jpg",
+      "src": "/manual-images/requestor-user-manual/image217.webp",
       "alt": "Picture attached"
     },
     {
@@ -7094,12 +7094,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image218.jpg",
+      "src": "/manual-images/requestor-user-manual/image218.webp",
       "alt": "View Mode and Send for Approval"
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image219.jpg",
+      "src": "/manual-images/requestor-user-manual/image219.webp",
       "alt": "Confirm Send for Approval"
     },
     {
@@ -7126,7 +7126,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image220.jpg",
+      "src": "/manual-images/requestor-user-manual/image220.webp",
       "alt": "Pending Approval"
     },
     {
@@ -7165,7 +7165,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image221.jpg",
+      "src": "/manual-images/requestor-user-manual/image221.webp",
       "alt": "Step 1: View Request Form button"
     },
     {
@@ -7196,7 +7196,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image222.jpg",
+      "src": "/manual-images/requestor-user-manual/image222.webp",
       "alt": "Steps 2a and 2b: Download and Print"
     },
     {
@@ -7218,7 +7218,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image223.jpg",
+      "src": "/manual-images/requestor-user-manual/image223.webp",
       "alt": "Step 1: Attachments icon"
     },
     {
@@ -7242,7 +7242,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image224.jpg",
+      "src": "/manual-images/requestor-user-manual/image224.webp",
       "alt": "Step 2: Upload files"
     },
     {
@@ -7276,7 +7276,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image225.jpg",
+      "src": "/manual-images/requestor-user-manual/image225.webp",
       "alt": "Step 1: Activities icon"
     },
     {
@@ -7314,7 +7314,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image226.jpg",
+      "src": "/manual-images/requestor-user-manual/image226.webp",
       "alt": "Steps 2a and 2b: comment box and Send button"
     },
     {
@@ -7358,7 +7358,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image227.jpg",
+      "src": "/manual-images/requestor-user-manual/image227.webp",
       "alt": "Step 1: Import button"
     },
     {
@@ -7460,7 +7460,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image228.jpg",
+      "src": "/manual-images/requestor-user-manual/image228.webp",
       "alt": "Steps 2 and 4: the template download and the Import button"
     },
     {
@@ -7511,7 +7511,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/requestor-user-manual/image229.jpg",
+      "src": "/manual-images/requestor-user-manual/image229.webp",
       "alt": "Step 1: Export button"
     },
     {
