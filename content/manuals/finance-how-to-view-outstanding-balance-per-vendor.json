@@ -1,0 +1,275 @@
+{
+  "slug": "finance-how-to-view-outstanding-balance-per-vendor",
+  "group": "Finance (Business Central)",
+  "role": "Outstanding Balance per Vendor",
+  "title": "Business Central: Outstanding Balance per Vendor",
+  "description": "View how much is still owed to each vendor.",
+  "source": "finance/Finance - How to View Outstanding Balance per Vendor.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual shows how to check how much the company still owes each vendor in Business Central, using the "
+        },
+        {
+          "t": "Vendor - Trial Balance",
+          "b": true
+        },
+        {
+          "t": " report. Running a report only displays data. It does not change any records."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 2a, 2b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Viewing the Vendor - Trial Balance Report",
+      "id": "a-viewing-the-vendor-trial-balance-report"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Vendors list.",
+          "b": true
+        },
+        {
+          "t": " On the Home page, click "
+        },
+        {
+          "t": "Vendors",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/f47d41aec229a1a71f3783373826ff427fc8fcfd.webp",
+      "alt": "Step 1: Vendors on the Home page"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the Financial Management reports.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "…",
+          "b": true
+        },
+        {
+          "t": " (more options) button (2a), then "
+        },
+        {
+          "t": "Reports",
+          "b": true
+        },
+        {
+          "t": " (2b), then "
+        },
+        {
+          "t": "Financial Management",
+          "b": true
+        },
+        {
+          "t": " (2c)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " On a wider screen, "
+        },
+        {
+          "t": "Reports",
+          "b": true
+        },
+        {
+          "t": " appears directly in the action bar, so you can skip 2a."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/35ed39bfea92039f94af7a45e675836207d357df.webp",
+      "alt": "Steps 2a to 2c: more options, Reports, and Financial Management"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Vendor - Trial Balance.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/8d06cc951877d7abe68ef2677fec72069e9bb254.webp",
+      "alt": "Step 3: Vendor - Trial Balance in the Financial Management menu"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Set the filters.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Vendor - Trial Balance",
+          "i": true
+        },
+        {
+          "t": " window opens. To check one vendor only, enter or choose its number in "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (4a). Leave it blank to include all vendors."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/1addc9d5d60128b3f8f01db85437099b58e84df4.webp",
+      "alt": "Step 4a: the No. filter"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scroll down. In "
+        },
+        {
+          "t": "Date Filter",
+          "b": true
+        },
+        {
+          "t": ", enter the period to check, for example "
+        },
+        {
+          "t": "01/01/26..12/31/26",
+          "b": true
+        },
+        {
+          "t": " for the whole of 2026 (4b). Then click "
+        },
+        {
+          "t": "Preview & Close",
+          "b": true
+        },
+        {
+          "t": " (4c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/55b757cf7e1e12522d2c16517fe78cacbcfba145.webp",
+      "alt": "Steps 4b and 4c: Date Filter and Preview & Close"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the Ending Balance.",
+          "b": true
+        },
+        {
+          "t": " The report opens. The "
+        },
+        {
+          "t": "Ending Balance",
+          "b": true
+        },
+        {
+          "t": " column (5) shows how much is still owed to each vendor at the end of the period. A negative amount means the company owes the vendor."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The other columns show how the balance was reached: "
+        },
+        {
+          "t": "Credit",
+          "b": true
+        },
+        {
+          "t": " is the total of invoices received from the vendor, and "
+        },
+        {
+          "t": "Debit",
+          "b": true
+        },
+        {
+          "t": " is the total paid to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If a page looks empty, use the arrows in the toolbar at the bottom of the report to go to the next page. Use the "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Download",
+          "b": true
+        },
+        {
+          "t": " icons on the same toolbar to keep a copy."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/3b5b46c5a637dfc062c46d8c4e3ecd3a9e828184.webp",
+      "alt": "Step 5: the Ending Balance column in the report"
+    }
+  ]
+}

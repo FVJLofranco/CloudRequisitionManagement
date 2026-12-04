@@ -36,6 +36,7 @@ MANUALS = {
     'finance/BC - Intercompany': (FIN, 'Intercompany', 'Handle transactions between group companies.'),
     'finance/BC - Consolidation': (FIN, 'Consolidation', 'Consolidate company financials in Business Central.'),
     'finance/BC - Month End Procedure': (FIN, 'Month End Procedure', 'The month-end closing checklist and steps.'),
+    'finance/Finance - How to View Outstanding Balance per Vendor': (FIN, 'Outstanding Balance per Vendor', 'View how much is still owed to each vendor.'),
 }
 ORDER = list(MANUALS.keys())
 
