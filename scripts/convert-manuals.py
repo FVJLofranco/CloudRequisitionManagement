@@ -21,7 +21,7 @@ MANUALS = {
     'Request Reviewer User Manual': (PR, 'Request Reviewer', 'Review submitted requisitions and approve, reject or return them for changes.'),
     'Safety Reviewer User Manual': (PR, 'Safety Reviewer', 'Review requisitions for safety compliance before they proceed.'),
     'Approver User Manual': (PR, 'Approver', 'Approve purchase requisitions and manage your approval queue.'),
-    'Purchasing User Manual': (PR, 'Purchasing', 'Process approved requisitions, source items and manage purchase orders.'),
+    'Purchasing User Manual-update': (PR, 'Purchasing', 'Process approved requisitions, source items and manage purchase orders.'),
     'Travel Coordinator Manual': (PR, 'Travel Coordinator', 'Handle travel-related requisitions and bookings.'),
     'Travel Coordinator Manual with Purchase Order abilities': (PR, 'Travel Coordinator (with PO)', 'Travel coordination plus the ability to create and manage purchase orders.'),
     'Warehouse User Manual': (PR, 'Warehouse', 'Receive goods, manage inventory movements and fulfil requisitions.'),
@@ -38,6 +38,8 @@ MANUALS = {
     'finance/BC - Month End Procedure': (FIN, 'Month End Procedure', 'The month-end closing checklist and steps.'),
     'finance/Finance - How to View Outstanding Balance per Vendor': (FIN, 'Outstanding Balance per Vendor', 'View how much is still owed to each vendor.'),
 }
+# keep the original URL when a manual is replaced by an "-update" file
+SLUG_OVERRIDE = {'Purchasing User Manual-update': 'purchasing-user-manual'}
 ORDER = list(MANUALS.keys())
 
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg')
@@ -248,7 +250,7 @@ class Converter:
 def convert(rel):
     path = f'public/manuals/{rel}.docx'
     name = os.path.basename(rel)
-    slug = slugify(name)
+    slug = SLUG_OVERRIDE.get(rel) or slugify(name)
     group, role, desc = MANUALS.get(rel, ('Other', name, ''))
     cv = Converter(path, slug)
     body = ET.fromstring(cv.z.read('word/document.xml')).find(W + 'body')

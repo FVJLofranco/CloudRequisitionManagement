@@ -4,7 +4,7 @@
   "role": "Purchasing",
   "title": "Purchasing User Manual",
   "description": "Process approved requisitions, source items and manage purchase orders.",
-  "source": "Purchasing User Manual.docx",
+  "source": "Purchasing User Manual-update.docx",
   "blocks": [
     {
       "type": "h2",
@@ -15,7 +15,7 @@
       "type": "p",
       "runs": [
         {
-          "t": "This manual covers the Purchasing role in the Purchase Requisition Portal: turning approved request lines into quotations and purchase orders. It has sections for A. creating and processing a Purchase Quote Worksheet, B. creating and processing a Request for Quotation, C. sending the worksheet for approval, and D. processing a purchase order."
+          "t": "This manual covers the Purchasing role in the Purchase Requisition Portal: turning approved request lines into quotations and purchase orders. It starts with the Purchasing Dashboard, then has sections for A. creating and processing a Purchase Quote Worksheet, B. creating and processing a Request for Quotation, C. sending the worksheet for approval, and D. processing a purchase order."
         }
       ]
     },
@@ -29,6 +29,811 @@
     },
     {
       "type": "h2",
+      "text": "Purchasing Dashboard",
+      "id": "purchasing-dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The dashboard is the first page you see when you open the portal. Its cards are grouped by stage: "
+        },
+        {
+          "t": "OUTSTANDING PURCHASE REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "PURCHASE QUOTE WORKSHEET",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "PURCHASE ORDER",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "VENDOR APPROVALS",
+          "b": true
+        },
+        {
+          "t": ". Each card shows how many records are at that stage. Click a card to open those records. The sidebar opens the full lists: "
+        },
+        {
+          "t": "Request List",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Purchase Orders",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Vendors",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Outstanding Purchase Requests",
+      "id": "outstanding-purchase-requests"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These cards count the request lines that were sent to Purchasing and still need a Purchase Quote Worksheet."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows",
+                "b": true
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "STOCK, NON-STOCK, FIXED ASSET, INTERCOMPANY - STOCK, INTERCOMPANY - NON-STOCK",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Request lines of that batch type that are not on a worksheet yet and are not tagged as processed. These are the lines you can add with Get Request Lines (Section A)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PROCESSED",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Request lines that were tagged as processed. See Tagging Request Lines as Processed below."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image1.webp",
+      "alt": "The Outstanding Purchase Requests cards"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Create Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": " on a card's list opens a new, empty worksheet with the "
+        },
+        {
+          "t": "Batch Type",
+          "b": true
+        },
+        {
+          "t": " already set to match the card. Continue from Step 3 of Section A. The line you had selected is not added, so add the lines with "
+        },
+        {
+          "t": "Get Request Lines",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image2.webp",
+      "alt": "Create Purchase Quote Worksheet on a card's list"
+    },
+    {
+      "type": "h3",
+      "text": "Purchase Quote Worksheet",
+      "id": "purchase-quote-worksheet"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows",
+                "b": true
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "OPEN",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Worksheets that have not been sent for approval yet."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "REJECTED/CORRECTION",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Worksheets the approver rejected. Correct them and send them for approval again."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PENDING APPROVAL",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Worksheets sent for approval and waiting for the approver (Section C)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "APPROVED",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Approved worksheets, including those already turned into purchase orders."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image3.webp",
+      "alt": "The Purchase Quote Worksheet cards"
+    },
+    {
+      "type": "h3",
+      "text": "Purchase Order",
+      "id": "purchase-order"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows",
+                "b": true
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "CREATED",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Purchase orders created from approved worksheets that have not been sent for approval yet."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PENDING APPROVAL",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Purchase orders sent for approval and waiting for the approver (Section D)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PENDING PREPAYMENT",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Purchase orders that need a prepayment. They stay here until the prepayment invoice is posted and paid."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "APPROVED",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Approved purchase orders that have not been issued yet."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "ISSUED",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Purchase orders issued to the vendor (Section D, Steps 8 and 9)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "CANCELLED",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Cancelled purchase orders."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image4.webp",
+      "alt": "The Purchase Order cards"
+    },
+    {
+      "type": "h3",
+      "text": "Vendor Approvals",
+      "id": "vendor-approvals"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows",
+                "b": true
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PENDING APPROVAL",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "New vendors sent for approval and waiting for the approver."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "APPROVED",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Approved vendors."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image5.webp",
+      "alt": "The Vendor Approvals cards"
+    },
+    {
+      "type": "h3",
+      "text": "Tagging Request Lines as Processed",
+      "id": "tagging-request-lines-as-processed"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when a request line does not need to be purchased, for example when the requested items turn out to be in stock already. A tagged line leaves its card and no longer appears in "
+        },
+        {
+          "t": "Get Request Lines",
+          "b": true
+        },
+        {
+          "t": ", so it cannot be added to a new worksheet by mistake. It moves to the "
+        },
+        {
+          "t": "PROCESSED",
+          "b": true
+        },
+        {
+          "t": " card. Its quantities do not change."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the card.",
+          "b": true
+        },
+        {
+          "t": " On the dashboard, under "
+        },
+        {
+          "t": "OUTSTANDING PURCHASE REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", click the card for the line's batch type, for example "
+        },
+        {
+          "t": "STOCK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image6.webp",
+      "alt": "Step 1: the STOCK card"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Tag the line.",
+          "b": true
+        },
+        {
+          "t": " Click the line to select it (2a), then click "
+        },
+        {
+          "t": "Tag as Processed",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " No confirmation message appears. To undo it, see "
+        },
+        {
+          "t": "Removing the Processed Tag",
+          "i": true
+        },
+        {
+          "t": " below."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image7.webp",
+      "alt": "Steps 2a and 2b: selecting the line and Tag as Processed"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Check the result.",
+          "b": true
+        },
+        {
+          "t": " The line disappears from the list. On the dashboard, the card's count goes down by one and the "
+        },
+        {
+          "t": "PROCESSED",
+          "b": true
+        },
+        {
+          "t": " count goes up by one."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image8.webp",
+      "alt": "Step 3: the tagged line is no longer in the list"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image9.webp",
+      "alt": "Step 3: the STOCK and PROCESSED counts after tagging"
+    },
+    {
+      "type": "h3",
+      "text": "Viewing Processed Lines",
+      "id": "viewing-processed-lines"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Click Show Processed Lines.",
+          "b": true
+        },
+        {
+          "t": " On a card's list, click "
+        },
+        {
+          "t": "Show Processed Lines",
+          "b": true
+        },
+        {
+          "t": ". The list now shows all request lines of that batch type, including lines already on a worksheet and lines tagged as processed."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image10.webp",
+      "alt": "Step 4: Show Processed Lines"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the Purchase Processed column.",
+          "b": true
+        },
+        {
+          "t": " Scroll right to the last column, "
+        },
+        {
+          "t": "Purchase Processed",
+          "b": true
+        },
+        {
+          "t": ". It is ticked for lines tagged as processed. The button changes to "
+        },
+        {
+          "t": "Hide Processed Lines",
+          "b": true
+        },
+        {
+          "t": ". Click it to show only the outstanding lines again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image11.webp",
+      "alt": "Step 5: Hide Processed Lines and the Purchase Processed column"
+    },
+    {
+      "type": "h3",
+      "text": "Removing the Processed Tag",
+      "id": "removing-the-processed-tag"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this when a line was tagged by mistake, or when it needs to be purchased after all."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Open the PROCESSED card.",
+          "b": true
+        },
+        {
+          "t": " On the dashboard, under "
+        },
+        {
+          "t": "OUTSTANDING PURCHASE REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "PROCESSED",
+          "b": true
+        },
+        {
+          "t": ". It lists the tagged lines of every batch type."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image12.webp",
+      "alt": "Step 6: the PROCESSED card"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Remove the tag.",
+          "b": true
+        },
+        {
+          "t": " Click the line to select it (7a), then click "
+        },
+        {
+          "t": "Remove Processed Tag",
+          "b": true
+        },
+        {
+          "t": " (7b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image13.webp",
+      "alt": "Steps 7a and 7b: selecting the line and Remove Processed Tag"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Check the result.",
+          "b": true
+        },
+        {
+          "t": " The line disappears from the PROCESSED list and goes back to its card. It can be added to a worksheet again with "
+        },
+        {
+          "t": "Get Request Lines",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image14.webp",
+      "alt": "Step 8: the line is no longer in the PROCESSED list"
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-user-manual/image15.webp",
+      "alt": "Step 8: the STOCK and PROCESSED counts after removing the tag"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " You can also remove the tag from a card's list: click "
+        },
+        {
+          "t": "Show Processed Lines",
+          "b": true
+        },
+        {
+          "t": ", select the line, then click "
+        },
+        {
+          "t": "⋯",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Remove Processed Tag",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h2",
       "text": "A. Creating and Processing a Purchase Quote Worksheet",
       "id": "a-creating-and-processing-a-purchase-quote-worksheet"
     },
@@ -36,7 +841,7 @@
       "type": "p",
       "runs": [
         {
-          "t": "Use this after a request is sent to Purchasing. A worksheet groups request lines of one batch type, so you can request quotations and send them for approval."
+          "t": "Use this after a request is sent to Purchasing. A worksheet groups request lines of one batch type so you can request quotations and send them for approval."
         }
       ]
     },
@@ -61,7 +866,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A1.webp",
+      "src": "/manual-images/purchasing-user-manual/image16.webp",
       "alt": "Step 1: Purchase Quote Worksheet in the sidebar"
     },
     {
@@ -75,7 +880,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A2.webp",
+      "src": "/manual-images/purchasing-user-manual/image17.webp",
       "alt": "Step 2: +New button"
     },
     {
@@ -140,32 +945,13 @@
       ]
     },
     {
-      "type": "p",
-      "runs": [
-        {
-          "t": "Note",
-          "b": true
-        },
-        {
-          "t": ": Warehouse Location is only enabled when selecting batch type "
-        },
-        {
-          "t": "Stock",
-          "b": true
-        },
-        {
-          "t": ", any other types have it disabled"
-        }
-      ]
-    },
-    {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A3_batch.webp",
+      "src": "/manual-images/purchasing-user-manual/image18.webp",
       "alt": "Step 3a: Batch Type options"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A3.webp",
+      "src": "/manual-images/purchasing-user-manual/image19.webp",
       "alt": "Steps 3a to 3d: Batch Type, Approver, Warehouse Location and Description filled in"
     },
     {
@@ -208,7 +994,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A4.webp",
+      "src": "/manual-images/purchasing-user-manual/image20.webp",
       "alt": "Step 4: Get Request Lines on the Lines tab"
     },
     {
@@ -239,12 +1025,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A5_menu.webp",
+      "src": "/manual-images/purchasing-user-manual/image21.webp",
       "alt": "Steps 5a and 5b: the ⋮ menu and Select More"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A5_sel.webp",
+      "src": "/manual-images/purchasing-user-manual/image22.webp",
       "alt": "Step 5c: ticking the request lines"
     },
     {
@@ -299,12 +1085,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A6.webp",
+      "src": "/manual-images/purchasing-user-manual/image23.webp",
       "alt": "Steps 6 and 7: Qty to Process and the OK button"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/A7_result.webp",
+      "src": "/manual-images/purchasing-user-manual/image24.webp",
       "alt": "Step 7: the request lines added to the worksheet"
     },
     {
@@ -341,7 +1127,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B1.webp",
+      "src": "/manual-images/purchasing-user-manual/image25.webp",
       "alt": "Step 1: Create Request for Quotation button"
     },
     {
@@ -365,7 +1151,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B2.webp",
+      "src": "/manual-images/purchasing-user-manual/image26.webp",
       "alt": "Step 2: Yes on the confirmation message"
     },
     {
@@ -415,12 +1201,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B3.webp",
+      "src": "/manual-images/purchasing-user-manual/image27.webp",
       "alt": "Steps 3a and 3b: Vendor No. dropdown and selecting the vendor"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B3r.webp",
+      "src": "/manual-images/purchasing-user-manual/image28.webp",
       "alt": "Step 3: Vendor No. and Vendor Name filled in"
     },
     {
@@ -451,7 +1237,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B4.webp",
+      "src": "/manual-images/purchasing-user-manual/image29.webp",
       "alt": "Step 4: Get Batch Lines on the Lines tab"
     },
     {
@@ -482,12 +1268,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B5.webp",
+      "src": "/manual-images/purchasing-user-manual/image30.webp",
       "alt": "Steps 5a and 5b: selecting the batch lines and the OK button"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B5r.webp",
+      "src": "/manual-images/purchasing-user-manual/image31.webp",
       "alt": "Step 5: the batch lines added to the RFQ"
     },
     {
@@ -544,7 +1330,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B6.webp",
+      "src": "/manual-images/purchasing-user-manual/image32.webp",
       "alt": "Steps 6a and 6b: Print/Send, Print... and Send by Email..."
     },
     {
@@ -568,12 +1354,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B7.webp",
+      "src": "/manual-images/purchasing-user-manual/image33.webp",
       "alt": "Step 7: Preview & Close button"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B7r.webp",
+      "src": "/manual-images/purchasing-user-manual/image34.webp",
       "alt": "The Request for Quotation preview"
     },
     {
@@ -617,7 +1403,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B8.webp",
+      "src": "/manual-images/purchasing-user-manual/image35.webp",
       "alt": "Step 8: Add Other Charge on the Lines tab"
     },
     {
@@ -667,7 +1453,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B9.webp",
+      "src": "/manual-images/purchasing-user-manual/image36.webp",
       "alt": "Steps 9a and 9b: G/L Account No. and selecting the account"
     },
     {
@@ -754,7 +1540,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B10.webp",
+      "src": "/manual-images/purchasing-user-manual/image37.webp",
       "alt": "Steps 10 to 12: Amount, the Dimensions and the OK button"
     },
     {
@@ -785,7 +1571,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B11all.webp",
+      "src": "/manual-images/purchasing-user-manual/image38.webp",
       "alt": "ALL PROJECTS in the Project Code list"
     },
     {
@@ -812,7 +1598,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B12r.webp",
+      "src": "/manual-images/purchasing-user-manual/image39.webp",
       "alt": "The G/L Account line for the other charge on the Lines tab"
     },
     {
@@ -863,12 +1649,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B13a.webp",
+      "src": "/manual-images/purchasing-user-manual/image40.webp",
       "alt": "Step 13a: the expand icon on the Lines tab"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B13b.webp",
+      "src": "/manual-images/purchasing-user-manual/image41.webp",
       "alt": "Step 13b: Description 2 on the line"
     },
     {
@@ -899,7 +1685,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B14.webp",
+      "src": "/manual-images/purchasing-user-manual/image42.webp",
       "alt": "Steps 14a and 14b: Manufacturer Part No. and the saved part numbers"
     },
     {
@@ -975,12 +1761,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/BP.webp",
+      "src": "/manual-images/purchasing-user-manual/image43.webp",
       "alt": "Steps P2 to P4: Reference No., Unit of Measure and the OK button"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/BPr.webp",
+      "src": "/manual-images/purchasing-user-manual/image44.webp",
       "alt": "Description 2 and the new Manufacturer Part No. on the line"
     },
     {
@@ -1024,7 +1810,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B15.webp",
+      "src": "/manual-images/purchasing-user-manual/image45.webp",
       "alt": "Steps 15a and 15b: Vendor Unit of Measure and selecting the unit"
     },
     {
@@ -1110,7 +1896,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B16.webp",
+      "src": "/manual-images/purchasing-user-manual/image46.webp",
       "alt": "Steps 16 to 19: Vendor Quantity, Vendor Unit Cost, Expected Receipt Date and Freight Type"
     },
     {
@@ -1123,7 +1909,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B19r.webp",
+      "src": "/manual-images/purchasing-user-manual/image47.webp",
       "alt": "The quoted details filled in on every line"
     },
     {
@@ -1175,7 +1961,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B20a.webp",
+      "src": "/manual-images/purchasing-user-manual/image48.webp",
       "alt": "Step 20: Prices Including VAT turned off, with the totals before the change"
     },
     {
@@ -1188,7 +1974,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B20b.webp",
+      "src": "/manual-images/purchasing-user-manual/image49.webp",
       "alt": "Prices Including VAT turned on, with the updated line amounts and totals"
     },
     {
@@ -1217,7 +2003,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B21.webp",
+      "src": "/manual-images/purchasing-user-manual/image50.webp",
       "alt": "Step 21: Received Quote button"
     },
     {
@@ -1248,7 +2034,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B22.webp",
+      "src": "/manual-images/purchasing-user-manual/image51.webp",
       "alt": "Step 22: the Purchase Quote created message and the OK button"
     },
     {
@@ -1268,7 +2054,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/B22r.webp",
+      "src": "/manual-images/purchasing-user-manual/image52.webp",
       "alt": "The new purchase quote in the Quotes panel of the worksheet"
     },
     {
@@ -1314,7 +2100,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C1.webp",
+      "src": "/manual-images/purchasing-user-manual/image53.webp",
       "alt": "Steps 1 and 2: Request Approval and Send Approval Request"
     },
     {
@@ -1345,7 +2131,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C3.webp",
+      "src": "/manual-images/purchasing-user-manual/image54.webp",
       "alt": "Step 3: the sent for approval message and the OK button"
     },
     {
@@ -1372,7 +2158,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C3r.webp",
+      "src": "/manual-images/purchasing-user-manual/image55.webp",
       "alt": "Status is Pending Approval"
     },
     {
@@ -1416,7 +2202,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C4.webp",
+      "src": "/manual-images/purchasing-user-manual/image56.webp",
       "alt": "Steps 4a and 4b: Request Approval and Cancel Approval Request"
     },
     {
@@ -1440,7 +2226,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C5.webp",
+      "src": "/manual-images/purchasing-user-manual/image57.webp",
       "alt": "Step 5: the cancelled message and the OK button"
     },
     {
@@ -1467,7 +2253,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/C5r.webp",
+      "src": "/manual-images/purchasing-user-manual/image58.webp",
       "alt": "Status is back to Open"
     },
     {
@@ -1516,7 +2302,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D1.webp",
+      "src": "/manual-images/purchasing-user-manual/image59.webp",
       "alt": "Step 1: Purchase Quote Worksheet in the sidebar"
     },
     {
@@ -1547,7 +2333,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D2.webp",
+      "src": "/manual-images/purchasing-user-manual/image60.webp",
       "alt": "Step 2: a Released worksheet number in the list"
     },
     {
@@ -1570,7 +2356,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D3.webp",
+      "src": "/manual-images/purchasing-user-manual/image61.webp",
       "alt": "Steps 3 and 4: Actions and Open Purchase Quote Worksheet in the Quote Approval Matrix"
     },
     {
@@ -1601,7 +2387,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D5.webp",
+      "src": "/manual-images/purchasing-user-manual/image62.webp",
       "alt": "Step 5: the purchase order number under Orders"
     },
     {
@@ -1637,7 +2423,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D6.webp",
+      "src": "/manual-images/purchasing-user-manual/image63.webp",
       "alt": "Steps 6 and 7: the Request Approval tab and Send Approval Request"
     },
     {
@@ -1688,7 +2474,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D8.webp",
+      "src": "/manual-images/purchasing-user-manual/image64.webp",
       "alt": "Step 8: the Edit icon on a Released purchase order"
     },
     {
@@ -1719,7 +2505,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D9.webp",
+      "src": "/manual-images/purchasing-user-manual/image65.webp",
       "alt": "Step 9: the Issued toggle"
     },
     {
@@ -1780,12 +2566,12 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D9m.webp",
+      "src": "/manual-images/purchasing-user-manual/image66.webp",
       "alt": "The message after issuing a purchase order with Item lines"
     },
     {
       "type": "image",
-      "src": "/manual-images/purchasing-user-manual/D9r.webp",
+      "src": "/manual-images/purchasing-user-manual/image67.webp",
       "alt": "The Warehouse Receipt created from the purchase order"
     }
   ]
