@@ -44,6 +44,8 @@ MANUALS = {
 SLUG_OVERRIDE = {'Warehouse - Substituting an Item on Picking List.docx': 'warehouse-substituting-an-item-on-picking-list', 'Purchasing User Manual-update': 'purchasing-user-manual'}
 # for documents whose title is a plain first paragraph instead of a Heading 1
 TITLE_OVERRIDE = {'Warehouse - Substituting an Item on Picking List.docx': 'Warehouse: Substituting an Item on a Picking List'}
+# these documents are appended as a section to another manual instead of getting their own page
+MERGE_INTO = {'Warehouse - Substituting an Item on Picking List.docx': 'Warehouse User Manual'}
 ORDER = list(MANUALS.keys())
 
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg')
@@ -299,6 +301,23 @@ def convert(rel):
             'source': f'{rel}.docx', 'blocks': blocks}
 
 
+def build(rel):
+    m = convert(rel)
+    for src, tgt in MERGE_INTO.items():
+        if tgt != rel:
+            continue
+        sub = convert(src)
+        heading = sub['title'].split(': ', 1)[-1]
+        ids = {b.get('id') for b in m['blocks']}
+        hid, n = slugify(heading), 1
+        while hid in ids:
+            n += 1
+            hid = f'{slugify(heading)}-{n}'
+        m['blocks'].append({'type': 'h2', 'text': heading, 'id': hid})
+        m['blocks'] += [dict(b, id=f'{hid}-{b["id"]}') if 'id' in b else b for b in sub['blocks']]
+    return m
+
+
 if __name__ == '__main__':
     os.makedirs('content/manuals', exist_ok=True)
     for f in glob.glob('content/manuals/*.json'):
@@ -306,9 +325,9 @@ if __name__ == '__main__':
     found = {os.path.relpath(f, 'public/manuals').replace('\\', '/')[:-5] for f in glob.glob('public/manuals/**/*.docx', recursive=True)}
     index = []
     for rel in ORDER + sorted(found - set(ORDER)):
-        if rel not in found:
+        if rel not in found or rel in MERGE_INTO:
             continue
-        m = convert(rel)
+        m = build(rel)
         with open(f'content/manuals/{m["slug"]}.json', 'w', encoding='utf8') as fh:
             json.dump(m, fh, indent=2, ensure_ascii=False)
         index.append(m['slug'])

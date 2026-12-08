@@ -5082,6 +5082,459 @@
       "type": "image",
       "src": "/manual-images/warehouse-user-manual/image147.webp",
       "alt": "The moved receipt listed under Warehouse Inventory"
+    },
+    {
+      "type": "h2",
+      "text": "Substituting an Item on a Picking List",
+      "id": "substituting-an-item-on-a-picking-list"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "During physical picking, the warehouse team may find that the requested item cannot be issued as listed. This usually happens in one of two situations:"
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Out of stock:",
+          "b": true
+        },
+        {
+          "t": " The requested item is not available, so the warehouse substitutes an available alternative item to fulfill the site's request."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Incorrect item requested:",
+          "b": true
+        },
+        {
+          "t": " The site requested the wrong item (for example, the wrong item code was entered on the request), and the warehouse confirms the correct item to issue."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Picking List",
+          "b": true
+        },
+        {
+          "t": " status must be "
+        },
+        {
+          "t": "Open ",
+          "b": true
+        },
+        {
+          "t": "(Not yet Released and moved to Dispatch Area)."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "You have the exact "
+        },
+        {
+          "t": "Request No. ",
+          "b": true
+        },
+        {
+          "t": "From the physical picking list and the replacement "
+        },
+        {
+          "t": "Item Code ",
+          "b": true
+        },
+        {
+          "t": "used by the warehouse."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 1: Open the Picking List from the Dashboard",
+      "id": "substituting-an-item-on-a-picking-list-step-1-open-the-picking-list-from-the-dashboard"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "From the "
+        },
+        {
+          "t": "Warehouse Dashboard",
+          "b": true
+        },
+        {
+          "t": ", scroll down to the "
+        },
+        {
+          "t": "ISSUANCE",
+          "b": true
+        },
+        {
+          "t": " section and click "
+        },
+        {
+          "t": "PICKING ",
+          "b": true
+        },
+        {
+          "t": "tile."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Find the row matching the "
+        },
+        {
+          "t": "Request No.",
+          "b": true
+        },
+        {
+          "t": " Written on the physical picking list (e.g., REQ00000276) and click the highlighted text under the "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " column to open the Picking List."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 2: Register the Substitute on the Item Card (Skip to Step 4 if a substitute is already configured)",
+      "id": "substituting-an-item-on-a-picking-list-step-2-register-the-substitute-on-the-item-card-skip-to-step-4-if-a-substitute-is-already-configured"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Lines ",
+          "b": true
+        },
+        {
+          "t": "subpage of the "
+        },
+        {
+          "t": "Picking List",
+          "b": true
+        },
+        {
+          "t": ", click the hyperlinked item code under the "
+        },
+        {
+          "t": "No. ",
+          "b": true
+        },
+        {
+          "t": "Column for the out-of-stock item (e.g., BIT-00002-U). When the preview pop-up appears, click the item description to open its "
+        },
+        {
+          "t": "Item Card",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Item Card ",
+          "b": true
+        },
+        {
+          "t": "action bar, click "
+        },
+        {
+          "t": "Item",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Substitutions",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Item Substitution Entry ",
+          "b": true
+        },
+        {
+          "t": "page, click the "
+        },
+        {
+          "t": "Substitute No. Field",
+          "b": true
+        },
+        {
+          "t": ", enter or select the replacement Item code from the dropdown list, and press "
+        },
+        {
+          "t": "Enter",
+          "b": true
+        },
+        {
+          "t": " to save."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 3: Return to the Picking List",
+      "id": "substituting-an-item-on-a-picking-list-step-3-return-to-the-picking-list"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click the back arrow ( <- ) in the top-left corner repeatedly from the "
+        },
+        {
+          "t": "Item Card",
+          "b": true
+        },
+        {
+          "t": " until you return to the "
+        },
+        {
+          "t": "Picking List ",
+          "b": true
+        },
+        {
+          "t": "card."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 4: Launch the Alternative Item Selector",
+      "id": "substituting-an-item-on-a-picking-list-step-4-launch-the-alternative-item-selector"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Picking List",
+          "b": true
+        },
+        {
+          "t": " card, click the row of the out-of-stock Item you need to replace, verify that the -> arrow appears on the far left of that row to confirm it is selected."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Lines ",
+          "b": true
+        },
+        {
+          "t": "action bar, click "
+        },
+        {
+          "t": "Alternative Item.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 5: Select the Alternate Item",
+      "id": "substituting-an-item-on-a-picking-list-step-5-select-the-alternate-item"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Item Substitute Entries",
+          "b": true
+        },
+        {
+          "t": " dialog window, highlight the desired replacement item row, confirming the -> arrow on the far left, and click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 6: Verify the Indented Line and Complete Picking",
+      "id": "substituting-an-item-on-a-picking-list-step-6-verify-the-indented-line-and-complete-picking"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Review the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " subpage—an indented child line for the alternate item will now appear directly beneath the original parent item."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Proceed with the standard picking and dispatch."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "IMPORTANT NOTE: ",
+          "b": true
+        },
+        {
+          "t": "When marking the lines as"
+        },
+        {
+          "t": " Picked",
+          "b": true
+        },
+        {
+          "t": ", make sure to select both the original parent item and the indented item line together (using"
+        },
+        {
+          "t": " Ctrl + Click",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Select More",
+          "b": true
+        },
+        {
+          "t": ") so both processes properly."
+        }
+      ]
     }
   ]
 }
