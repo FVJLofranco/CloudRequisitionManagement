@@ -1,0 +1,999 @@
+{
+  "slug": "inventory-adjustment-manual",
+  "group": "Finance (Business Central)",
+  "role": "Inventory Adjustment",
+  "title": "Business Central: Inventory Adjustment",
+  "description": "Adjust inventory quantities in Business Central.",
+  "source": "Inventory Adjustment Manual.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers adjusting inventory quantities in Business Central with the "
+        },
+        {
+          "t": "Item Journal",
+          "b": true
+        },
+        {
+          "t": ". It has three parts: A.1 a positive adjustment (adding stock), A.2 a negative adjustment (removing stock), and A.3 a zero-cost adjustment (adding stock with a unit cost of 0)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 3a, 3b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Item Journal",
+      "id": "a-item-journal"
+    },
+    {
+      "type": "h3",
+      "text": "A.1 Positive Adjustment",
+      "id": "a-1-positive-adjustment"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to add stock to a location, for example items found during a count that are not yet in the system."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Item Journals.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "search icon",
+          "b": true
+        },
+        {
+          "t": " at the top right (1a), type "
+        },
+        {
+          "t": "item journals",
+          "b": true
+        },
+        {
+          "t": " (1b), then click "
+        },
+        {
+          "t": "Item Journals",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image1.webp",
+      "alt": "Steps 1a to 1c: search icon, search box, Item Journals"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Choose the batch.",
+          "b": true
+        },
+        {
+          "t": " In "
+        },
+        {
+          "t": "Batch Name",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "…",
+          "b": true
+        },
+        {
+          "t": " button. Select your batch (2a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image2.webp",
+      "alt": "Steps 2a and 2b: batch and OK"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Posting posts every line in the batch. Use your own batch so you don't post lines someone else left."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Set the Entry Type.",
+          "b": true
+        },
+        {
+          "t": " On the line, select "
+        },
+        {
+          "t": "Positive Adjmt.",
+          "b": true
+        },
+        {
+          "t": " under "
+        },
+        {
+          "t": "Entry Type",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image3.webp",
+      "alt": "Step 3: Positive Adjmt. under Entry Type"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Fill in the line.",
+          "b": true
+        },
+        {
+          "t": " Enter the "
+        },
+        {
+          "t": "Item No.",
+          "b": true
+        },
+        {
+          "t": " (4a); the "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Unit of Measure Code",
+          "b": true
+        },
+        {
+          "t": " fill in automatically. Enter the "
+        },
+        {
+          "t": "Location Code",
+          "b": true
+        },
+        {
+          "t": " (4b), the "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " (4c) and the "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " to add (4d). "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " fill in automatically."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image4.webp",
+      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the Unit Amount.",
+          "b": true
+        },
+        {
+          "t": " Drag the horizontal scroll bar to the right. "
+        },
+        {
+          "t": "Unit Amount",
+          "b": true
+        },
+        {
+          "t": " fills in from the item's unit cost (5). Leave it as is unless you were told to use a different cost."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image5.webp",
+      "alt": "Step 5: Unit Amount"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Post the line.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " (6a), then "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (6b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image6.webp",
+      "alt": "Steps 6a and 6b: Post and Yes"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Close the message.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "The journal lines were successfully posted",
+          "i": true
+        },
+        {
+          "t": " appears. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": ". The line is cleared from the journal."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image7.webp",
+      "alt": "Step 7: successfully posted message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Check the result.",
+          "b": true
+        },
+        {
+          "t": " Search for "
+        },
+        {
+          "t": "Item Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and filter by the item. A new entry appears with "
+        },
+        {
+          "t": "Entry Type",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Positive Adjmt.",
+          "i": true
+        },
+        {
+          "t": " and the journal's "
+        },
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " (8)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image8.webp",
+      "alt": "Step 8: Positive Adjmt. entry in Item Ledger Entries"
+    },
+    {
+      "type": "h3",
+      "text": "A.2 Negative Adjustment",
+      "id": "a-2-negative-adjustment"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to remove stock from a location, for example damaged, lost or expired items."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Item Journals.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "search icon",
+          "b": true
+        },
+        {
+          "t": " at the top right (1a), type "
+        },
+        {
+          "t": "item journals",
+          "b": true
+        },
+        {
+          "t": " (1b), then click "
+        },
+        {
+          "t": "Item Journals",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image1.webp",
+      "alt": "Steps 1a to 1c: search icon, search box, Item Journals"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Choose the batch.",
+          "b": true
+        },
+        {
+          "t": " In "
+        },
+        {
+          "t": "Batch Name",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "…",
+          "b": true
+        },
+        {
+          "t": " button. Select your batch (2a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image2.webp",
+      "alt": "Steps 2a and 2b: batch and OK"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Set the Entry Type.",
+          "b": true
+        },
+        {
+          "t": " On the line, select "
+        },
+        {
+          "t": "Negative Adjmt.",
+          "b": true
+        },
+        {
+          "t": " under "
+        },
+        {
+          "t": "Entry Type",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image9.webp",
+      "alt": "Step 3: Negative Adjmt. under Entry Type"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Fill in the line.",
+          "b": true
+        },
+        {
+          "t": " Enter the "
+        },
+        {
+          "t": "Item No.",
+          "b": true
+        },
+        {
+          "t": " (4a), the "
+        },
+        {
+          "t": "Location Code",
+          "b": true
+        },
+        {
+          "t": " (4b), the "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " (4c) and the "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " to remove (4d). Enter the quantity as a positive number; the Entry Type already tells the system to deduct it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image10.webp",
+      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " fills in with the item's default bin. Change it if the stock is in another bin. You can't remove more than the quantity in that bin."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Post the line.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " (5a), then "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image11.webp",
+      "alt": "Steps 5a and 5b: Post and Yes"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Close the message.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "The journal lines were successfully posted",
+          "i": true
+        },
+        {
+          "t": " appears. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image12.webp",
+      "alt": "Step 6: successfully posted message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Check the result.",
+          "b": true
+        },
+        {
+          "t": " Search for "
+        },
+        {
+          "t": "Item Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and filter by the item. A new entry appears with "
+        },
+        {
+          "t": "Entry Type",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Negative Adjmt.",
+          "i": true
+        },
+        {
+          "t": " and a negative "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " (7)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image13.webp",
+      "alt": "Step 7: Negative Adjmt. entry in Item Ledger Entries"
+    },
+    {
+      "type": "h3",
+      "text": "A.3 Zero-Cost Adjustment",
+      "id": "a-3-zero-cost-adjustment"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to add stock with no value, for example free, donated or replacement items received at no cost. It is a positive adjustment with the "
+        },
+        {
+          "t": "Unit Amount",
+          "b": true
+        },
+        {
+          "t": " set to 0."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Item Journals.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "search icon",
+          "b": true
+        },
+        {
+          "t": " at the top right (1a), type "
+        },
+        {
+          "t": "item journals",
+          "b": true
+        },
+        {
+          "t": " (1b), then click "
+        },
+        {
+          "t": "Item Journals",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image1.webp",
+      "alt": "Steps 1a to 1c: search icon, search box, Item Journals"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Choose the batch.",
+          "b": true
+        },
+        {
+          "t": " In "
+        },
+        {
+          "t": "Batch Name",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "…",
+          "b": true
+        },
+        {
+          "t": " button. Select your batch (2a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image2.webp",
+      "alt": "Steps 2a and 2b: batch and OK"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Set the Entry Type.",
+          "b": true
+        },
+        {
+          "t": " On the line, select "
+        },
+        {
+          "t": "Positive Adjmt.",
+          "b": true
+        },
+        {
+          "t": " under "
+        },
+        {
+          "t": "Entry Type",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image3.webp",
+      "alt": "Step 3: Positive Adjmt. under Entry Type"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Fill in the line.",
+          "b": true
+        },
+        {
+          "t": " Enter the "
+        },
+        {
+          "t": "Item No.",
+          "b": true
+        },
+        {
+          "t": " (4a), the "
+        },
+        {
+          "t": "Location Code",
+          "b": true
+        },
+        {
+          "t": " (4b), the "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " (4c) and the "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " to add (4d)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image14.webp",
+      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Set the Unit Amount to 0.",
+          "b": true
+        },
+        {
+          "t": " Drag the horizontal scroll bar to the right. In "
+        },
+        {
+          "t": "Unit Amount",
+          "b": true
+        },
+        {
+          "t": ", replace the filled-in cost with "
+        },
+        {
+          "t": "0",
+          "b": true
+        },
+        {
+          "t": " (5). "
+        },
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Unit Cost",
+          "b": true
+        },
+        {
+          "t": " change to 0.00."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image15.webp",
+      "alt": "Step 5: Unit Amount set to 0"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Post the line.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " (6a), then "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (6b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image6.webp",
+      "alt": "Steps 6a and 6b: Post and Yes"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Close the message.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "The journal lines were successfully posted",
+          "i": true
+        },
+        {
+          "t": " appears. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image7.webp",
+      "alt": "Step 7: successfully posted message"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Check the result.",
+          "b": true
+        },
+        {
+          "t": " Search for "
+        },
+        {
+          "t": "Item Ledger Entries",
+          "b": true
+        },
+        {
+          "t": " and filter by the item. The new entry (8a) shows the "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " added and a "
+        },
+        {
+          "t": "Cost Amount (Actual)",
+          "b": true
+        },
+        {
+          "t": " of 0.00 (8b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image16.webp",
+      "alt": "Steps 8a and 8b: new entry with Cost Amount (Actual) 0.00"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Zero-cost items add quantity but no value, so they lower the item's average cost. Check with Accounting before posting one."
+        }
+      ]
+    }
+  ]
+}

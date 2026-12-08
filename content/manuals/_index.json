@@ -7,6 +7,7 @@
   "travel-coordinator-manual",
   "travel-coordinator-manual-with-purchase-order-abilities",
   "warehouse-user-manual",
+  "warehouse-substituting-an-item-on-picking-list",
   "site-user-manual",
   "it-department-user-manual",
   "bc-how-to-login",
@@ -18,5 +19,6 @@
   "bc-intercompany",
   "bc-consolidation",
   "bc-month-end-procedure",
+  "inventory-adjustment-manual",
   "finance-how-to-view-outstanding-balance-per-vendor"
 ]

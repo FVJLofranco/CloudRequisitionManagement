@@ -25,6 +25,7 @@ MANUALS = {
     'Travel Coordinator Manual': (PR, 'Travel Coordinator', 'Handle travel-related requisitions and bookings.'),
     'Travel Coordinator Manual with Purchase Order abilities': (PR, 'Travel Coordinator (with PO)', 'Travel coordination plus the ability to create and manage purchase orders.'),
     'Warehouse User Manual': (PR, 'Warehouse', 'Receive goods, manage inventory movements and fulfil requisitions.'),
+    'Warehouse - Substituting an Item on Picking List.docx': (PR, 'Warehouse: Substituting an Item', 'Substitute an item on a picking list.'),
     'Site User Manual': (PR, 'Site', 'Site-level requisition workflows and receiving.'),
     'IT Department User Manual': (PR, 'IT Department', 'Approve IT requests, request purchases, send requests to Finance and receive items on a PO.'),
     'finance/BC - How to Login': (FIN, 'How to Login', 'Sign in to Business Central and get oriented before you start.'),
@@ -36,10 +37,13 @@ MANUALS = {
     'finance/BC - Intercompany': (FIN, 'Intercompany', 'Handle transactions between group companies.'),
     'finance/BC - Consolidation': (FIN, 'Consolidation', 'Consolidate company financials in Business Central.'),
     'finance/BC - Month End Procedure': (FIN, 'Month End Procedure', 'The month-end closing checklist and steps.'),
+    'Inventory Adjustment Manual': (FIN, 'Inventory Adjustment', 'Adjust inventory quantities in Business Central.'),
     'finance/Finance - How to View Outstanding Balance per Vendor': (FIN, 'Outstanding Balance per Vendor', 'View how much is still owed to each vendor.'),
 }
 # keep the original URL when a manual is replaced by an "-update" file
-SLUG_OVERRIDE = {'Purchasing User Manual-update': 'purchasing-user-manual'}
+SLUG_OVERRIDE = {'Warehouse - Substituting an Item on Picking List.docx': 'warehouse-substituting-an-item-on-picking-list', 'Purchasing User Manual-update': 'purchasing-user-manual'}
+# for documents whose title is a plain first paragraph instead of a Heading 1
+TITLE_OVERRIDE = {'Warehouse - Substituting an Item on Picking List.docx': 'Warehouse: Substituting an Item on a Picking List'}
 ORDER = list(MANUALS.keys())
 
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg')
@@ -286,7 +290,9 @@ def convert(rel):
             s = slugify(b['text']) or 'section'
             seen[s] = seen.get(s, 0) + 1
             b['id'] = s if seen[s] == 1 else f'{s}-{seen[s]}'
-    title = state['title'] or (f'{role} (Business Central)' if group == FIN else name)
+    title = TITLE_OVERRIDE.get(rel) or state['title'] or (f'{role} (Business Central)' if group == FIN else name)
+    if rel in TITLE_OVERRIDE and blocks and blocks[0]['type'] == 'p' and ''.join(r['t'] for r in blocks[0]['runs']).strip().split(': ')[-1] == title.split(': ')[-1]:
+        blocks.pop(0)  # the doc's own title line duplicates the page title
     if group == FIN:
         title = f'Business Central: {role}'
     return {'slug': slug, 'group': group, 'role': role, 'title': title, 'description': desc,
