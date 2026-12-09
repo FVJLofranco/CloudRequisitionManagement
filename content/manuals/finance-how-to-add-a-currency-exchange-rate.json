@@ -1,0 +1,422 @@
+{
+  "slug": "finance-how-to-add-a-currency-exchange-rate",
+  "group": "Finance (Business Central)",
+  "role": "Currency Exchange Rate",
+  "title": "Business Central: Currency Exchange Rate",
+  "description": "Add a currency exchange rate in Business Central.",
+  "source": "finance/Finance - How to Add a Currency Exchange Rate.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual explains how to add a currency exchange rate in Business Central. When a transaction uses a foreign currency (for example, a payment to a vendor billed in "
+        },
+        {
+          "t": "AUD",
+          "b": true
+        },
+        {
+          "t": "), Business Central converts the amount to the company's local currency using the exchange rate whose "
+        },
+        {
+          "t": "Starting Date",
+          "b": true
+        },
+        {
+          "t": " is on or before the transaction's posting date. If no such rate exists, the date cannot be used and the transaction cannot be posted. It has three sections: A. recognizing the missing exchange rate error, B. adding an exchange rate, and C. notes."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 2a, 2b)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Recognizing the Missing Exchange Rate Error",
+      "id": "a-recognizing-the-missing-exchange-rate-error"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this to tell when an exchange rate is missing. The error can appear on any page that uses a foreign currency, such as a Payment Journal or a purchase invoice."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "When you enter a posting date that has no exchange rate, Business Central shows this error (outlined in red):"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-add-a-currency-exchange-rate/image1.webp",
+      "alt": "Error: There is no Currency Exchange Rate within the filter",
+      "w": 1216,
+      "h": 460
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "What it means. ",
+          "b": true
+        },
+        {
+          "t": "Business Central looked for an "
+        },
+        {
+          "t": "AUD",
+          "b": true
+        },
+        {
+          "t": " exchange rate with a Starting Date on or before "
+        },
+        {
+          "t": "13/11/26",
+          "b": true
+        },
+        {
+          "t": " and found none. In this example, the earliest AUD rate started after that date, so the amount could not be converted."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note: ",
+          "b": true
+        },
+        {
+          "t": "The page also shows "
+        },
+        {
+          "t": "The page has an error. Refresh (F5) to undo the change",
+          "i": true
+        },
+        {
+          "t": ". Refreshing undoes the posting date you entered, so it can look as if the system will not accept the date. The date is not the problem; the exchange rate is missing. Add the rate (Section B), then enter the date again."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "To confirm, open the currency's exchange rates (Section B, Steps 1 and 2) and compare the earliest "
+        },
+        {
+          "t": "Starting Date",
+          "b": true
+        },
+        {
+          "t": " with the posting date."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "B. Adding an Exchange Rate",
+      "id": "b-adding-an-exchange-rate"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Before you start, get the correct rate for the date you need from the Finance team. Exchange rates affect the amounts posted to the books, so do not guess the rate."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Currencies.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " icon (1a), type "
+        },
+        {
+          "t": "Currencies",
+          "b": true
+        },
+        {
+          "t": " (1b), then click "
+        },
+        {
+          "t": "Currencies",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-add-a-currency-exchange-rate/image2.webp",
+      "alt": "Step 1: Search icon, search box, and Currencies",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the exchange rates.",
+          "b": true
+        },
+        {
+          "t": " Select the currency, for example "
+        },
+        {
+          "t": "AUD",
+          "b": true
+        },
+        {
+          "t": " (2a). Click "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " (2b), then "
+        },
+        {
+          "t": "Exch. Rates",
+          "b": true
+        },
+        {
+          "t": " (2c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-add-a-currency-exchange-rate/image3.webp",
+      "alt": "Steps 2a to 2c: AUD, Home, and Exch. Rates",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click New.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Currency Exchange Rates",
+          "b": true
+        },
+        {
+          "t": " page lists the rates already set up for the currency. Click "
+        },
+        {
+          "t": "+ New",
+          "b": true
+        },
+        {
+          "t": " (3a). A blank line appears at the top (3b). Always add a new line; do not edit the rates that are already there."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-add-a-currency-exchange-rate/image4.webp",
+      "alt": "Step 3: New button and the new blank line",
+      "w": 1034,
+      "h": 625
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Fill in the rate.",
+          "b": true
+        },
+        {
+          "t": " On the new line, enter the following."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Starting Date",
+          "b": true
+        },
+        {
+          "t": " (4a): the first date the rate applies. It must be on or before the posting date of your transaction."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Exchange Rate Amount",
+          "b": true
+        },
+        {
+          "t": " (4b): usually "
+        },
+        {
+          "t": "1.0",
+          "b": true
+        },
+        {
+          "t": ", meaning one unit of the foreign currency."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Relational Exch. Rate Amount",
+          "b": true
+        },
+        {
+          "t": " (4c): how much local currency equals the amount in 4b. For example, "
+        },
+        {
+          "t": "1.0",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "3.0213",
+          "b": true
+        },
+        {
+          "t": " means 1 AUD = 3.0213 in local currency."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Adjustment Exch. Rate Amount",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Relational Adjmt Exch Rate Amt",
+          "b": true
+        },
+        {
+          "t": " (4d): the rates used when Finance adjusts foreign currency balances. These do not fill in automatically. They are usually the same as 4b and 4c; confirm with the Finance team."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-add-a-currency-exchange-rate/image5.webp",
+      "alt": "Steps 4a to 4d: Starting Date, Exchange Rate Amount, Relational Exch. Rate Amount, and adjustment amounts",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Business Central saves the line automatically when you leave it."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the result.",
+          "b": true
+        },
+        {
+          "t": " Go back to the transaction (for example, the Payment Journal) and enter the posting date again. The date stays, and the error no longer appears."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "C. Notes",
+      "id": "c-notes"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A rate applies until the next one. ",
+          "b": true
+        },
+        {
+          "t": "Each rate is used from its Starting Date until the Starting Date of the next rate. A rate dated 24/11/2026 does not cover a transaction posted on 13/11/2026."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Check the date format. ",
+          "b": true
+        },
+        {
+          "t": "Some pages show dates as month/day/year (11/24/2026) and others as day/month/year (24/11/2026), depending on settings. Check the month before you compare dates."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Be careful with existing rates. ",
+          "b": true
+        },
+        {
+          "t": "The Currency Exchange Rates page can be edited directly. Do not change or delete existing rates, especially ones used by posted transactions. To add or correct a rate, always use "
+        },
+        {
+          "t": "+ New",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    }
+  ]
+}

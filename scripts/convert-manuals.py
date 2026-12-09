@@ -39,6 +39,7 @@ MANUALS = {
     'finance/BC - Consolidation': (FIN, 'Consolidation', 'Consolidate company financials in Business Central.'),
     'finance/BC - Month End Procedure': (FIN, 'Month End Procedure', 'The month-end closing checklist and steps.'),
     'Inventory Adjustment Manual': (FIN, 'Inventory Adjustment', 'Adjust inventory quantities in Business Central.'),
+    'finance/Finance - How to Add a Currency Exchange Rate': (FIN, 'Currency Exchange Rate', 'Add a currency exchange rate in Business Central.'),
     'finance/Finance - How to View Outstanding Balance per Vendor': (FIN, 'Outstanding Balance per Vendor', 'View how much is still owed to each vendor.'),
 }
 # keep the original URL when a manual is replaced by an "-update" file
