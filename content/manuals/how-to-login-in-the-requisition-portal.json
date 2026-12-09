@@ -1,0 +1,211 @@
+{
+  "slug": "how-to-login-in-the-requisition-portal",
+  "group": "Requisition",
+  "role": "How to Login",
+  "title": "How to Login in the Requisition Portal",
+  "description": "Sign in to the Requisition Portal. Start here before using any role manual.",
+  "source": "portal/How to Login in the Requisition Portal.docx",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Overview",
+      "id": "overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This manual covers how to login in the Requisition Portal, this will cover two methods: A. Login though Microsoft Account and B. Login through Email Address and OTP."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Login through Microsoft Account",
+      "id": "login-through-microsoft-account"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click Continue with Microsoft."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/how-to-login-in-the-requisition-portal/image.webp",
+      "alt": "",
+      "w": 936,
+      "h": 510
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "If no account is saved: enter valid Microsoft credentials and sign in."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "If an account is already saved: select the account from the selection."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "If you only have one account signed in, it will automatically login."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Login through Email Address and OTP",
+      "id": "login-through-email-address-and-otp"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Enter a valid email address under the “EMAIL ADDRESS” field."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/how-to-login-in-the-requisition-portal/image2.webp",
+      "alt": "",
+      "w": 652,
+      "h": 342
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click Continue."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/how-to-login-in-the-requisition-portal/image3.webp",
+      "alt": "",
+      "w": 754,
+      "h": 399
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Go to "
+        },
+        {
+          "t": "https://outlook.cloud.microsoft/mail/",
+          "href": "https://outlook.cloud.microsoft/mail/"
+        },
+        {
+          "t": " with the email you have inputted."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/how-to-login-in-the-requisition-portal/image4.webp",
+      "alt": "",
+      "w": 936,
+      "h": 196
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Find the email, then copy the verification code."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/how-to-login-in-the-requisition-portal/image5.webp",
+      "alt": "",
+      "w": 510,
+      "h": 403
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Input the code under the “VERIFICATION CODE” field."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "NOTE:",
+          "b": true
+        },
+        {
+          "t": " Code expires in 5 minutes!"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/how-to-login-in-the-requisition-portal/image6.webp",
+      "alt": "",
+      "w": 927,
+      "h": 502
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click “Verify & sign in”."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/how-to-login-in-the-requisition-portal/image7.webp",
+      "alt": "",
+      "w": 936,
+      "h": 511
+    }
+  ]
+}

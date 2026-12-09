@@ -17,6 +17,7 @@ FIN = 'Finance (Business Central)'
 
 # file (relative to public/manuals, no extension) -> (group, label, description)
 MANUALS = {
+    'portal/How to Login in the Requisition Portal': (PR, 'How to Login', 'Sign in to the Requisition Portal. Start here before using any role manual.'),
     'Requestor User Manual': (PR, 'Requestor', 'Create and submit purchase requisitions, track their status and manage your requests.'),
     'Request Reviewer User Manual': (PR, 'Request Reviewer', 'Review submitted requisitions and approve, reject or return them for changes.'),
     'Safety Reviewer User Manual': (PR, 'Safety Reviewer', 'Review requisitions for safety compliance before they proceed.'),
