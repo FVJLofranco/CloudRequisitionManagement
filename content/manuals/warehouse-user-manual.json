@@ -4,7 +4,7 @@
   "role": "Warehouse",
   "title": "Warehouse User Manual",
   "description": "Receive goods, manage inventory movements and fulfil requisitions.",
-  "source": "Warehouse User Manual.docx",
+  "source": "warehouse/Warehouse User Manual.docx",
   "blocks": [
     {
       "type": "h2",
@@ -5507,7 +5507,7 @@
       ]
     },
     {
-      "type": "h3",
+      "type": "h4",
       "text": "Step 1: Open the Picking List from the Dashboard",
       "id": "substituting-an-item-on-a-picking-list-step-1-open-the-picking-list-from-the-dashboard"
     },
@@ -5545,7 +5545,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image.webp",
       "alt": "",
       "w": 1190,
       "h": 618
@@ -5577,13 +5577,13 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image2.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image2.webp",
       "alt": "",
       "w": 1233,
       "h": 396
     },
     {
-      "type": "h3",
+      "type": "h4",
       "text": "Step 2: Register the Substitute on the Item Card (Skip to Step 4 if a substitute is already configured)",
       "id": "substituting-an-item-on-a-picking-list-step-2-register-the-substitute-on-the-item-card-skip-to-step-4-if-a-substitute-is-already-configured"
     },
@@ -5628,7 +5628,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image3.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image3.webp",
       "alt": "",
       "w": 1355,
       "h": 610
@@ -5667,7 +5667,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image4.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image4.webp",
       "alt": "",
       "w": 1400,
       "h": 413
@@ -5706,13 +5706,13 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image5.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image5.webp",
       "alt": "",
       "w": 1166,
       "h": 452
     },
     {
-      "type": "h3",
+      "type": "h4",
       "text": "Step 3: Return to the Picking List",
       "id": "substituting-an-item-on-a-picking-list-step-3-return-to-the-picking-list"
     },
@@ -5743,13 +5743,13 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image6.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image6.webp",
       "alt": "",
       "w": 1077,
       "h": 157
     },
     {
-      "type": "h3",
+      "type": "h4",
       "text": "Step 4: Launch the Alternative Item Selector",
       "id": "substituting-an-item-on-a-picking-list-step-4-launch-the-alternative-item-selector"
     },
@@ -5795,13 +5795,13 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image7.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image7.webp",
       "alt": "",
       "w": 1372,
       "h": 610
     },
     {
-      "type": "h3",
+      "type": "h4",
       "text": "Step 5: Select the Alternate Item",
       "id": "substituting-an-item-on-a-picking-list-step-5-select-the-alternate-item"
     },
@@ -5832,13 +5832,13 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image8.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image8.webp",
       "alt": "",
       "w": 970,
       "h": 595
     },
     {
-      "type": "h3",
+      "type": "h4",
       "text": "Step 6: Verify the Indented Line and Complete Picking",
       "id": "substituting-an-item-on-a-picking-list-step-6-verify-the-indented-line-and-complete-picking"
     },
@@ -5862,7 +5862,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list/image9.webp",
+      "src": "/manual-images/warehouse-substituting-an-item-on-picking-list-docx/image9.webp",
       "alt": "",
       "w": 1342,
       "h": 630
@@ -5910,6 +5910,1614 @@
           "t": ") so both processes properly."
         }
       ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Send an Approved Request Back for Correction in Warehouse Role",
+      "id": "how-to-send-an-approved-request-back-for-correction-in-warehouse-role"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this guide when an approved request has mistakes the requestor should fix, for example the wrong quantity or item. "
+        },
+        {
+          "t": "Send Back for Correction",
+          "b": true
+        },
+        {
+          "t": " returns the request to the requestor without cancelling it. If the items are no longer needed at all, follow "
+        },
+        {
+          "t": "How to Cancel an Approved Request",
+          "b": true
+        },
+        {
+          "t": " instead."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The request was approved and is with the Warehouse, but it has not been sent to Purchasing yet. Something on it is wrong, so the Warehouse sends it back to the requestor to correct and submit again."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The request is "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " and is on the Warehouse dashboard's "
+        },
+        {
+          "t": "TO PROCESS",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The items are still needed."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 1: Send the Request Back",
+      "id": "how-to-send-an-approved-request-back-for-correction-in-warehouse-role-step-1-send-the-request-back"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the Warehouse dashboard, under "
+        },
+        {
+          "t": "REQUISITION",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "TO PROCESS",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-send-an-approved-request-back-for-correction-on-approved-request-in-warehouse-role/image1.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the request number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " to open it, for example "
+        },
+        {
+          "t": "REQ00000340",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-send-an-approved-request-back-for-correction-on-approved-request-in-warehouse-role/image2.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Send Back for Correction",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-send-an-approved-request-back-for-correction-on-approved-request-in-warehouse-role/image3.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Type what the requestor needs to correct (4a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (4b). The reason is posted to the request's comments, so the requestor can see what to fix."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-send-an-approved-request-back-for-correction-on-approved-request-in-warehouse-role/image4.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "h3",
+      "text": "Step 2: Check the Request",
+      "id": "how-to-send-an-approved-request-back-for-correction-in-warehouse-role-step-2-check-the-request"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "The Warehouse buttons disappear and only "
+        },
+        {
+          "t": "Submit",
+          "b": true
+        },
+        {
+          "t": " is left. The requestor uses it to submit the request again after correcting it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-send-an-approved-request-back-for-correction-on-approved-request-in-warehouse-role/image5.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Scroll down. The "
+        },
+        {
+          "t": "Requisition",
+          "b": true
+        },
+        {
+          "t": " status changes to "
+        },
+        {
+          "t": "Correction",
+          "b": true
+        },
+        {
+          "t": " (2a). Under "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": ", the request shows who sent it back and the reason you typed (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-send-an-approved-request-back-for-correction-on-approved-request-in-warehouse-role/image6.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "h2",
+      "text": "How to Cancel an Approved Request",
+      "id": "how-to-cancel-an-approved-request"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this guide to cancel an approved request whose items are no longer needed. The steps depend on where the request is now: still with the Warehouse, or already sent to Purchasing."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Which one do I need?",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Where the request is now",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Role",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Follow",
+                "b": true
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Still with the "
+              },
+              {
+                "t": "Warehouse",
+                "b": true
+              },
+              {
+                "t": " (not yet sent to Purchasing)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Warehouse"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "A. If the Request Is Still in the Warehouse",
+                "b": true
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Sent to Purchasing and on a "
+              },
+              {
+                "t": "Purchase Quote Worksheet",
+                "b": true
+              },
+              {
+                "t": " with the status "
+              },
+              {
+                "t": "Open",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Purchasing"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "B1. On a Purchase Quote Worksheet",
+                "b": true
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Sent to Purchasing and on a "
+              },
+              {
+                "t": "Purchase Order",
+                "b": true
+              },
+              {
+                "t": " whose Warehouse Receipt is not posted yet"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Purchasing"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "B2. On a Purchase Order",
+                "b": true
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "IMPORTANT NOTE:",
+          "b": true
+        },
+        {
+          "t": " Cancelling a request this way cannot be undone. The request lines are excluded for good, so they never come back to the outstanding purchase requests. If the items are still needed and only the worksheet or purchase order has to be redone, follow "
+        },
+        {
+          "t": "How to Reprocess Request Lines from a Worksheet or Purchase Order",
+          "b": true
+        },
+        {
+          "t": " instead."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "A. If the Request Is Still in the Warehouse",
+      "id": "how-to-cancel-an-approved-request-a-if-the-request-is-still-in-the-warehouse"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The request was approved and is with the Warehouse, but it has not been sent to Purchasing yet. The items are no longer needed, so the Warehouse cancels the whole request."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The request is "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " and is on the Warehouse dashboard's "
+        },
+        {
+          "t": "TO PROCESS",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The items will not be needed later. If the request only has mistakes the requestor should fix, use "
+        },
+        {
+          "t": "Send Back for Correction",
+          "b": true
+        },
+        {
+          "t": " instead (see "
+        },
+        {
+          "t": "How to Send a Request Back for Correction",
+          "b": true
+        },
+        {
+          "t": ")."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Step 1: Cancel the Request",
+      "id": "how-to-cancel-an-approved-request-step-1-cancel-the-request"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the Warehouse dashboard, under "
+        },
+        {
+          "t": "REQUISITION",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "TO PROCESS",
+          "b": true
+        },
+        {
+          "t": " card."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image1.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the request number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " to open it, for example "
+        },
+        {
+          "t": "REQ00000338",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image2.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Cancel",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image3.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Type the reason for cancelling (4a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (4b). The reason is posted to the request's comments."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image4.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Requisition",
+          "b": true
+        },
+        {
+          "t": " status changes to "
+        },
+        {
+          "t": "Cancelled",
+          "b": true
+        },
+        {
+          "t": " (5a), and the buttons at the top of the request are greyed out. Under "
+        },
+        {
+          "t": "Activities",
+          "b": true
+        },
+        {
+          "t": ", the request shows who cancelled it and the reason you typed (5b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image5.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "h3",
+      "text": "B1. If the Request Was Already Sent to Purchasing: On a Purchase Quote Worksheet",
+      "id": "how-to-cancel-an-approved-request-b1-if-the-request-was-already-sent-to-purchasing-on-a-purchase-quote-worksheet"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A request line was added to a "
+        },
+        {
+          "t": "Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": " (PQW), but the item no longer needs to be purchased at all, for example the requestor no longer needs it or it was already sourced elsewhere. The worksheet and its request lines must be cancelled so the item is not purchased and the request lines do not come back to the outstanding purchase requests."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": " status must be "
+        },
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": ". If it is "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": ", cancel the approval request first ("
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Cancel Approval Request",
+          "b": true
+        },
+        {
+          "t": ")."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The items will not be purchased later."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Step 1: Cancel the Worksheet and Its Request Lines",
+      "id": "how-to-cancel-an-approved-request-step-1-cancel-the-worksheet-and-its-request-lines"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Cancelling with "
+        },
+        {
+          "t": "Cancel Worksheet and Request",
+          "b": true
+        },
+        {
+          "t": " cancels the worksheet line and excludes its request lines, so they cannot be processed again."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "In the sidebar, click "
+        },
+        {
+          "t": "Purchase Quote Worksheet",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image6.webp",
+      "alt": "",
+      "w": 1150,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the highlighted worksheet number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " to open it. Make sure its "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " is "
+        },
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image7.webp",
+      "alt": "",
+      "w": 1150,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " fast tab, select "
+        },
+        {
+          "t": "Cancel Line",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Cancel Worksheet and Request",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "IMPORTANT NOTE:",
+          "b": true
+        },
+        {
+          "t": " This cannot be undone. "
+        },
+        {
+          "t": "Cancel Worksheet and Request",
+          "b": true
+        },
+        {
+          "t": " cancels the worksheet line, along with any active RFQs and purchase quotes for it, and permanently excludes its request lines."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image8.webp",
+      "alt": "",
+      "w": 1150,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Read the warning, then click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Cancel Worksheet and Request",
+          "b": true
+        },
+        {
+          "t": " works on the selected line. When the last active line is cancelled, the whole worksheet is cancelled as well."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image9.webp",
+      "alt": "",
+      "w": 1150,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Type the reason for cancelling (5a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (5b). The reason is added to the activity log of the request."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image10.webp",
+      "alt": "",
+      "w": 1150,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "6.",
+      "runs": [
+        {
+          "t": "The line turns "
+        },
+        {
+          "t": "Red",
+          "b": true
+        },
+        {
+          "t": " to show that it has been cancelled, and the worksheet "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Cancelled",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image11.webp",
+      "alt": "",
+      "w": 1150,
+      "h": 631
+    },
+    {
+      "type": "h4",
+      "text": "Step 2: Check That the Request Lines Were Removed",
+      "id": "how-to-cancel-an-approved-request-step-2-check-that-the-request-lines-were-removed"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The excluded request lines do not go back to the outstanding purchase requests."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Return to the dashboard, then under "
+        },
+        {
+          "t": "OUTSTANDING PURCHASE REQUESTS",
+          "b": true
+        },
+        {
+          "t": " click the "
+        },
+        {
+          "t": "STOCK",
+          "b": true
+        },
+        {
+          "t": " card. For non-stock request lines, click "
+        },
+        {
+          "t": "NON-STOCK",
+          "b": true
+        },
+        {
+          "t": " instead. The count does not go up after the cancellation (for example, it stays at 25)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image12.webp",
+      "alt": "",
+      "w": 1150,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "In the "
+        },
+        {
+          "t": "Request Line List",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " icon and type the item number. The cancelled line is not listed."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image13.webp",
+      "alt": "",
+      "w": 1150,
+      "h": 631
+    },
+    {
+      "type": "h3",
+      "text": "B2. If the Request Was Already Sent to Purchasing: On a Purchase Order",
+      "id": "how-to-cancel-an-approved-request-b2-if-the-request-was-already-sent-to-purchasing-on-a-purchase-order"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A request line is already on a "
+        },
+        {
+          "t": "Purchase Order",
+          "b": true
+        },
+        {
+          "t": " (PO), but the item no longer needs to be purchased at all. The PO line and its request lines must be cancelled so the item is not purchased and the request lines do not come back to the outstanding purchase requests."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Warehouse Receipt",
+          "b": true
+        },
+        {
+          "t": " must not be posted yet."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The items will not be purchased later."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Step 1: Delete the Unposted Warehouse Receipt (If One Exists)",
+      "id": "how-to-cancel-an-approved-request-step-1-delete-the-unposted-warehouse-receipt-if-one-exists"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Business Central locks the purchase order lines while a Warehouse Receipt is linked to them, so the Cancel Line options stay greyed out. Skip this step if the purchase order has no Warehouse Receipt. Issuing a PO with Item (Stock) lines creates one automatically."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click the "
+        },
+        {
+          "t": "Magnifying Glass",
+          "b": true
+        },
+        {
+          "t": " (Search) icon (1)."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Type "
+        },
+        {
+          "t": "Warehouse Receipts",
+          "b": true
+        },
+        {
+          "t": ", then click "
+        },
+        {
+          "t": "Warehouse Receipts",
+          "b": true
+        },
+        {
+          "t": " under Go to Pages and Tasks (2)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image14.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "In the search bar, type the PO number (3a), then click the highlighted number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (3b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image15.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Click the "
+        },
+        {
+          "t": "Trash Bin",
+          "b": true
+        },
+        {
+          "t": " icon."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image16.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to delete the Warehouse Receipt."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image17.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "h4",
+      "text": "Step 2: Cancel the Purchase Order Line and Its Request Lines",
+      "id": "how-to-cancel-an-approved-request-step-2-cancel-the-purchase-order-line-and-its-request-lines"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Return to the Purchase Order, click the arrow next to "
+        },
+        {
+          "t": "Release",
+          "b": true
+        },
+        {
+          "t": " (1a), then click "
+        },
+        {
+          "t": "Reopen",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image18.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " fast tab, click the line to cancel (2a), then select "
+        },
+        {
+          "t": "Cancel Line",
+          "b": true
+        },
+        {
+          "t": " (2b) > "
+        },
+        {
+          "t": "Cancel Order and Request",
+          "b": true
+        },
+        {
+          "t": " (2c)."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "IMPORTANT NOTE:",
+          "b": true
+        },
+        {
+          "t": " This cannot be undone. "
+        },
+        {
+          "t": "Cancel Order and Request",
+          "b": true
+        },
+        {
+          "t": " cancels the purchase order line, along with the purchase quote, RFQ and worksheet lines it was made from, and permanently excludes its request lines."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image19.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Read the warning, then click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Cancel Order and Request",
+          "b": true
+        },
+        {
+          "t": " works on the selected line. When the last active line is cancelled, the whole purchase order is cancelled as well."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image20.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "Type the reason for cancelling (4a), then click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (4b). The reason is added to the activity log of the request."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image21.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "The line turns "
+        },
+        {
+          "t": "Red",
+          "b": true
+        },
+        {
+          "t": " to show that it has been cancelled."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "If other lines on the purchase order are still active, a message asks whether you want to exit because the document has not been released. Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": ". To continue with the remaining lines, release the purchase order again."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image22.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "h4",
+      "text": "Step 3: Check That the Request Lines Were Removed",
+      "id": "how-to-cancel-an-approved-request-step-3-check-that-the-request-lines-were-removed"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The excluded request lines do not go back to the outstanding purchase requests."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Return to the dashboard. Under "
+        },
+        {
+          "t": "OUTSTANDING PURCHASE REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", the "
+        },
+        {
+          "t": "STOCK",
+          "b": true
+        },
+        {
+          "t": " card count does not go up after the cancellation (for example, it stays at 4). For non-stock request lines, check "
+        },
+        {
+          "t": "NON-STOCK",
+          "b": true
+        },
+        {
+          "t": " instead."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image23.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the card. In the "
+        },
+        {
+          "t": "Request Line List",
+          "b": true
+        },
+        {
+          "t": ", click the "
+        },
+        {
+          "t": "Search",
+          "b": true
+        },
+        {
+          "t": " icon and type the item number. The cancelled line is not listed."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purch-warehouse-how-to-cancel-an-approved-request/image24.webp",
+      "alt": "",
+      "w": 1034,
+      "h": 574
     }
   ]
 }

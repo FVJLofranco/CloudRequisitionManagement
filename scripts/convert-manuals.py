@@ -22,11 +22,10 @@ MANUALS = {
     'Request Reviewer User Manual': (PR, 'Request Reviewer', 'Review submitted requisitions and approve, reject or return them for changes.'),
     'Safety Reviewer User Manual': (PR, 'Safety Reviewer', 'Review requisitions for safety compliance before they proceed.'),
     'Approver User Manual': (PR, 'Approver', 'Approve purchase requisitions and manage your approval queue.'),
-    'Purchasing User Manual-update': (PR, 'Purchasing', 'Process approved requisitions, source items and manage purchase orders.'),
+    'purchasing/Purchasing User Manual-update': (PR, 'Purchasing', 'Process approved requisitions, source items and manage purchase orders.'),
     'Travel Coordinator Manual': (PR, 'Travel Coordinator', 'Handle travel-related requisitions and bookings.'),
     'Travel Coordinator Manual with Purchase Order abilities': (PR, 'Travel Coordinator (with PO)', 'Travel coordination plus the ability to create and manage purchase orders.'),
-    'Warehouse User Manual': (PR, 'Warehouse', 'Receive goods, manage inventory movements and fulfil requisitions.'),
-    'Warehouse - Substituting an Item on Picking List.docx': (PR, 'Warehouse: Substituting an Item', 'Substitute an item on a picking list.'),
+    'warehouse/Warehouse User Manual': (PR, 'Warehouse', 'Receive goods, manage inventory movements and fulfil requisitions.'),
     'Site User Manual': (PR, 'Site', 'Site-level requisition workflows and receiving.'),
     'IT Department User Manual': (PR, 'IT Department', 'Approve IT requests, request purchases, send requests to Finance and receive items on a PO.'),
     'finance/BC - How to Login': (FIN, 'How to Login', 'Sign in to Business Central and get oriented before you start.'),
@@ -43,11 +42,20 @@ MANUALS = {
     'finance/Finance - How to View Outstanding Balance per Vendor': (FIN, 'Outstanding Balance per Vendor', 'View how much is still owed to each vendor.'),
 }
 # keep the original URL when a manual is replaced by an "-update" file
-SLUG_OVERRIDE = {'Warehouse - Substituting an Item on Picking List.docx': 'warehouse-substituting-an-item-on-picking-list', 'Purchasing User Manual-update': 'purchasing-user-manual'}
+SLUG_OVERRIDE = {'purchasing/Purchasing User Manual-update': 'purchasing-user-manual'}
 # for documents whose title is a plain first paragraph instead of a Heading 1
-TITLE_OVERRIDE = {'Warehouse - Substituting an Item on Picking List.docx': 'Warehouse: Substituting an Item on a Picking List'}
-# these documents are appended as a section to another manual instead of getting their own page
-MERGE_INTO = {'Warehouse - Substituting an Item on Picking List.docx': 'Warehouse User Manual'}
+TITLE_OVERRIDE = {'warehouse/Warehouse - Substituting an Item on Picking List.docx': 'Warehouse: Substituting an Item on a Picking List'}
+# (guide, manual): the guide is appended as a section of the manual instead of getting its own page
+WH, PU = 'warehouse/Warehouse User Manual', 'purchasing/Purchasing User Manual-update'
+CANCEL = 'Purch + Warehouse - How to Cancel an Approved Request'
+MERGE_INTO = [
+    ('warehouse/Warehouse - Substituting an Item on Picking List.docx', WH),
+    ('warehouse/Warehouse - How to Send an Approved Request Back for Correction on Approved Request in Warehouse Role', WH),
+    (CANCEL, WH),
+    ('purchasing/Purchasing - How to Reprocess Request Lines from a Worksheet or Purchase Order', PU),
+    (CANCEL, PU),
+]
+MERGED = {g for g, _ in MERGE_INTO}
 ORDER = list(MANUALS.keys())
 
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg')
@@ -312,18 +320,29 @@ def convert(rel):
 
 def build(rel):
     m = convert(rel)
-    for src, tgt in MERGE_INTO.items():
+    for src, tgt in MERGE_INTO:
         if tgt != rel:
             continue
         sub = convert(src)
-        heading = sub['title'].split(': ', 1)[-1]
+        # section heading = guide title without a "Role - " / "Role: " prefix
+        heading = re.sub(r'^(Purch \+ Warehouse|Purchasing|Warehouse) - ', '', sub['title'].split(': ', 1)[-1])
         ids = {b.get('id') for b in m['blocks']}
         hid, n = slugify(heading), 1
         while hid in ids:
             n += 1
             hid = f'{slugify(heading)}-{n}'
+        blocks = sub['blocks']
+        # drop a leading heading that just repeats the guide title
+        if blocks and blocks[0]['type'] == 'h2' and slugify(blocks[0]['text']) == slugify(heading):
+            blocks = blocks[1:]
         m['blocks'].append({'type': 'h2', 'text': heading, 'id': hid})
-        m['blocks'] += [dict(b, id=f'{hid}-{b["id"]}') if 'id' in b else b for b in sub['blocks']]
+        demote = {'h2': 'h3', 'h3': 'h4'}  # nest the guide's own headings under its new section
+        for b in blocks:
+            b = dict(b)
+            if 'id' in b:
+                b['id'] = f'{hid}-{b["id"]}'
+            b['type'] = demote.get(b['type'], b['type'])
+            m['blocks'].append(b)
     return m
 
 
@@ -334,7 +353,7 @@ if __name__ == '__main__':
     found = {os.path.relpath(f, 'public/manuals').replace('\\', '/')[:-5] for f in glob.glob('public/manuals/**/*.docx', recursive=True)}
     index = []
     for rel in ORDER + sorted(found - set(ORDER)):
-        if rel not in found or rel in MERGE_INTO:
+        if rel not in found or rel in MERGED:
             continue
         m = build(rel)
         with open(f'content/manuals/{m["slug"]}.json', 'w', encoding='utf8') as fh:
