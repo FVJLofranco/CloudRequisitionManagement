@@ -54,7 +54,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 647
     },
     {
       "type": "caption",
@@ -85,7 +87,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image2.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 703
     },
     {
       "type": "p",
@@ -119,7 +123,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image3.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "li",
@@ -156,7 +162,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image4.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 699
     },
     {
       "type": "caption",
@@ -315,7 +323,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image5.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 705
     },
     {
       "type": "li",
@@ -339,7 +349,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image6.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 606
     },
     {
       "type": "li",
@@ -370,7 +382,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image6.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 606
     },
     {
       "type": "li",
@@ -412,7 +426,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image7.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 573
     },
     {
       "type": "p",
@@ -440,7 +456,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image8.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 651
     },
     {
       "type": "h2",
@@ -483,7 +501,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 647
     },
     {
       "type": "li",
@@ -506,7 +526,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image2.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 703
     },
     {
       "type": "li",
@@ -522,7 +544,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image3.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "li",
@@ -673,7 +697,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image9.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 408
     },
     {
       "type": "li",
@@ -707,7 +733,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image10.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 694
     },
     {
       "type": "li",
@@ -730,7 +758,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image11.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     },
     {
       "type": "h2",
@@ -782,7 +812,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image12.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     },
     {
       "type": "li",
@@ -798,7 +830,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image13.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "p",
@@ -839,7 +873,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image14.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "li",
@@ -871,7 +907,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image15.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 531
     },
     {
       "type": "li",
@@ -903,7 +941,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image16.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 622
     },
     {
       "type": "li",
@@ -928,7 +968,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image17.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 485
     },
     {
       "type": "li",
@@ -960,7 +1002,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image18.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 526
     },
     {
       "type": "li",
@@ -985,7 +1029,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image19.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 486
     },
     {
       "type": "li",
@@ -1017,7 +1063,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image20.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 486
     },
     {
       "type": "li",
@@ -1049,7 +1097,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image21.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 578
     },
     {
       "type": "li",
@@ -1078,7 +1128,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image22.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 630
     },
     {
       "type": "li",
@@ -1150,7 +1202,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image23.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 514
     },
     {
       "type": "h2",
@@ -1202,7 +1256,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image12.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     },
     {
       "type": "li",
@@ -1218,7 +1274,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image13.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "p",
@@ -1259,7 +1317,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image24.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 633
     },
     {
       "type": "li",
@@ -1291,7 +1351,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image15.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 531
     },
     {
       "type": "li",
@@ -1323,7 +1385,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image25.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 459
     },
     {
       "type": "li",
@@ -1348,7 +1412,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image26.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 523
     },
     {
       "type": "li",
@@ -1380,7 +1446,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image27.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "li",
@@ -1412,7 +1480,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image28.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -1437,7 +1507,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image29.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -1466,7 +1538,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image30.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -1498,7 +1572,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image31.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 611
     },
     {
       "type": "li",
@@ -1530,7 +1606,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image32.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -1602,7 +1680,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image33.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 597
     },
     {
       "type": "h2",
@@ -1653,7 +1733,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image34.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -1677,7 +1759,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image35.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     },
     {
       "type": "li",
@@ -1697,7 +1781,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image36.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 532
     },
     {
       "type": "caption",
@@ -1729,7 +1815,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image37.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 503
     },
     {
       "type": "li",
@@ -1760,7 +1848,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image38.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 565
     },
     {
       "type": "li",
@@ -1788,7 +1878,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image39.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 629
     },
     {
       "type": "li",
@@ -1819,7 +1911,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image40.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 632
     },
     {
       "type": "li",
@@ -1850,7 +1944,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image41.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 626
     },
     {
       "type": "li",
@@ -1882,7 +1978,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image42.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 399
     },
     {
       "type": "h2",
@@ -1934,7 +2032,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image43.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "li",
@@ -1966,7 +2066,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image44.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -1998,7 +2100,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image45.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "li",
@@ -2030,7 +2134,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image46.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 701
     },
     {
       "type": "li",
@@ -2145,7 +2251,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image47.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 498
     },
     {
       "type": "li",
@@ -2177,7 +2285,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image48.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 468
     },
     {
       "type": "li",
@@ -2202,7 +2312,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image49.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 429
     },
     {
       "type": "h2",
@@ -2254,7 +2366,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image12.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     },
     {
       "type": "li",
@@ -2270,7 +2384,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image13.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "p",
@@ -2311,7 +2427,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image14.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "li",
@@ -2343,7 +2461,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image15.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 531
     },
     {
       "type": "li",
@@ -2375,7 +2495,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image16.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 622
     },
     {
       "type": "li",
@@ -2400,7 +2522,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image17.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 485
     },
     {
       "type": "h2",
@@ -2452,7 +2576,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image50.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -2477,7 +2603,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image51.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 465
     },
     {
       "type": "li",
@@ -2509,7 +2637,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image52.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 455
     },
     {
       "type": "li",
@@ -2584,7 +2714,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image53.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 476
     },
     {
       "type": "li",
@@ -2616,7 +2748,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image54.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 607
     },
     {
       "type": "li",
@@ -2729,7 +2863,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image55.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 704
     },
     {
       "type": "li",
@@ -2754,7 +2890,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image56.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     },
     {
       "type": "li",
@@ -2786,7 +2924,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-vendor-payment/image57.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     }
   ]
 }

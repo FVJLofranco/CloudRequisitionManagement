@@ -97,7 +97,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image1.webp",
-      "alt": "Step 1: OPEX, Service, and Travel - Site or Travel - Admin in the sidebar"
+      "alt": "Step 1: OPEX, Service, and Travel - Site or Travel - Admin in the sidebar",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "p",
@@ -128,7 +130,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image2.webp",
-      "alt": "Step 2: a Pending Review request number in the list"
+      "alt": "Step 2: a Pending Review request number in the list",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "p",
@@ -152,7 +156,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image3.webp",
-      "alt": "Step 3: request details and Request Items to review"
+      "alt": "Step 3: request details and Request Items to review",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "p",
@@ -166,7 +172,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image4.webp",
-      "alt": "Step 4: Send to Travel Coordinator button"
+      "alt": "Step 4: Send to Travel Coordinator button",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "p",
@@ -197,7 +205,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image5.webp",
-      "alt": "Step 5: confirming in the Send to Travel Coordinator window"
+      "alt": "Step 5: confirming in the Send to Travel Coordinator window",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "p",
@@ -242,7 +252,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image6.webp",
-      "alt": "Step 6: confirmation message and the Send for Approval button"
+      "alt": "Step 6: confirmation message and the Send for Approval button",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "h2",
@@ -307,7 +319,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image7.webp",
-      "alt": "Step 1: OPEX, Service, and Travel - Site or Travel - Admin in the sidebar"
+      "alt": "Step 1: OPEX, Service, and Travel - Site or Travel - Admin in the sidebar",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "p",
@@ -338,7 +352,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image8.webp",
-      "alt": "Step 2: a Pending Review request number in the list"
+      "alt": "Step 2: a Pending Review request number in the list",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "p",
@@ -352,7 +368,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image9.webp",
-      "alt": "Step 3: Send for Approval button"
+      "alt": "Step 3: Send for Approval button",
+      "w": 1400,
+      "h": 774
     },
     {
       "type": "p",
@@ -383,7 +401,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image10.webp",
-      "alt": "Steps 4a and 4b: choosing the approver and clicking OK"
+      "alt": "Steps 4a and 4b: choosing the approver and clicking OK",
+      "w": 1400,
+      "h": 842
     },
     {
       "type": "p",
@@ -428,7 +448,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image11.webp",
-      "alt": "Step 5: confirmation message, Pending Approval status, and the approver"
+      "alt": "Step 5: confirmation message, Pending Approval status, and the approver",
+      "w": 1400,
+      "h": 842
     },
     {
       "type": "h2",
@@ -465,7 +487,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image12.webp",
-      "alt": "Step 1: the Approved tile on the Travel dashboard"
+      "alt": "Step 1: the Approved tile on the Travel dashboard",
+      "w": 1400,
+      "h": 773
     },
     {
       "type": "p",
@@ -489,7 +513,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image13.webp",
-      "alt": "Step 2: a request number in the Request List"
+      "alt": "Step 2: a request number in the Request List",
+      "w": 1400,
+      "h": 773
     },
     {
       "type": "p",
@@ -527,7 +553,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image14.webp",
-      "alt": "Steps 3a to 3c: Attachments, Documents, and Upload files"
+      "alt": "Steps 3a to 3c: Attachments, Documents, and Upload files",
+      "w": 1400,
+      "h": 773
     },
     {
       "type": "p",
@@ -541,7 +569,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image15.webp",
-      "alt": "Step 4: Send to Finance button"
+      "alt": "Step 4: Send to Finance button",
+      "w": 1400,
+      "h": 773
     },
     {
       "type": "p",
@@ -579,7 +609,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image16.webp",
-      "alt": "Steps 5a and 5b: Details tab and the sent to finance activity"
+      "alt": "Steps 5a and 5b: Details tab and the sent to finance activity",
+      "w": 1400,
+      "h": 773
     },
     {
       "type": "h2",
@@ -623,7 +655,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image17.webp",
-      "alt": "Step 1: the Approved tile on the Travel dashboard"
+      "alt": "Step 1: the Approved tile on the Travel dashboard",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -647,7 +681,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image18.webp",
-      "alt": "Step 2: a request number in the Request List"
+      "alt": "Step 2: a request number in the Request List",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -685,7 +721,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image19.webp",
-      "alt": "Steps 3a to 3c: Attachments, Documents, and Upload files"
+      "alt": "Steps 3a to 3c: Attachments, Documents, and Upload files",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -699,7 +737,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image20.webp",
-      "alt": "Step 4: Send to Purchasing button"
+      "alt": "Step 4: Send to Purchasing button",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -737,7 +777,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image21.webp",
-      "alt": "Steps 5a and 5b: Details tab and the sent to purchasing activity"
+      "alt": "Steps 5a and 5b: Details tab and the sent to purchasing activity",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "h2",
@@ -776,7 +818,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image22.webp",
-      "alt": "Step 1: View Request Form button"
+      "alt": "Step 1: View Request Form button",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -807,7 +851,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image23.webp",
-      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer"
+      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer",
+      "w": 1400,
+      "h": 582
     },
     {
       "type": "h3",
@@ -829,7 +875,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image24.webp",
-      "alt": "Step 1: Attachments icon"
+      "alt": "Step 1: Attachments icon",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -853,7 +901,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image25.webp",
-      "alt": "Step 2: Upload files in the Attachments panel"
+      "alt": "Step 2: Upload files in the Attachments panel",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "h3",
@@ -887,7 +937,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image26.webp",
-      "alt": "Step 1: Activities icon"
+      "alt": "Step 1: Activities icon",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -925,7 +977,9 @@
     {
       "type": "image",
       "src": "/manual-images/travel-coordinator-manual/image27.webp",
-      "alt": "Steps 2a and 2b: comment box and Send button"
+      "alt": "Steps 2a and 2b: comment box and Send button",
+      "w": 1400,
+      "h": 776
     }
   ]
 }

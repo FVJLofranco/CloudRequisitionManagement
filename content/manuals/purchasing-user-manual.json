@@ -169,7 +169,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image1.webp",
-      "alt": "The Outstanding Purchase Requests cards"
+      "alt": "The Outstanding Purchase Requests cards",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "p",
@@ -207,7 +209,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image2.webp",
-      "alt": "Create Purchase Quote Worksheet on a card's list"
+      "alt": "Create Purchase Quote Worksheet on a card's list",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "h3",
@@ -308,7 +312,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image3.webp",
-      "alt": "The Purchase Quote Worksheet cards"
+      "alt": "The Purchase Quote Worksheet cards",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "h3",
@@ -443,7 +449,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image4.webp",
-      "alt": "The Purchase Order cards"
+      "alt": "The Purchase Order cards",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "h3",
@@ -510,7 +518,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image5.webp",
-      "alt": "The Vendor Approvals cards"
+      "alt": "The Vendor Approvals cards",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "h3",
@@ -568,7 +578,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image6.webp",
-      "alt": "Step 1: the STOCK card"
+      "alt": "Step 1: the STOCK card",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "p",
@@ -611,7 +623,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image7.webp",
-      "alt": "Steps 2a and 2b: selecting the line and Tag as Processed"
+      "alt": "Steps 2a and 2b: selecting the line and Tag as Processed",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "p",
@@ -635,12 +649,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image8.webp",
-      "alt": "Step 3: the tagged line is no longer in the list"
+      "alt": "Step 3: the tagged line is no longer in the list",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image9.webp",
-      "alt": "Step 3: the STOCK and PROCESSED counts after tagging"
+      "alt": "Step 3: the STOCK and PROCESSED counts after tagging",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "h3",
@@ -669,7 +687,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image10.webp",
-      "alt": "Step 4: Show Processed Lines"
+      "alt": "Step 4: Show Processed Lines",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "p",
@@ -700,7 +720,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image11.webp",
-      "alt": "Step 5: Hide Processed Lines and the Purchase Processed column"
+      "alt": "Step 5: Hide Processed Lines and the Purchase Processed column",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "h3",
@@ -744,7 +766,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image12.webp",
-      "alt": "Step 6: the PROCESSED card"
+      "alt": "Step 6: the PROCESSED card",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "p",
@@ -768,7 +792,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image13.webp",
-      "alt": "Steps 7a and 7b: selecting the line and Remove Processed Tag"
+      "alt": "Steps 7a and 7b: selecting the line and Remove Processed Tag",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "p",
@@ -792,12 +818,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image14.webp",
-      "alt": "Step 8: the line is no longer in the PROCESSED list"
+      "alt": "Step 8: the line is no longer in the PROCESSED list",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image15.webp",
-      "alt": "Step 8: the STOCK and PROCESSED counts after removing the tag"
+      "alt": "Step 8: the STOCK and PROCESSED counts after removing the tag",
+      "w": 1046,
+      "h": 574
     },
     {
       "type": "p",
@@ -867,7 +897,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image16.webp",
-      "alt": "Step 1: Purchase Quote Worksheet in the sidebar"
+      "alt": "Step 1: Purchase Quote Worksheet in the sidebar",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -881,7 +913,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image17.webp",
-      "alt": "Step 2: +New button"
+      "alt": "Step 2: +New button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -947,12 +981,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image18.webp",
-      "alt": "Step 3a: Batch Type options"
+      "alt": "Step 3a: Batch Type options",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image19.webp",
-      "alt": "Steps 3a to 3d: Batch Type, Approver, Warehouse Location and Description filled in"
+      "alt": "Steps 3a to 3d: Batch Type, Approver, Warehouse Location and Description filled in",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -995,7 +1033,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image20.webp",
-      "alt": "Step 4: Get Request Lines on the Lines tab"
+      "alt": "Step 4: Get Request Lines on the Lines tab",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1026,12 +1066,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image21.webp",
-      "alt": "Steps 5a and 5b: the ⋮ menu and Select More"
+      "alt": "Steps 5a and 5b: the ⋮ menu and Select More",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image22.webp",
-      "alt": "Step 5c: ticking the request lines"
+      "alt": "Step 5c: ticking the request lines",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1086,12 +1130,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image23.webp",
-      "alt": "Steps 6 and 7: Qty to Process and the OK button"
+      "alt": "Steps 6 and 7: Qty to Process and the OK button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image24.webp",
-      "alt": "Step 7: the request lines added to the worksheet"
+      "alt": "Step 7: the request lines added to the worksheet",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h2",
@@ -1128,7 +1176,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image25.webp",
-      "alt": "Step 1: Create Request for Quotation button"
+      "alt": "Step 1: Create Request for Quotation button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1152,7 +1202,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image26.webp",
-      "alt": "Step 2: Yes on the confirmation message"
+      "alt": "Step 2: Yes on the confirmation message",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1202,12 +1254,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image27.webp",
-      "alt": "Steps 3a and 3b: Vendor No. dropdown and selecting the vendor"
+      "alt": "Steps 3a and 3b: Vendor No. dropdown and selecting the vendor",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image28.webp",
-      "alt": "Step 3: Vendor No. and Vendor Name filled in"
+      "alt": "Step 3: Vendor No. and Vendor Name filled in",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1238,7 +1294,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image29.webp",
-      "alt": "Step 4: Get Batch Lines on the Lines tab"
+      "alt": "Step 4: Get Batch Lines on the Lines tab",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1269,12 +1327,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image30.webp",
-      "alt": "Steps 5a and 5b: selecting the batch lines and the OK button"
+      "alt": "Steps 5a and 5b: selecting the batch lines and the OK button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image31.webp",
-      "alt": "Step 5: the batch lines added to the RFQ"
+      "alt": "Step 5: the batch lines added to the RFQ",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1331,7 +1393,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image32.webp",
-      "alt": "Steps 6a and 6b: Print/Send, Print... and Send by Email..."
+      "alt": "Steps 6a and 6b: Print/Send, Print... and Send by Email...",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1355,12 +1419,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image33.webp",
-      "alt": "Step 7: Preview & Close button"
+      "alt": "Step 7: Preview & Close button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image34.webp",
-      "alt": "The Request for Quotation preview"
+      "alt": "The Request for Quotation preview",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h3",
@@ -1404,7 +1472,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image35.webp",
-      "alt": "Step 8: Add Other Charge on the Lines tab"
+      "alt": "Step 8: Add Other Charge on the Lines tab",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1454,7 +1524,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image36.webp",
-      "alt": "Steps 9a and 9b: G/L Account No. and selecting the account"
+      "alt": "Steps 9a and 9b: G/L Account No. and selecting the account",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1541,7 +1613,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image37.webp",
-      "alt": "Steps 10 to 12: Amount, the Dimensions and the OK button"
+      "alt": "Steps 10 to 12: Amount, the Dimensions and the OK button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1572,7 +1646,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image38.webp",
-      "alt": "ALL PROJECTS in the Project Code list"
+      "alt": "ALL PROJECTS in the Project Code list",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1599,7 +1675,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image39.webp",
-      "alt": "The G/L Account line for the other charge on the Lines tab"
+      "alt": "The G/L Account line for the other charge on the Lines tab",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h3",
@@ -1650,12 +1728,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image40.webp",
-      "alt": "Step 13a: the expand icon on the Lines tab"
+      "alt": "Step 13a: the expand icon on the Lines tab",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image41.webp",
-      "alt": "Step 13b: Description 2 on the line"
+      "alt": "Step 13b: Description 2 on the line",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1686,7 +1768,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image42.webp",
-      "alt": "Steps 14a and 14b: Manufacturer Part No. and the saved part numbers"
+      "alt": "Steps 14a and 14b: Manufacturer Part No. and the saved part numbers",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h4",
@@ -1762,12 +1846,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image43.webp",
-      "alt": "Steps P2 to P4: Reference No., Unit of Measure and the OK button"
+      "alt": "Steps P2 to P4: Reference No., Unit of Measure and the OK button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image44.webp",
-      "alt": "Description 2 and the new Manufacturer Part No. on the line"
+      "alt": "Description 2 and the new Manufacturer Part No. on the line",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h4",
@@ -1811,7 +1899,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image45.webp",
-      "alt": "Steps 15a and 15b: Vendor Unit of Measure and selecting the unit"
+      "alt": "Steps 15a and 15b: Vendor Unit of Measure and selecting the unit",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1897,7 +1987,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image46.webp",
-      "alt": "Steps 16 to 19: Vendor Quantity, Vendor Unit Cost, Expected Receipt Date and Freight Type"
+      "alt": "Steps 16 to 19: Vendor Quantity, Vendor Unit Cost, Expected Receipt Date and Freight Type",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1910,7 +2002,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image47.webp",
-      "alt": "The quoted details filled in on every line"
+      "alt": "The quoted details filled in on every line",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1962,7 +2056,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image48.webp",
-      "alt": "Step 20: Prices Including VAT turned off, with the totals before the change"
+      "alt": "Step 20: Prices Including VAT turned off, with the totals before the change",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -1975,7 +2071,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image49.webp",
-      "alt": "Prices Including VAT turned on, with the updated line amounts and totals"
+      "alt": "Prices Including VAT turned on, with the updated line amounts and totals",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h3",
@@ -2004,7 +2102,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image50.webp",
-      "alt": "Step 21: Received Quote button"
+      "alt": "Step 21: Received Quote button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -2035,7 +2135,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image51.webp",
-      "alt": "Step 22: the Purchase Quote created message and the OK button"
+      "alt": "Step 22: the Purchase Quote created message and the OK button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -2055,7 +2157,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image52.webp",
-      "alt": "The new purchase quote in the Quotes panel of the worksheet"
+      "alt": "The new purchase quote in the Quotes panel of the worksheet",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h2",
@@ -2101,7 +2205,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image53.webp",
-      "alt": "Steps 1 and 2: Request Approval and Send Approval Request"
+      "alt": "Steps 1 and 2: Request Approval and Send Approval Request",
+      "w": 1138,
+      "h": 687
     },
     {
       "type": "p",
@@ -2132,7 +2238,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image54.webp",
-      "alt": "Step 3: the sent for approval message and the OK button"
+      "alt": "Step 3: the sent for approval message and the OK button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -2159,7 +2267,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image55.webp",
-      "alt": "Status is Pending Approval"
+      "alt": "Status is Pending Approval",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h3",
@@ -2203,7 +2313,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image56.webp",
-      "alt": "Steps 4a and 4b: Request Approval and Cancel Approval Request"
+      "alt": "Steps 4a and 4b: Request Approval and Cancel Approval Request",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -2227,7 +2339,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image57.webp",
-      "alt": "Step 5: the cancelled message and the OK button"
+      "alt": "Step 5: the cancelled message and the OK button",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -2254,7 +2368,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image58.webp",
-      "alt": "Status is back to Open"
+      "alt": "Status is back to Open",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h2",
@@ -2303,7 +2419,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image59.webp",
-      "alt": "Step 1: Purchase Quote Worksheet in the sidebar"
+      "alt": "Step 1: Purchase Quote Worksheet in the sidebar",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -2334,7 +2452,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image60.webp",
-      "alt": "Step 2: a Released worksheet number in the list"
+      "alt": "Step 2: a Released worksheet number in the list",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -2357,7 +2477,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image61.webp",
-      "alt": "Steps 3 and 4: Actions and Open Purchase Quote Worksheet in the Quote Approval Matrix"
+      "alt": "Steps 3 and 4: Actions and Open Purchase Quote Worksheet in the Quote Approval Matrix",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -2388,7 +2510,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image62.webp",
-      "alt": "Step 5: the purchase order number under Orders"
+      "alt": "Step 5: the purchase order number under Orders",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -2424,7 +2548,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image63.webp",
-      "alt": "Steps 6 and 7: the Request Approval tab and Send Approval Request"
+      "alt": "Steps 6 and 7: the Request Approval tab and Send Approval Request",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "h3",
@@ -2475,7 +2601,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image64.webp",
-      "alt": "Step 8: the Edit icon on a Released purchase order"
+      "alt": "Step 8: the Edit icon on a Released purchase order",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -2506,7 +2634,9 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image65.webp",
-      "alt": "Step 9: the Issued toggle"
+      "alt": "Step 9: the Issued toggle",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -2567,12 +2697,16 @@
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image66.webp",
-      "alt": "The message after issuing a purchase order with Item lines"
+      "alt": "The message after issuing a purchase order with Item lines",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "image",
       "src": "/manual-images/purchasing-user-manual/image67.webp",
-      "alt": "The Warehouse Receipt created from the purchase order"
+      "alt": "The Warehouse Receipt created from the purchase order",
+      "w": 1150,
+      "h": 631
     }
   ]
 }

@@ -47,12 +47,16 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 14,
+      "h": 13
     },
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image2.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 896,
+      "h": 254
     },
     {
       "type": "li",
@@ -75,7 +79,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image3.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 808,
+      "h": 239
     },
     {
       "type": "li",
@@ -91,7 +97,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image4.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 1400,
+      "h": 552
     },
     {
       "type": "li",
@@ -129,7 +137,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image5.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 1400,
+      "h": 467
     },
     {
       "type": "li",
@@ -152,7 +162,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image6.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 754,
+      "h": 722
     },
     {
       "type": "li",
@@ -168,7 +180,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image7.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 594,
+      "h": 270
     },
     {
       "type": "h2",
@@ -211,12 +225,16 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 14,
+      "h": 13
     },
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image8.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 898,
+      "h": 254
     },
     {
       "type": "li",
@@ -246,7 +264,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image9.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 839,
+      "h": 433
     },
     {
       "type": "li",
@@ -262,7 +282,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image10.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 809,
+      "h": 797
     },
     {
       "type": "li",
@@ -292,7 +314,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image11.webp",
-      "alt": "A screenshot of a computer screen\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer screen\n\nAI-generated content may be incorrect.",
+      "w": 839,
+      "h": 308
     },
     {
       "type": "li",
@@ -315,7 +339,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-intercompany/image12.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 525,
+      "h": 829
     },
     {
       "type": "li",

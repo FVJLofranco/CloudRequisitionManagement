@@ -47,7 +47,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 647
     },
     {
       "type": "caption",
@@ -78,7 +80,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image2.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "p",
@@ -162,7 +166,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image3.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "caption",
@@ -320,7 +326,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image4.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 692
     },
     {
       "type": "caption",
@@ -344,7 +352,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image5.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 696
     },
     {
       "type": "caption",
@@ -402,7 +412,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image6.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "caption",
@@ -430,7 +442,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image7.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 557
     },
     {
       "type": "caption",
@@ -461,7 +475,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image8.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 656
     },
     {
       "type": "caption",
@@ -560,7 +576,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image9.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 645
     },
     {
       "type": "caption",
@@ -655,7 +673,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image10.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 691
     },
     {
       "type": "caption",
@@ -701,7 +721,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image11.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 689
     },
     {
       "type": "caption",
@@ -740,7 +762,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image12.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 621
     },
     {
       "type": "caption",
@@ -764,7 +788,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image13.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 630
     },
     {
       "type": "caption",
@@ -788,7 +814,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image14.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 634
     },
     {
       "type": "caption",
@@ -812,7 +840,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image15.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 626
     },
     {
       "type": "caption",
@@ -858,7 +888,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image16.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 607
     },
     {
       "type": "caption",
@@ -911,7 +943,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image17.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 692
     },
     {
       "type": "caption",
@@ -942,7 +976,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image18.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "caption",
@@ -997,7 +1033,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image19.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 689
     },
     {
       "type": "caption",
@@ -1048,7 +1086,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image20.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 673
     },
     {
       "type": "p",
@@ -1073,7 +1113,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image21.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 428
     },
     {
       "type": "p",
@@ -1105,7 +1147,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image22.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 425
     },
     {
       "type": "p",
@@ -1130,7 +1174,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image23.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     },
     {
       "type": "p",
@@ -1229,7 +1275,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image24.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 633
     },
     {
       "type": "p",
@@ -1295,7 +1343,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image6.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "caption",
@@ -1323,7 +1373,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image7.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 557
     },
     {
       "type": "caption",
@@ -1354,7 +1406,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image25.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 703
     },
     {
       "type": "caption",
@@ -1453,7 +1507,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image26.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 703
     },
     {
       "type": "caption",
@@ -1495,7 +1551,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image27.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 691
     },
     {
       "type": "caption",
@@ -1519,7 +1577,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image28.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "caption",
@@ -1551,7 +1611,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image29.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 696
     },
     {
       "type": "caption",
@@ -1579,7 +1641,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image30.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 696
     },
     {
       "type": "caption",
@@ -1625,7 +1689,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image31.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 706
     },
     {
       "type": "caption",
@@ -1678,7 +1744,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image32.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 668
     },
     {
       "type": "caption",
@@ -1709,7 +1777,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image33.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 656
     },
     {
       "type": "caption",
@@ -1740,7 +1810,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image34.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 611
     },
     {
       "type": "caption",
@@ -1795,7 +1867,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image35.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 704
     },
     {
       "type": "caption",
@@ -1839,7 +1913,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image36.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 566
     },
     {
       "type": "p",
@@ -1878,7 +1954,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image37.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 667
     },
     {
       "type": "p",
@@ -2085,7 +2163,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image38.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 420
     },
     {
       "type": "p",
@@ -2129,7 +2209,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image39.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 433
     },
     {
       "type": "p",
@@ -2161,7 +2243,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image40.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 467
     },
     {
       "type": "p",
@@ -2216,7 +2300,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image41.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 544
     },
     {
       "type": "p",
@@ -2239,7 +2325,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image42.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1248,
+      "h": 497
     },
     {
       "type": "p",
@@ -2289,7 +2377,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image43.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 462
     },
     {
       "type": "p",
@@ -2329,7 +2419,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image44.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 548
     },
     {
       "type": "p",
@@ -2358,7 +2450,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image45.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 461
     },
     {
       "type": "p",
@@ -2390,7 +2484,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image46.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 496
     },
     {
       "type": "p",
@@ -2422,7 +2518,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image47.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 566
     },
     {
       "type": "li",
@@ -2438,7 +2536,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image48.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 474
     },
     {
       "type": "p",
@@ -2483,7 +2583,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image36.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 566
     },
     {
       "type": "p",
@@ -2531,7 +2633,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image37.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 667
     },
     {
       "type": "li",
@@ -2759,7 +2863,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image49.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 406
     },
     {
       "type": "p",
@@ -2833,7 +2939,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image50.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 480
     },
     {
       "type": "p",
@@ -3019,7 +3127,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image51.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 418
     },
     {
       "type": "p",
@@ -3074,7 +3184,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image52.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 418
     },
     {
       "type": "p",
@@ -3097,7 +3209,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image53.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1235,
+      "h": 510
     },
     {
       "type": "p",
@@ -3147,7 +3261,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image54.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 504
     },
     {
       "type": "p",
@@ -3187,7 +3303,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image55.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 474
     },
     {
       "type": "p",
@@ -3216,7 +3334,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image56.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 436
     },
     {
       "type": "p",
@@ -3248,7 +3368,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image57.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 474
     },
     {
       "type": "p",
@@ -3280,7 +3402,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image47.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 566
     },
     {
       "type": "p",
@@ -3305,7 +3429,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image58.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 392
     },
     {
       "type": "p",
@@ -3350,7 +3476,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image59.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 618
     },
     {
       "type": "p",
@@ -3375,7 +3503,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image60.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 661
     },
     {
       "type": "p",
@@ -3400,7 +3530,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image61.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     },
     {
       "type": "p",
@@ -3439,7 +3571,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image62.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 672
     },
     {
       "type": "p",
@@ -3478,7 +3612,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image63.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 680
     },
     {
       "type": "p",
@@ -3515,7 +3651,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image64.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 699
     },
     {
       "type": "p",
@@ -3540,7 +3678,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image65.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "p",
@@ -3579,7 +3719,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image66.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 634
     },
     {
       "type": "p",
@@ -3658,7 +3800,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image67.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 532
     },
     {
       "type": "p",
@@ -3710,7 +3854,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image59.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 618
     },
     {
       "type": "p",
@@ -3742,7 +3888,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image60.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 661
     },
     {
       "type": "p",
@@ -3767,7 +3915,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image68.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 701
     },
     {
       "type": "p",
@@ -3806,7 +3956,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image69.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     },
     {
       "type": "p",
@@ -3838,7 +3990,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image70.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "p",
@@ -3959,7 +4113,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image70.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "p",
@@ -3991,7 +4147,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image71.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 704
     },
     {
       "type": "p",
@@ -4034,7 +4192,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image72.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "p",
@@ -4066,7 +4226,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image73.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 704
     },
     {
       "type": "p",
@@ -4098,7 +4260,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image74.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "p",
@@ -4123,7 +4287,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image75.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "p",
@@ -4167,7 +4333,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image76.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 701
     },
     {
       "type": "p",
@@ -4206,7 +4374,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image77.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 637
     },
     {
       "type": "p",
@@ -4258,7 +4428,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image78.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "p",
@@ -4290,7 +4462,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image79.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 577
     },
     {
       "type": "p",
@@ -4331,7 +4505,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image80.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "li",
@@ -4416,7 +4592,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image81.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -4552,7 +4730,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image82.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 701
     },
     {
       "type": "li",
@@ -4602,7 +4782,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image83.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 661
     },
     {
       "type": "li",
@@ -4634,7 +4816,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image84.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "li",
@@ -4666,7 +4850,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image85.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 701
     },
     {
       "type": "li",
@@ -4695,7 +4881,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image86.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     },
     {
       "type": "li",
@@ -4741,7 +4929,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image87.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 705
     },
     {
       "type": "h2",
@@ -4800,7 +4990,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image88.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 696
     },
     {
       "type": "li",
@@ -4903,7 +5095,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image89.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 699
     },
     {
       "type": "li",
@@ -4991,7 +5185,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image90.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     },
     {
       "type": "li",
@@ -5023,7 +5219,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image91.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 701
     },
     {
       "type": "li",
@@ -5055,7 +5253,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image92.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 698
     },
     {
       "type": "li",
@@ -5185,7 +5385,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image93.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 521
     },
     {
       "type": "li",
@@ -5242,7 +5444,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image94.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 557
     },
     {
       "type": "li",
@@ -5292,7 +5496,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-accounts-payable/image95.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 531
     }
   ]
 }

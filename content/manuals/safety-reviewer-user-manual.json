@@ -97,7 +97,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image1.webp",
-      "alt": "Step 1: OPEX, Stock, and Safety - Site or Safety - Admin in the sidebar"
+      "alt": "Step 1: OPEX, Stock, and Safety - Site or Safety - Admin in the sidebar",
+      "w": 1400,
+      "h": 886
     },
     {
       "type": "p",
@@ -128,7 +130,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image2.webp",
-      "alt": "Step 2: a Pending Review request number in the list"
+      "alt": "Step 2: a Pending Review request number in the list",
+      "w": 1400,
+      "h": 886
     },
     {
       "type": "p",
@@ -152,7 +156,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image3.webp",
-      "alt": "Step 3: request details and Request Items to review"
+      "alt": "Step 3: request details and Request Items to review",
+      "w": 1400,
+      "h": 886
     },
     {
       "type": "p",
@@ -166,7 +172,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image4.webp",
-      "alt": "Step 4: Send to Safety Department button"
+      "alt": "Step 4: Send to Safety Department button",
+      "w": 1400,
+      "h": 886
     },
     {
       "type": "p",
@@ -197,7 +205,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image5.webp",
-      "alt": "Step 5: confirming in the Send to Safety Department window"
+      "alt": "Step 5: confirming in the Send to Safety Department window",
+      "w": 1400,
+      "h": 886
     },
     {
       "type": "p",
@@ -242,7 +252,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image6.webp",
-      "alt": "Step 6: confirmation message and the Send for Approval button"
+      "alt": "Step 6: confirmation message and the Send for Approval button",
+      "w": 1400,
+      "h": 886
     },
     {
       "type": "h3",
@@ -269,7 +281,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image7.webp",
-      "alt": "C1: Send Back for Correction button"
+      "alt": "C1: Send Back for Correction button",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -300,7 +314,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image8.webp",
-      "alt": "C2a and C2b: Reason / remarks and the Submit button"
+      "alt": "C2a and C2b: Reason / remarks and the Submit button",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -345,7 +361,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image9.webp",
-      "alt": "C3: Status is Correction and Edit Mode is enabled"
+      "alt": "C3: Status is Correction and Edit Mode is enabled",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "h2",
@@ -384,7 +402,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image10.webp",
-      "alt": "Step 1: View Request Form button"
+      "alt": "Step 1: View Request Form button",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -415,7 +435,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image11.webp",
-      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer"
+      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer",
+      "w": 1400,
+      "h": 582
     },
     {
       "type": "h3",
@@ -437,7 +459,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image12.webp",
-      "alt": "Step 1: Attachments icon"
+      "alt": "Step 1: Attachments icon",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -461,7 +485,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image13.webp",
-      "alt": "Step 2: Upload files in the Attachments panel"
+      "alt": "Step 2: Upload files in the Attachments panel",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "h3",
@@ -495,7 +521,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image14.webp",
-      "alt": "Step 1: Activities icon"
+      "alt": "Step 1: Activities icon",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -533,7 +561,9 @@
     {
       "type": "image",
       "src": "/manual-images/safety-reviewer-user-manual/image15.webp",
-      "alt": "Steps 2a and 2b: comment box and Send button"
+      "alt": "Steps 2a and 2b: comment box and Send button",
+      "w": 1400,
+      "h": 776
     }
   ]
 }

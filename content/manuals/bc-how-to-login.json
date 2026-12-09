@@ -29,7 +29,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-how-to-login/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 639,
+      "h": 525
     },
     {
       "type": "p",
@@ -42,7 +44,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-how-to-login/image2.webp",
-      "alt": ""
+      "alt": "",
+      "w": 471,
+      "h": 368
     },
     {
       "type": "p",
@@ -55,7 +59,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-how-to-login/image3.webp",
-      "alt": ""
+      "alt": "",
+      "w": 471,
+      "h": 380
     },
     {
       "type": "p",
@@ -68,7 +74,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-how-to-login/image4.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 712
     }
   ]
 }

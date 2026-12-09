@@ -39,7 +39,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 691
     },
     {
       "type": "li",
@@ -59,7 +61,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image2.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     },
     {
       "type": "li",
@@ -103,7 +107,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image3.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 644
     },
     {
       "type": "li",
@@ -126,7 +132,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image4.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 641
     },
     {
       "type": "h2",
@@ -151,7 +159,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image5.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -171,7 +181,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image6.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 681
     },
     {
       "type": "li",
@@ -191,7 +203,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image7.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 688
     },
     {
       "type": "li",
@@ -228,7 +242,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image8.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -255,7 +271,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image9.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 677
     },
     {
       "type": "li",
@@ -296,7 +314,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image10.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 680
     },
     {
       "type": "li",
@@ -330,7 +350,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image11.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 665
     },
     {
       "type": "li",
@@ -346,7 +368,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image12.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 675
     },
     {
       "type": "li",
@@ -362,7 +386,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image13.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 666
     },
     {
       "type": "li",
@@ -392,7 +418,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image14.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 655
     },
     {
       "type": "li",
@@ -412,7 +440,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image15.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "li",
@@ -435,7 +465,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image16.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 669
     },
     {
       "type": "li",
@@ -451,7 +483,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image17.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 669
     },
     {
       "type": "h2",
@@ -472,7 +506,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image18.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 671
     },
     {
       "type": "li",
@@ -488,7 +524,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image19.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 677
     },
     {
       "type": "li",
@@ -504,7 +542,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image20.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 495
     },
     {
       "type": "h2",
@@ -529,7 +569,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image21.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "li",
@@ -549,7 +591,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image22.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 677
     },
     {
       "type": "li",
@@ -569,7 +613,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image23.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 691
     },
     {
       "type": "li",
@@ -589,7 +635,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image24.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -609,7 +657,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image25.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -636,7 +686,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image26.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 662
     },
     {
       "type": "li",
@@ -652,7 +704,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image27.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 689
     },
     {
       "type": "h2",
@@ -684,7 +738,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image28.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -704,7 +760,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image29.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 696
     },
     {
       "type": "li",
@@ -720,7 +778,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image30.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 690
     },
     {
       "type": "li",
@@ -755,7 +815,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image31.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "li",
@@ -775,7 +837,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image32.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "li",
@@ -795,7 +859,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image33.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 691
     },
     {
       "type": "li",
@@ -818,7 +884,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image34.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 583
     },
     {
       "type": "li",
@@ -838,7 +906,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image35.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 583
     },
     {
       "type": "li",
@@ -858,7 +928,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image36.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 581
     },
     {
       "type": "li",
@@ -878,7 +950,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image37.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 671
     },
     {
       "type": "li",
@@ -901,7 +975,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image38.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 677
     },
     {
       "type": "li",
@@ -921,7 +997,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image39.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "p",
@@ -938,7 +1016,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image40.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 696
     },
     {
       "type": "li",
@@ -958,7 +1038,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image41.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 671
     },
     {
       "type": "li",
@@ -981,7 +1063,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image42.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 689
     },
     {
       "type": "li",
@@ -1001,7 +1085,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image43.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 689
     },
     {
       "type": "li",
@@ -1021,7 +1107,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image44.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -1037,7 +1125,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image45.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 690
     },
     {
       "type": "li",
@@ -1057,7 +1147,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image46.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 692
     },
     {
       "type": "li",
@@ -1077,7 +1169,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image47.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 681
     },
     {
       "type": "li",
@@ -1097,7 +1191,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image48.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "li",
@@ -1117,7 +1213,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image49.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 680
     },
     {
       "type": "h2",
@@ -1145,7 +1243,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image50.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 690
     },
     {
       "type": "li",
@@ -1173,12 +1273,16 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image51.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 692
     },
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image52.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 677
     },
     {
       "type": "li",
@@ -1198,7 +1302,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image53.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 678
     },
     {
       "type": "li",
@@ -1214,7 +1320,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image54.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 681
     },
     {
       "type": "li",
@@ -1230,7 +1338,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image55.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "h2",
@@ -1265,7 +1375,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image56.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 693
     },
     {
       "type": "li",
@@ -1281,7 +1393,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image57.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 674
     },
     {
       "type": "li",
@@ -1301,7 +1415,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image58.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -1354,7 +1470,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image59.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 691
     },
     {
       "type": "h2",
@@ -1389,7 +1507,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image56.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 693
     },
     {
       "type": "li",
@@ -1409,7 +1529,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image60.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 676
     },
     {
       "type": "li",
@@ -1425,7 +1547,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image61.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 694
     },
     {
       "type": "li",
@@ -1441,7 +1565,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image62.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 672
     },
     {
       "type": "li",
@@ -1457,7 +1583,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image63.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 684
     },
     {
       "type": "li",
@@ -1473,7 +1601,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image64.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 681
     },
     {
       "type": "li",
@@ -1493,7 +1623,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image65.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -1513,7 +1645,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image66.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 662
     },
     {
       "type": "li",
@@ -1529,7 +1663,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image67.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 697
     },
     {
       "type": "h2",
@@ -1564,7 +1700,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image68.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 683
     },
     {
       "type": "li",
@@ -1580,7 +1718,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image69.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 678
     },
     {
       "type": "li",
@@ -1603,7 +1743,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image70.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -1691,7 +1833,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image71.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 688
     },
     {
       "type": "li",
@@ -1718,7 +1862,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image72.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 684
     },
     {
       "type": "li",
@@ -1734,7 +1880,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image73.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 675
     },
     {
       "type": "li",
@@ -1750,7 +1898,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image74.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "li",
@@ -1766,7 +1916,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image75.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "li",
@@ -1803,7 +1955,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image76.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -1826,7 +1980,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image77.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 683
     },
     {
       "type": "li",
@@ -1842,7 +1998,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image78.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -1858,7 +2016,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image79.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 592
     },
     {
       "type": "li",
@@ -1878,7 +2038,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image80.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 592
     },
     {
       "type": "h2",
@@ -1965,7 +2127,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image81.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 533
     },
     {
       "type": "li",
@@ -1981,7 +2145,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image82.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 680
     },
     {
       "type": "li",
@@ -2004,7 +2170,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image83.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -2020,7 +2188,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image84.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -2036,7 +2206,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image85.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -2052,7 +2224,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image86.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 684
     },
     {
       "type": "h2",
@@ -2114,7 +2288,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image87.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 690
     },
     {
       "type": "li",
@@ -2137,7 +2313,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image88.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 689
     },
     {
       "type": "li",
@@ -2153,7 +2331,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image89.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "h2",
@@ -2174,7 +2354,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image90.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -2190,7 +2372,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image91.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -2206,7 +2390,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image92.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -2226,7 +2412,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image93.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "li",
@@ -2242,7 +2430,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image94.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "li",
@@ -2258,7 +2448,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image95.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 684
     },
     {
       "type": "li",
@@ -2274,7 +2466,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image96.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "li",
@@ -2290,7 +2484,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image97.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     },
     {
       "type": "li",
@@ -2306,7 +2502,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image98.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -2322,7 +2520,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image99.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 765
     },
     {
       "type": "h2",
@@ -2343,7 +2543,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image100.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "li",
@@ -2414,7 +2616,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image101.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 681
     },
     {
       "type": "li",
@@ -2485,7 +2689,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image102.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 689
     },
     {
       "type": "li",
@@ -2501,7 +2707,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image103.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 693
     },
     {
       "type": "li",
@@ -2517,7 +2725,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-general-ledger/image104.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     }
   ]
 }

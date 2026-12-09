@@ -58,12 +58,16 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 14,
+      "h": 13
     },
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image2.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 906,
+      "h": 321
     },
     {
       "type": "li",
@@ -97,7 +101,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image3.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 1400,
+      "h": 284
     },
     {
       "type": "h2",
@@ -151,12 +157,16 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 14,
+      "h": 13
     },
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image2.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 906,
+      "h": 321
     },
     {
       "type": "li",
@@ -186,7 +196,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image4.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 1400,
+      "h": 221
     },
     {
       "type": "li",
@@ -202,7 +214,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image5.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 504,
+      "h": 475
     },
     {
       "type": "li",
@@ -218,7 +232,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image6.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 509,
+      "h": 478
     },
     {
       "type": "li",
@@ -234,7 +250,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image7.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 500,
+      "h": 464
     },
     {
       "type": "li",
@@ -250,7 +268,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image8.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 486,
+      "h": 472
     },
     {
       "type": "h2",
@@ -282,7 +302,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-consolidation/image9.webp",
-      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect."
+      "alt": "A screenshot of a computer\n\nAI-generated content may be incorrect.",
+      "w": 1283,
+      "h": 285
     }
   ]
 }

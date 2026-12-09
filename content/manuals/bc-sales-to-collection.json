@@ -29,7 +29,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image1.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "p",
@@ -42,7 +44,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image2.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 663
     },
     {
       "type": "p",
@@ -114,7 +118,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image3.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 547
     },
     {
       "type": "li",
@@ -149,7 +155,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image4.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "p",
@@ -214,7 +222,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image5.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 661
     },
     {
       "type": "li",
@@ -249,7 +259,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image6.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 673
     },
     {
       "type": "p",
@@ -262,7 +274,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image7.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "h2",
@@ -280,7 +294,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image8.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "p",
@@ -293,7 +309,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image9.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 644
     },
     {
       "type": "p",
@@ -306,7 +324,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image10.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 674
     },
     {
       "type": "p",
@@ -319,7 +339,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image11.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "p",
@@ -332,7 +354,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image12.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 699
     },
     {
       "type": "p",
@@ -345,7 +369,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image13.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 707
     },
     {
       "type": "p",
@@ -358,7 +384,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image14.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 690
     },
     {
       "type": "p",
@@ -371,7 +399,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image15.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 694
     },
     {
       "type": "p",
@@ -384,7 +414,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image16.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 675
     },
     {
       "type": "p",
@@ -397,7 +429,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image17.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 694
     },
     {
       "type": "p",
@@ -410,7 +444,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image18.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "p",
@@ -423,7 +459,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image19.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 707
     },
     {
       "type": "h2",
@@ -444,7 +482,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image20.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "li",
@@ -460,7 +500,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image21.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 664
     },
     {
       "type": "li",
@@ -476,7 +518,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image22.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 671
     },
     {
       "type": "li",
@@ -492,12 +536,16 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image23.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 683
     },
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image24.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 689
     },
     {
       "type": "li",
@@ -513,7 +561,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image25.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 688
     },
     {
       "type": "li",
@@ -529,7 +579,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image26.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 688
     },
     {
       "type": "h2",
@@ -550,7 +602,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image27.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 628
     },
     {
       "type": "li",
@@ -566,7 +620,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image28.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 476
     },
     {
       "type": "li",
@@ -582,7 +638,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image29.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 702
     },
     {
       "type": "li",
@@ -642,7 +700,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image30.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 562
     },
     {
       "type": "li",
@@ -746,7 +806,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image31.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 794
     },
     {
       "type": "h2",
@@ -764,7 +826,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image32.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 712
     },
     {
       "type": "p",
@@ -777,7 +841,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image33.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     },
     {
       "type": "p",
@@ -790,7 +856,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image34.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 408
     },
     {
       "type": "p",
@@ -803,7 +871,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image35.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 581
     },
     {
       "type": "p",
@@ -816,7 +886,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image36.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 395
     },
     {
       "type": "p",
@@ -845,7 +917,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image37.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 563
     },
     {
       "type": "p",
@@ -858,7 +932,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image38.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 351
     },
     {
       "type": "p",
@@ -871,7 +947,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image39.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "p",
@@ -884,7 +962,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image40.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 701
     },
     {
       "type": "p",
@@ -897,7 +977,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image41.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "h2",
@@ -918,7 +1000,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image42.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 699
     },
     {
       "type": "li",
@@ -934,7 +1018,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image43.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 668
     },
     {
       "type": "li",
@@ -950,7 +1036,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image44.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     },
     {
       "type": "li",
@@ -966,7 +1054,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image45.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "li",
@@ -982,7 +1072,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image46.webp",
-      "alt": ""
+      "alt": "",
+      "w": 769,
+      "h": 286
     },
     {
       "type": "h2",
@@ -1003,7 +1095,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image42.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 699
     },
     {
       "type": "p",
@@ -1016,7 +1110,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image47.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 668
     },
     {
       "type": "li",
@@ -1053,7 +1149,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image48.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 679
     },
     {
       "type": "p",
@@ -1095,7 +1193,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image49.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "li",
@@ -1119,12 +1219,16 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image50.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 691
     },
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image51.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 687
     },
     {
       "type": "h2",
@@ -1142,7 +1246,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image52.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 673
     },
     {
       "type": "p",
@@ -1155,7 +1261,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image53.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 629
     },
     {
       "type": "p",
@@ -1175,7 +1283,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image54.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 676
     },
     {
       "type": "p",
@@ -1259,7 +1369,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image55.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "p",
@@ -1305,7 +1417,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image56.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "li",
@@ -1321,7 +1435,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image57.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "li",
@@ -1337,7 +1453,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image58.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 690
     },
     {
       "type": "h2",
@@ -1355,7 +1473,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image59.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 696
     },
     {
       "type": "p",
@@ -1368,12 +1488,16 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image60.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 580
     },
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image61.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 671
     },
     {
       "type": "p",
@@ -1461,7 +1585,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image62.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 585
     },
     {
       "type": "p",
@@ -1474,7 +1600,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image63.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 535
     },
     {
       "type": "p",
@@ -1487,7 +1615,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image64.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 580
     },
     {
       "type": "p",
@@ -1500,7 +1630,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image65.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 677
     },
     {
       "type": "p",
@@ -1513,7 +1645,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image66.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 614
     },
     {
       "type": "p",
@@ -1526,7 +1660,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image67.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 664
     },
     {
       "type": "p",
@@ -1539,7 +1675,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image68.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 682
     },
     {
       "type": "h2",
@@ -1560,7 +1698,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image69.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 691
     },
     {
       "type": "li",
@@ -1576,7 +1716,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image70.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 578
     },
     {
       "type": "li",
@@ -1625,7 +1767,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image71.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 578
     },
     {
       "type": "li",
@@ -1656,7 +1800,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image72.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "h2",
@@ -1677,7 +1823,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image73.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 685
     },
     {
       "type": "li",
@@ -1693,7 +1841,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image74.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 678
     },
     {
       "type": "li",
@@ -1709,7 +1859,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image75.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 677
     },
     {
       "type": "li",
@@ -1791,7 +1943,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image76.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 686
     },
     {
       "type": "li",
@@ -1807,7 +1961,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image77.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 700
     },
     {
       "type": "h2",
@@ -1828,7 +1984,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image78.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 646
     },
     {
       "type": "li",
@@ -1844,7 +2002,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image79.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 442
     },
     {
       "type": "li",
@@ -1860,7 +2020,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image80.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 601
     },
     {
       "type": "li",
@@ -1876,7 +2038,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image81.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 365
     },
     {
       "type": "li",
@@ -1899,7 +2063,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image82.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 511
     },
     {
       "type": "li",
@@ -1926,7 +2092,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image83.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 607
     },
     {
       "type": "li",
@@ -1946,7 +2114,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image84.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 483
     },
     {
       "type": "li",
@@ -1962,7 +2132,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image85.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 483
     },
     {
       "type": "li",
@@ -1989,7 +2161,9 @@
     {
       "type": "image",
       "src": "/manual-images/bc-sales-to-collection/image86.webp",
-      "alt": ""
+      "alt": "",
+      "w": 1400,
+      "h": 695
     }
   ]
 }

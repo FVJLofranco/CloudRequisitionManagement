@@ -12,7 +12,7 @@ export type Block =
   | { type: "li"; ordered: boolean; level: number; label: string; runs: Run[] }
   | { type: "caption"; runs: Run[] }
   | { type: "table"; rows: Run[][][][] }
-  | { type: "image"; src: string; alt: string };
+  | { type: "image"; src: string; alt: string; w?: number; h?: number };
 
 export type Manual = {
   slug: string;

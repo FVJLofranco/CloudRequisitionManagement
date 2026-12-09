@@ -54,7 +54,7 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
         </H>,
       );
     } else if (b.type === "image") {
-      out.push(<ZoomImage key={i} src={b.src} alt={b.alt} />);
+      out.push(<ZoomImage key={i} src={b.src} alt={b.alt} w={b.w} h={b.h} />);
     } else if (b.type === "caption") {
       out.push(
         <p key={i} className="caption">

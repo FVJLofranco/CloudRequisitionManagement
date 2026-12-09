@@ -69,7 +69,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image1.webp",
-      "alt": "Step 1: Pending Approval card on the Approver Dashboard"
+      "alt": "Step 1: Pending Approval card on the Approver Dashboard",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -93,7 +95,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image2.webp",
-      "alt": "Step 2: a request number in the Request List"
+      "alt": "Step 2: a request number in the Request List",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -159,7 +163,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image3.webp",
-      "alt": "Step 4: Approve button"
+      "alt": "Step 4: Approve button",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -204,7 +210,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image4.webp",
-      "alt": "Steps 5a and 5b: Approved the request activity and the Approved status"
+      "alt": "Steps 5a and 5b: Approved the request activity and the Approved status",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "h4",
@@ -231,7 +239,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image5.webp",
-      "alt": "R1: Reject button"
+      "alt": "R1: Reject button",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -262,7 +272,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image6.webp",
-      "alt": "R2a and R2b: Reason / remarks and the OK button"
+      "alt": "R2a and R2b: Reason / remarks and the OK button",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -307,7 +319,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image7.webp",
-      "alt": "R3a and R3b: rejected activity with the reason, and the Rejected status"
+      "alt": "R3a and R3b: rejected activity with the reason, and the Rejected status",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "h2",
@@ -351,7 +365,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image8.webp",
-      "alt": "Step 1: Pending Approval card under Requisition (Travel)"
+      "alt": "Step 1: Pending Approval card under Requisition (Travel)",
+      "w": 1142,
+      "h": 631
     },
     {
       "type": "p",
@@ -375,7 +391,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image9.webp",
-      "alt": "Step 2: a travel request number in the Request List"
+      "alt": "Step 2: a travel request number in the Request List",
+      "w": 1142,
+      "h": 631
     },
     {
       "type": "p",
@@ -413,7 +431,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image10.webp",
-      "alt": "Step 3: Approve button"
+      "alt": "Step 3: Approve button",
+      "w": 1142,
+      "h": 631
     },
     {
       "type": "p",
@@ -458,7 +478,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image11.webp",
-      "alt": "Steps 4a and 4b: Approved the request activity and the Approved status"
+      "alt": "Steps 4a and 4b: Approved the request activity and the Approved status",
+      "w": 1142,
+      "h": 631
     },
     {
       "type": "h4",
@@ -485,7 +507,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image12.webp",
-      "alt": "R1: Reject button"
+      "alt": "R1: Reject button",
+      "w": 1150,
+      "h": 270
     },
     {
       "type": "p",
@@ -516,7 +540,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image13.webp",
-      "alt": "R2a and R2b: Reason / remarks and the OK button"
+      "alt": "R2a and R2b: Reason / remarks and the OK button",
+      "w": 600,
+      "h": 351
     },
     {
       "type": "p",
@@ -561,7 +587,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image14.webp",
-      "alt": "R3a and R3b: rejected activity with the reason, and the Rejected status"
+      "alt": "R3a and R3b: rejected activity with the reason, and the Rejected status",
+      "w": 1150,
+      "h": 431
     },
     {
       "type": "h2",
@@ -605,7 +633,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image15.webp",
-      "alt": "Step 1: Pending Approval card under Purchase Quote Worksheet"
+      "alt": "Step 1: Pending Approval card under Purchase Quote Worksheet",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -636,7 +666,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image16.webp",
-      "alt": "Step 2: a worksheet number in the Purchase Quote Worksheet list"
+      "alt": "Step 2: a worksheet number in the Purchase Quote Worksheet list",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -719,7 +751,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image17.webp",
-      "alt": "A1 and A2: Home and Select All Cheapest"
+      "alt": "A1 and A2: Home and Select All Cheapest",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -746,7 +780,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image18.webp",
-      "alt": "A3: the cheapest quotation message and the OK button"
+      "alt": "A3: the cheapest quotation message and the OK button",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -759,7 +795,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image19.webp",
-      "alt": "A4: the selected cheapest quote in green"
+      "alt": "A4: the selected cheapest quote in green",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -790,7 +828,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image20.webp",
-      "alt": "B1 and B2: Home and Select All Fastest"
+      "alt": "B1 and B2: Home and Select All Fastest",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -817,7 +857,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image21.webp",
-      "alt": "B3: the fastest quotation message and the OK button"
+      "alt": "B3: the fastest quotation message and the OK button",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -830,7 +872,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image22.webp",
-      "alt": "B4: the selected fastest quote in green"
+      "alt": "B4: the selected fastest quote in green",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -854,7 +898,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image23.webp",
-      "alt": "C: the Select boxes"
+      "alt": "C: the Select boxes",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -897,7 +943,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image24.webp",
-      "alt": "Steps 4a and 4b: Approval and Approve"
+      "alt": "Steps 4a and 4b: Approval and Approve",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -928,7 +976,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image25.webp",
-      "alt": "The message shown when a line has no selected quotation"
+      "alt": "The message shown when a line has no selected quotation",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "p",
@@ -959,7 +1009,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image26.webp",
-      "alt": "Step 5: Status is Released"
+      "alt": "Step 5: Status is Released",
+      "w": 1150,
+      "h": 631
     },
     {
       "type": "h4",
@@ -991,7 +1043,9 @@
     {
       "type": "image",
       "src": "/manual-images/approver-user-manual/image27.webp",
-      "alt": "R1 and R2: Approval and Reject"
+      "alt": "R1 and R2: Approval and Reject",
+      "w": 1150,
+      "h": 631
     }
   ]
 }

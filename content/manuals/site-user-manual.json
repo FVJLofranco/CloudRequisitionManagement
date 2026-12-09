@@ -67,7 +67,9 @@
     {
       "type": "image",
       "src": "/manual-images/site-user-manual/image1.webp",
-      "alt": "Step 1: a Packing List in the FOR RECEIVING card"
+      "alt": "Step 1: a Packing List in the FOR RECEIVING card",
+      "w": 317,
+      "h": 477
     },
     {
       "type": "h3",
@@ -141,7 +143,9 @@
     {
       "type": "image",
       "src": "/manual-images/site-user-manual/image2.webp",
-      "alt": "Steps 1 and 2: Packing No. in the Packing List report"
+      "alt": "Steps 1 and 2: Packing No. in the Packing List report",
+      "w": 777,
+      "h": 616
     },
     {
       "type": "p",
@@ -186,7 +190,9 @@
     {
       "type": "image",
       "src": "/manual-images/site-user-manual/image3.webp",
-      "alt": "Step 3: Status and Request No. on the Packing List page"
+      "alt": "Step 3: Status and Request No. on the Packing List page",
+      "w": 982,
+      "h": 496
     },
     {
       "type": "h2",
@@ -213,7 +219,9 @@
     {
       "type": "image",
       "src": "/manual-images/site-user-manual/image4.webp",
-      "alt": "Step 1: Receive Requested Items button"
+      "alt": "Step 1: Receive Requested Items button",
+      "w": 991,
+      "h": 557
     },
     {
       "type": "p",
@@ -284,7 +292,9 @@
     {
       "type": "image",
       "src": "/manual-images/site-user-manual/image5.webp",
-      "alt": "Steps 2 to 4: Packing List No., Qty To Receive, Qty Received and the Receive button"
+      "alt": "Steps 2 to 4: Packing List No., Qty To Receive, Qty Received and the Receive button",
+      "w": 1056,
+      "h": 407
     },
     {
       "type": "p",
@@ -315,7 +325,9 @@
     {
       "type": "image",
       "src": "/manual-images/site-user-manual/image6.webp",
-      "alt": "Step 5: Qty Received updated under Request Items"
+      "alt": "Step 5: Qty Received updated under Request Items",
+      "w": 866,
+      "h": 187
     }
   ]
 }

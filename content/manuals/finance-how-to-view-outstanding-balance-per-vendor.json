@@ -61,7 +61,9 @@
     {
       "type": "image",
       "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/f47d41aec229a1a71f3783373826ff427fc8fcfd.webp",
-      "alt": "Step 1: Vendors on the Home page"
+      "alt": "Step 1: Vendors on the Home page",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -118,7 +120,9 @@
     {
       "type": "image",
       "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/35ed39bfea92039f94af7a45e675836207d357df.webp",
-      "alt": "Steps 2a to 2c: more options, Reports, and Financial Management"
+      "alt": "Steps 2a to 2c: more options, Reports, and Financial Management",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -132,7 +136,9 @@
     {
       "type": "image",
       "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/8d06cc951877d7abe68ef2677fec72069e9bb254.webp",
-      "alt": "Step 3: Vendor - Trial Balance in the Financial Management menu"
+      "alt": "Step 3: Vendor - Trial Balance in the Financial Management menu",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -163,7 +169,9 @@
     {
       "type": "image",
       "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/1addc9d5d60128b3f8f01db85437099b58e84df4.webp",
-      "alt": "Step 4a: the No. filter"
+      "alt": "Step 4a: the No. filter",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -197,7 +205,9 @@
     {
       "type": "image",
       "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/55b757cf7e1e12522d2c16517fe78cacbcfba145.webp",
-      "alt": "Steps 4b and 4c: Date Filter and Preview & Close"
+      "alt": "Steps 4b and 4c: Date Filter and Preview & Close",
+      "w": 1400,
+      "h": 768
     },
     {
       "type": "p",
@@ -269,7 +279,9 @@
     {
       "type": "image",
       "src": "/manual-images/finance-how-to-view-outstanding-balance-per-vendor/3b5b46c5a637dfc062c46d8c4e3ecd3a9e828184.webp",
-      "alt": "Step 5: the Ending Balance column in the report"
+      "alt": "Step 5: the Ending Balance column in the report",
+      "w": 1400,
+      "h": 731
     }
   ]
 }

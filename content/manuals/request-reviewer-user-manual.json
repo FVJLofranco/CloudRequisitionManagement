@@ -111,7 +111,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image1.webp",
-      "alt": "Step 1: OPEX, Stock and Consumables in the sidebar; CAPEX request types above"
+      "alt": "Step 1: OPEX, Stock and Consumables in the sidebar; CAPEX request types above",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -142,7 +144,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image2.webp",
-      "alt": "Step 2: a Pending Review request number in the list"
+      "alt": "Step 2: a Pending Review request number in the list",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -166,7 +170,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image3.webp",
-      "alt": "Step 3: request details and Request Items to review"
+      "alt": "Step 3: request details and Request Items to review",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -180,7 +186,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image4.webp",
-      "alt": "Step 4: Send for Approval button"
+      "alt": "Step 4: Send for Approval button",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -197,12 +205,16 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image5.webp",
-      "alt": "Step 5a: approver dropdown"
+      "alt": "Step 5a: approver dropdown",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image6.webp",
-      "alt": "Step 5b: selecting the approver"
+      "alt": "Step 5b: selecting the approver",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -226,7 +238,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image7.webp",
-      "alt": "Approver list for a request type without a preconfigured approver"
+      "alt": "Approver list for a request type without a preconfigured approver",
+      "w": 423,
+      "h": 430
     },
     {
       "type": "p",
@@ -240,7 +254,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image8.webp",
-      "alt": "Step 6: OK button"
+      "alt": "Step 6: OK button",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -285,7 +301,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image9.webp",
-      "alt": "Step 7: Status is Pending Approval and the Approver is filled in"
+      "alt": "Step 7: Status is Pending Approval and the Approver is filled in",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "h2",
@@ -329,7 +347,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image13.webp",
-      "alt": "Steps 1a and 1b: the menu and Change Location"
+      "alt": "Steps 1a and 1b: the menu and Change Location",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -353,7 +373,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image14.webp",
-      "alt": "Step 2a: Select a location dropdown"
+      "alt": "Step 2a: Select a location dropdown",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -370,7 +392,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image15.webp",
-      "alt": "Steps 2b and 3: selected location and the Request Change button"
+      "alt": "Steps 2b and 3: selected location and the Request Change button",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "h2",
@@ -409,7 +433,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image16.webp",
-      "alt": "Step 1: View Request Form button"
+      "alt": "Step 1: View Request Form button",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -440,7 +466,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image17.webp",
-      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer"
+      "alt": "Steps 2a and 2b: Download and Print in the PDF viewer",
+      "w": 1400,
+      "h": 582
     },
     {
       "type": "h3",
@@ -462,7 +490,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image18.webp",
-      "alt": "Step 1: Attachments icon"
+      "alt": "Step 1: Attachments icon",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -486,7 +516,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image19.webp",
-      "alt": "Step 2: Upload files in the Attachments panel"
+      "alt": "Step 2: Upload files in the Attachments panel",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "h3",
@@ -520,7 +552,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image20.webp",
-      "alt": "Step 1: Activities icon"
+      "alt": "Step 1: Activities icon",
+      "w": 1400,
+      "h": 776
     },
     {
       "type": "p",
@@ -558,7 +592,9 @@
     {
       "type": "image",
       "src": "/manual-images/request-reviewer-user-manual/image21.webp",
-      "alt": "Steps 2a and 2b: comment box and Send button"
+      "alt": "Steps 2a and 2b: comment box and Send button",
+      "w": 1400,
+      "h": 776
     }
   ]
 }

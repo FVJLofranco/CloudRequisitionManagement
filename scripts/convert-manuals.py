@@ -110,6 +110,7 @@ class Converter:
         shutil.rmtree(self.imgdir, ignore_errors=True)
         os.makedirs(self.imgdir, exist_ok=True)
         self.used = {}
+        self.dims = {}
 
     def runs_of(self, p):
         out = []
@@ -157,7 +158,9 @@ class Converter:
             rid = blip.get(R + 'embed')
             if rid not in self.rels:
                 continue
-            src = 'word/' + self.rels[rid][0].lstrip('/').replace('word/', '', 1)
+            tgt = self.rels[rid][0]
+            # relative targets live under word/; absolute ones ("/media/x.png", from some editors) are package-root paths
+            src = tgt.lstrip('/') if tgt.startswith('/') and tgt.lstrip('/') in self.z.namelist() else 'word/' + tgt.lstrip('/').replace('word/', '', 1)
             if not src.lower().endswith(IMG_EXT) or src not in self.z.namelist():
                 continue
             if src not in self.used:
@@ -168,6 +171,7 @@ class Converter:
                     im = Image.open(io.BytesIO(data))
                     if im.width > MAX_W:
                         im = im.resize((MAX_W, round(im.height * MAX_W / im.width)), Image.LANCZOS)
+                    self.dims[src] = im.size
                     buf = io.BytesIO()
                     im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB').save(buf, 'WEBP', quality=80)
                     data, fn = buf.getvalue(), os.path.splitext(fn)[0] + '.webp'
@@ -178,7 +182,10 @@ class Converter:
             for d in p.iter(WP + 'docPr'):
                 alt = (d.get('descr') or '').strip()
                 break
-            res.append({'type': 'image', 'src': f'/manual-images/{self.slug}/{self.used[src]}', 'alt': alt})
+            blk = {'type': 'image', 'src': f'/manual-images/{self.slug}/{self.used[src]}', 'alt': alt}
+            if src in self.dims:  # width/height let the browser reserve space, so #anchor links land correctly
+                blk['w'], blk['h'] = self.dims[src]
+            res.append(blk)
         return res
 
     def list_info(self, p, style):

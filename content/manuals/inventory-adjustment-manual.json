@@ -88,7 +88,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image1.webp",
-      "alt": "Steps 1a to 1c: search icon, search box, Item Journals"
+      "alt": "Steps 1a to 1c: search icon, search box, Item Journals",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -126,7 +128,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image2.webp",
-      "alt": "Steps 2a and 2b: batch and OK"
+      "alt": "Steps 2a and 2b: batch and OK",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -169,7 +173,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image3.webp",
-      "alt": "Step 3: Positive Adjmt. under Entry Type"
+      "alt": "Step 3: Positive Adjmt. under Entry Type",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -242,7 +248,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image4.webp",
-      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity"
+      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -266,7 +274,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image5.webp",
-      "alt": "Step 5: Unit Amount"
+      "alt": "Step 5: Unit Amount",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -297,7 +307,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image6.webp",
-      "alt": "Steps 6a and 6b: Post and Yes"
+      "alt": "Steps 6a and 6b: Post and Yes",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -328,7 +340,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image7.webp",
-      "alt": "Step 7: successfully posted message"
+      "alt": "Step 7: successfully posted message",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -373,7 +387,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image8.webp",
-      "alt": "Step 8: Positive Adjmt. entry in Item Ledger Entries"
+      "alt": "Step 8: Positive Adjmt. entry in Item Ledger Entries",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h3",
@@ -424,7 +440,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image1.webp",
-      "alt": "Steps 1a to 1c: search icon, search box, Item Journals"
+      "alt": "Steps 1a to 1c: search icon, search box, Item Journals",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -462,7 +480,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image2.webp",
-      "alt": "Steps 2a and 2b: batch and OK"
+      "alt": "Steps 2a and 2b: batch and OK",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -493,7 +513,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image9.webp",
-      "alt": "Step 3: Negative Adjmt. under Entry Type"
+      "alt": "Step 3: Negative Adjmt. under Entry Type",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -538,7 +560,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image10.webp",
-      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity"
+      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -588,7 +612,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image11.webp",
-      "alt": "Steps 5a and 5b: Post and Yes"
+      "alt": "Steps 5a and 5b: Post and Yes",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -619,7 +645,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image12.webp",
-      "alt": "Step 6: successfully posted message"
+      "alt": "Step 6: successfully posted message",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -664,7 +692,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image13.webp",
-      "alt": "Step 7: Negative Adjmt. entry in Item Ledger Entries"
+      "alt": "Step 7: Negative Adjmt. entry in Item Ledger Entries",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "h3",
@@ -722,7 +752,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image1.webp",
-      "alt": "Steps 1a to 1c: search icon, search box, Item Journals"
+      "alt": "Steps 1a to 1c: search icon, search box, Item Journals",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -760,7 +792,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image2.webp",
-      "alt": "Steps 2a and 2b: batch and OK"
+      "alt": "Steps 2a and 2b: batch and OK",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -791,7 +825,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image3.webp",
-      "alt": "Step 3: Positive Adjmt. under Entry Type"
+      "alt": "Step 3: Positive Adjmt. under Entry Type",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -836,7 +872,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image14.webp",
-      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity"
+      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -881,7 +919,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image15.webp",
-      "alt": "Step 5: Unit Amount set to 0"
+      "alt": "Step 5: Unit Amount set to 0",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -912,7 +952,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image6.webp",
-      "alt": "Steps 6a and 6b: Post and Yes"
+      "alt": "Steps 6a and 6b: Post and Yes",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -943,7 +985,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image7.webp",
-      "alt": "Step 7: successfully posted message"
+      "alt": "Step 7: successfully posted message",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",
@@ -981,7 +1025,9 @@
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image16.webp",
-      "alt": "Steps 8a and 8b: new entry with Cost Amount (Actual) 0.00"
+      "alt": "Steps 8a and 8b: new entry with Cost Amount (Actual) 0.00",
+      "w": 1138,
+      "h": 631
     },
     {
       "type": "p",

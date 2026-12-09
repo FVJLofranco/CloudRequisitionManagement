@@ -90,7 +90,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image1.webp",
-      "alt": "Step 1: Pending Approval card on the Information Technology dashboard"
+      "alt": "Step 1: Pending Approval card on the Information Technology dashboard",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -114,7 +116,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image2.webp",
-      "alt": "Step 2: a request number under the No. column"
+      "alt": "Step 2: a request number under the No. column",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -128,7 +132,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image3.webp",
-      "alt": "Step 3: Approve button"
+      "alt": "Step 3: Approve button",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -159,7 +165,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image4.webp",
-      "alt": "Step 4: new Approved log in the Activities panel"
+      "alt": "Step 4: new Approved log in the Activities panel",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "h2",
@@ -210,7 +218,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image5.webp",
-      "alt": "Step 1: Approved card on the Information Technology dashboard"
+      "alt": "Step 1: Approved card on the Information Technology dashboard",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -234,7 +244,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image6.webp",
-      "alt": "Step 2: a request number under the No. column"
+      "alt": "Step 2: a request number under the No. column",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -272,7 +284,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image7.webp",
-      "alt": "Steps 3a to 3c: Attachments tab, Documents, Upload files"
+      "alt": "Steps 3a to 3c: Attachments tab, Documents, Upload files",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -286,7 +300,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image8.webp",
-      "alt": "Step 4: Request to Purchase button"
+      "alt": "Step 4: Request to Purchase button",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -317,7 +333,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image9.webp",
-      "alt": "Step 5: Select box in the Purchase Request window"
+      "alt": "Step 5: Select box in the Purchase Request window",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -341,7 +359,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image10.webp",
-      "alt": "Steps 6a and 6b: horizontal scroll bar and Purchase Request Qty"
+      "alt": "Steps 6a and 6b: horizontal scroll bar and Purchase Request Qty",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -355,7 +375,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image11.webp",
-      "alt": "Step 7: OK button"
+      "alt": "Step 7: OK button",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -386,7 +408,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image12.webp",
-      "alt": "Step 8: sent to purchasing message"
+      "alt": "Step 8: sent to purchasing message",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -431,7 +455,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image13.webp",
-      "alt": "Step 9: sent to purchasing log in the Activities panel"
+      "alt": "Step 9: sent to purchasing log in the Activities panel",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "h2",
@@ -482,7 +508,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image14.webp",
-      "alt": "Step 1: Approved card on the Information Technology dashboard"
+      "alt": "Step 1: Approved card on the Information Technology dashboard",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -506,7 +534,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image15.webp",
-      "alt": "Step 2: a request number under the No. column"
+      "alt": "Step 2: a request number under the No. column",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -544,7 +574,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image16.webp",
-      "alt": "Steps 3a to 3c: Attachments tab, Documents, Upload files"
+      "alt": "Steps 3a to 3c: Attachments tab, Documents, Upload files",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -558,7 +590,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image17.webp",
-      "alt": "Step 4: Send to Finance button"
+      "alt": "Step 4: Send to Finance button",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -603,7 +637,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image18.webp",
-      "alt": "Step 5: sent to finance log in the Activities panel"
+      "alt": "Step 5: sent to finance log in the Activities panel",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -655,7 +691,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image19.webp",
-      "alt": "Completed card on the Information Technology dashboard"
+      "alt": "Completed card on the Information Technology dashboard",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "h2",
@@ -706,7 +744,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image20.webp",
-      "alt": "Step 1: To Receive card under Non-Stock Receiving"
+      "alt": "Step 1: To Receive card under Non-Stock Receiving",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -730,7 +770,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image21.webp",
-      "alt": "Step 2: a PO number under the No. column"
+      "alt": "Step 2: a PO number under the No. column",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -775,7 +817,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image22.webp",
-      "alt": "Steps 3a to 3d: info icon, Attachments tab, Documents, Upload files"
+      "alt": "Steps 3a to 3d: info icon, Attachments tab, Documents, Upload files",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -806,7 +850,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image23.webp",
-      "alt": "Steps 4a and 4b: horizontal scroll bar and Qty. to Receive"
+      "alt": "Steps 4a and 4b: horizontal scroll bar and Qty. to Receive",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -820,7 +866,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image24.webp",
-      "alt": "Step 5: Post... button"
+      "alt": "Step 5: Post... button",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -851,7 +899,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image25.webp",
-      "alt": "Steps 6a and 6b: Receive option and OK"
+      "alt": "Steps 6a and 6b: Receive option and OK",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -882,7 +932,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image26.webp",
-      "alt": "Step 7: Quantity Received on the PO line"
+      "alt": "Step 7: Quantity Received on the PO line",
+      "w": 1128,
+      "h": 617
     },
     {
       "type": "p",
@@ -920,7 +972,9 @@
     {
       "type": "image",
       "src": "/manual-images/it-department-user-manual/image27.webp",
-      "alt": "Received card on the dashboard"
+      "alt": "Received card on the dashboard",
+      "w": 1128,
+      "h": 617
     }
   ]
 }
