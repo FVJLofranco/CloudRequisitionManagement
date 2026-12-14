@@ -52,6 +52,7 @@ MERGE_INTO = [
     ('warehouse/Warehouse - Substituting an Item on Picking List.docx', WH),
     ('warehouse/Warehouse - How to Send an Approved Request Back for Correction on Approved Request in Warehouse Role', WH),
     (CANCEL, WH),
+    ('warehouse/Warehouse - How to Undo a Purchase Order Receipt', WH),
     ('purchasing/Purchasing - How to Reprocess Request Lines from a Worksheet or Purchase Order', PU),
     (CANCEL, PU),
 ]

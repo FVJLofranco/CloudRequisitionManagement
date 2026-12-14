@@ -7518,6 +7518,295 @@
       "alt": "",
       "w": 1034,
       "h": 574
+    },
+    {
+      "type": "h2",
+      "text": "How to Undo a Purchase Order Receipt",
+      "id": "how-to-undo-a-purchase-order-receipt"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this guide to reverse a receipt that was posted on a Purchase Order by mistake. "
+        },
+        {
+          "t": "Undo Receipt",
+          "b": true
+        },
+        {
+          "t": " posts a correcting line for each line you undo, and the Purchase Order's quantities can be received again."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A Purchase Order was received by mistake, for example with the wrong quantity or before the items actually arrived. The receipt has to be reversed so the lines can be received again correctly."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The Purchase Order has a posted receipt."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The receipt lines have "
+        },
+        {
+          "t": "not been invoiced",
+          "b": true
+        },
+        {
+          "t": " yet. If they have, "
+        },
+        {
+          "t": "Undo Receipt",
+          "b": true
+        },
+        {
+          "t": " cannot be used; the invoice has to be reversed first, so contact Finance."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Step 1: Open the Posted Purchase Receipt",
+      "id": "how-to-undo-a-purchase-order-receipt-step-1-open-the-posted-purchase-receipt"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the Purchase Order, click "
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " (1a), then click "
+        },
+        {
+          "t": "Receipts",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-purchase-order-receipt/image1.webp",
+      "alt": "",
+      "w": 989,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the receipt number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " to open it, for example "
+        },
+        {
+          "t": "PRA0000215",
+          "b": true
+        },
+        {
+          "t": ". If the order was received more than once, open the receipt that holds the lines you want to undo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-purchase-order-receipt/image2.webp",
+      "alt": "",
+      "w": 989,
+      "h": 574
+    },
+    {
+      "type": "h3",
+      "text": "Step 2: Undo the Receipt",
+      "id": "how-to-undo-a-purchase-order-receipt-step-2-undo-the-receipt"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " fast tab, select the lines to undo (1a). Ctrl+click to select several. Then click "
+        },
+        {
+          "t": "Functions",
+          "b": true
+        },
+        {
+          "t": " (1b) > "
+        },
+        {
+          "t": "Undo Receipt",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-purchase-order-receipt/image3.webp",
+      "alt": "",
+      "w": 989,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to confirm."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-purchase-order-receipt/image4.webp",
+      "alt": "",
+      "w": 989,
+      "h": 574
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "A correcting line with a negative "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " (for example, -1) is added under each line you undid."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-purchase-order-receipt/image5.webp",
+      "alt": "",
+      "w": 989,
+      "h": 574
+    },
+    {
+      "type": "h3",
+      "text": "Step 3: Check the Purchase Order",
+      "id": "how-to-undo-a-purchase-order-receipt-step-3-check-the-purchase-order"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Return to the Purchase Order. On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " fast tab, "
+        },
+        {
+          "t": "Qty. to Receive",
+          "b": true
+        },
+        {
+          "t": " shows the full quantity again and "
+        },
+        {
+          "t": "Quantity Received",
+          "b": true
+        },
+        {
+          "t": " is empty, so the lines can be received again with the correct quantity."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-purchase-order-receipt/image6.webp",
+      "alt": "",
+      "w": 1198,
+      "h": 427
     }
   ]
 }
