@@ -1,0 +1,534 @@
+{
+  "slug": "finance-how-to-reverse-a-posted-prepayment-invoice",
+  "group": "Finance (Business Central)",
+  "role": "Reverse a Prepayment Invoice",
+  "title": "Business Central: Reverse a Prepayment Invoice",
+  "description": "Reverse a posted prepayment invoice in Business Central.",
+  "source": "finance/Finance - How to Reverse a Posted Prepayment Invoice.docx",
+  "blocks": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this guide to reverse a prepayment invoice that was posted on a Purchase Order. The reversal is a "
+        },
+        {
+          "t": "prepayment credit memo",
+          "b": true
+        },
+        {
+          "t": ", posted from the same Purchase Order. It cancels the amount owed to the vendor so the Purchase Order can be changed."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A prepayment invoice was posted on a Purchase Order, and then the Purchase Order needs an amendment, for example a wrong cost or quantity. The prepayment invoice has to be reversed first."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The prepayment invoice has "
+        },
+        {
+          "t": "not been paid",
+          "b": true
+        },
+        {
+          "t": " yet. If it has, check how the payment should be handled before reversing it."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The Purchase Order's final invoice has "
+        },
+        {
+          "t": "not been posted",
+          "b": true
+        },
+        {
+          "t": " yet."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "You have the credit memo number to enter in "
+        },
+        {
+          "t": "Vendor Cr. Memo No.",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step 1: Check That the Prepayment Invoice Is Not Paid",
+      "id": "step-1-check-that-the-prepayment-invoice-is-not-paid"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the Purchase Order, click "
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " (1a), then click "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image1.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "On the vendor card, "
+        },
+        {
+          "t": "Balance (LCY)",
+          "b": true
+        },
+        {
+          "t": " shows how much is owed to the vendor, including the prepayment invoice. Click the amount (2) to open the vendor's ledger entries."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image2.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "Find the prepayment invoice by its "
+        },
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " (3a). Scroll right: if "
+        },
+        {
+          "t": "Remaining Amount",
+          "b": true
+        },
+        {
+          "t": " is the same as "
+        },
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " (3b), the invoice has not been paid. The amount is negative because it is money owed to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image3.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image4.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " If "
+        },
+        {
+          "t": "Remaining Amount",
+          "b": true
+        },
+        {
+          "t": " is 0, the invoice is already paid. Check how the payment should be handled before reversing it."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step 2: Enter the Vendor Cr. Memo No.",
+      "id": "step-2-enter-the-vendor-cr-memo-no"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Go back to the Purchase Order and scroll down to the "
+        },
+        {
+          "t": "Prepayment",
+          "b": true
+        },
+        {
+          "t": " fast tab. In "
+        },
+        {
+          "t": "Vendor Cr. Memo No.",
+          "b": true
+        },
+        {
+          "t": " (1), enter the credit memo number, for example "
+        },
+        {
+          "t": "CM-TEST-03",
+          "b": true
+        },
+        {
+          "t": ". The credit memo cannot be posted without it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image5.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "h2",
+      "text": "Step 3: Post the Prepayment Credit Memo",
+      "id": "step-3-post-the-prepayment-credit-memo"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Actions",
+          "b": true
+        },
+        {
+          "t": " (1a) > "
+        },
+        {
+          "t": "Posting",
+          "b": true
+        },
+        {
+          "t": " (1b) > "
+        },
+        {
+          "t": "Prepayment",
+          "b": true
+        },
+        {
+          "t": " (1c) > "
+        },
+        {
+          "t": "Post Prepayment Credit Memo",
+          "b": true
+        },
+        {
+          "t": " (1d)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image6.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " This is not under the "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " button. Use the "
+        },
+        {
+          "t": "Prepayment",
+          "b": true
+        },
+        {
+          "t": " menu, and do not use "
+        },
+        {
+          "t": "Correct",
+          "b": true
+        },
+        {
+          "t": " or "
+        },
+        {
+          "t": "Cancel",
+          "b": true
+        },
+        {
+          "t": " on the posted invoice."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (2) to confirm."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image7.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "h2",
+      "text": "Step 4: Check the Reversal",
+      "id": "step-4-check-the-reversal"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the Purchase Order, click "
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Prepayment Credit Memos",
+          "b": true
+        },
+        {
+          "t": ". The new credit memo is listed (1), for example "
+        },
+        {
+          "t": "PCPA000005",
+          "b": true
+        },
+        {
+          "t": ", with the same amount as the prepayment invoice."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image8.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Open the vendor card again ("
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        },
+        {
+          "t": "). "
+        },
+        {
+          "t": "Balance (LCY)",
+          "b": true
+        },
+        {
+          "t": " (2) has gone down by the prepayment amount; in this example it is back to "
+        },
+        {
+          "t": "0.00",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-reverse-a-posted-prepayment-invoice/image9.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " The Purchase Order's "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " stays "
+        },
+        {
+          "t": "Pending Prepayment",
+          "b": true
+        },
+        {
+          "t": ". The prepayment invoice and the credit memo also stay open in the vendor ledger until they are applied to each other."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Purchase Order can now be reopened ("
+        },
+        {
+          "t": "Release",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Reopen",
+          "b": true
+        },
+        {
+          "t": ") and amended. When it is ready, post a new prepayment invoice with a new "
+        },
+        {
+          "t": "Vendor Invoice No.",
+          "b": true
+        },
+        {
+          "t": ", because the old number was already used."
+        }
+      ]
+    }
+  ]
+}
