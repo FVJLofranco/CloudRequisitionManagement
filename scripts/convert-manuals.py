@@ -55,11 +55,13 @@ MERGE_INTO = [
     ('warehouse/Warehouse - How to Send an Approved Request Back for Correction on Approved Request in Warehouse Role', WH),
     (CANCEL, WH),
     ('warehouse/Warehouse - How to Undo a Purchase Order Receipt', WH),
-    ('warehouse/Warehouse - How to Undo a Receipt After the Items Were Issued', WH, 'B.2 Receiving Purchased Items'),
+    ('warehouse/Warehouse - How to Undo a Receipt After the Items Were Issued', WH),
     ('purchasing/Purchasing - How to Reprocess Request Lines from a Worksheet or Purchase Order', PU),
     (CANCEL, PU),
 ]
 MERGED = {e[0] for e in MERGE_INTO}
+# appended guides of these manuals are grouped as subsections under one h2 with this title
+SPECIAL_SECTION = {WH: 'Special Scenarios'}
 ORDER = list(MANUALS.keys())
 
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg')
@@ -342,8 +344,9 @@ def build(rel):
         if blocks and blocks[0]['type'] == 'h2' and slugify(blocks[0]['text']) == slugify(heading):
             blocks = blocks[1:]
         # appended guide = h2 section; inserted guide = h3 subsection. Its own headings nest beneath.
-        level = 'h2' if after is None else 'h3'
-        demote = {'h2': 'h3', 'h3': 'h4'} if after is None else {'h2': 'h4', 'h3': 'h4'}
+        grouped = after is None and tgt in SPECIAL_SECTION
+        level = 'h2' if after is None and not grouped else 'h3'
+        demote = {'h2': 'h3', 'h3': 'h4'} if level == 'h2' else {'h2': 'h4', 'h3': 'h4'}
         new = [{'type': level, 'text': heading, 'id': hid}]
         for b in blocks:
             b = dict(b)
@@ -352,6 +355,8 @@ def build(rel):
             b['type'] = demote.get(b['type'], b['type'])
             new.append(b)
         if after is None:
+            if grouped and not any(b.get('id') == slugify(SPECIAL_SECTION[tgt]) for b in m['blocks']):
+                m['blocks'].append({'type': 'h2', 'text': SPECIAL_SECTION[tgt], 'id': slugify(SPECIAL_SECTION[tgt])})
             m['blocks'] += new
             continue
         # find the anchor heading, then the next heading of the same or higher level (end of that section)
