@@ -45,7 +45,9 @@ MANUALS = {
 SLUG_OVERRIDE = {'purchasing/Purchasing User Manual-update': 'purchasing-user-manual'}
 # for documents whose title is a plain first paragraph instead of a Heading 1
 TITLE_OVERRIDE = {'warehouse/Warehouse - Substituting an Item on Picking List.docx': 'Warehouse: Substituting an Item on a Picking List'}
-# (guide, manual): the guide is appended as a section of the manual instead of getting its own page
+# (guide, manual[, after_heading]): the guide is added to the manual instead of getting its own page.
+# Without after_heading it is appended as a new last section; with it, it is inserted as a subsection
+# right after the section whose heading starts with that text.
 WH, PU = 'warehouse/Warehouse User Manual', 'purchasing/Purchasing User Manual-update'
 CANCEL = 'Purch + Warehouse - How to Cancel an Approved Request'
 MERGE_INTO = [
@@ -53,10 +55,11 @@ MERGE_INTO = [
     ('warehouse/Warehouse - How to Send an Approved Request Back for Correction on Approved Request in Warehouse Role', WH),
     (CANCEL, WH),
     ('warehouse/Warehouse - How to Undo a Purchase Order Receipt', WH),
+    ('warehouse/Warehouse - How to Undo a Receipt After the Items Were Issued', WH, 'B.2 Receiving Purchased Items'),
     ('purchasing/Purchasing - How to Reprocess Request Lines from a Worksheet or Purchase Order', PU),
     (CANCEL, PU),
 ]
-MERGED = {g for g, _ in MERGE_INTO}
+MERGED = {e[0] for e in MERGE_INTO}
 ORDER = list(MANUALS.keys())
 
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg')
@@ -321,7 +324,9 @@ def convert(rel):
 
 def build(rel):
     m = convert(rel)
-    for src, tgt in MERGE_INTO:
+    for entry in MERGE_INTO:
+        src, tgt = entry[:2]
+        after = entry[2] if len(entry) > 2 else None
         if tgt != rel:
             continue
         sub = convert(src)
@@ -336,14 +341,24 @@ def build(rel):
         # drop a leading heading that just repeats the guide title
         if blocks and blocks[0]['type'] == 'h2' and slugify(blocks[0]['text']) == slugify(heading):
             blocks = blocks[1:]
-        m['blocks'].append({'type': 'h2', 'text': heading, 'id': hid})
-        demote = {'h2': 'h3', 'h3': 'h4'}  # nest the guide's own headings under its new section
+        # appended guide = h2 section; inserted guide = h3 subsection. Its own headings nest beneath.
+        level = 'h2' if after is None else 'h3'
+        demote = {'h2': 'h3', 'h3': 'h4'} if after is None else {'h2': 'h4', 'h3': 'h4'}
+        new = [{'type': level, 'text': heading, 'id': hid}]
         for b in blocks:
             b = dict(b)
             if 'id' in b:
                 b['id'] = f'{hid}-{b["id"]}'
             b['type'] = demote.get(b['type'], b['type'])
-            m['blocks'].append(b)
+            new.append(b)
+        if after is None:
+            m['blocks'] += new
+            continue
+        # find the anchor heading, then the next heading of the same or higher level (end of that section)
+        rank = {'h2': 2, 'h3': 3, 'h4': 4}
+        i = next(k for k, b in enumerate(m['blocks']) if b['type'] in rank and b['text'].startswith(after))
+        j = next((k for k in range(i + 1, len(m['blocks'])) if m['blocks'][k]['type'] in rank and rank[m['blocks'][k]['type']] <= rank[m['blocks'][i]['type']]), len(m['blocks']))
+        m['blocks'][j:j] = new
     return m
 
 

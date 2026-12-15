@@ -1851,6 +1851,430 @@
     },
     {
       "type": "h3",
+      "text": "How to Undo a Receipt After the Items Were Issued",
+      "id": "how-to-undo-a-receipt-after-the-items-were-issued"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use this guide to reverse a Purchase Order receipt when the received items have already been issued, dispatched and received in the portal. "
+        },
+        {
+          "t": "Undo Receipt",
+          "b": true
+        },
+        {
+          "t": " reverses the receipt and everything that was done with the goods after it, one line at a time."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "While processing a request through the Purchase Quote Worksheet and Purchase Order, Purchasing entered the wrong cost. By the time this is noticed, the Purchase Order's Warehouse Receipt has been posted, the items have been issued and dispatched on a packing list, and the requestor has received them in the portal. The receipt has to be reversed so the Purchase Order can be corrected."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The Purchase Order of the affected request is known, for example "
+        },
+        {
+          "t": "POA0000484",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The receipt lines have "
+        },
+        {
+          "t": "not been invoiced",
+          "b": true
+        },
+        {
+          "t": " yet. If they have, "
+        },
+        {
+          "t": "Undo Receipt",
+          "b": true
+        },
+        {
+          "t": " cannot be used; the invoice has to be reversed first, so contact Finance."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Step 1: Open the Posted Purchase Receipt",
+      "id": "how-to-undo-a-receipt-after-the-items-were-issued-step-1-open-the-posted-purchase-receipt"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the Purchase Order, click "
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " (1a), then click "
+        },
+        {
+          "t": "Receipts",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-receipt-after-the-items-were-issued/image1.webp",
+      "alt": "",
+      "w": 1088,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click the receipt number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " to open it, for example "
+        },
+        {
+          "t": "PRA0000220",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-receipt-after-the-items-were-issued/image2.webp",
+      "alt": "",
+      "w": 1088,
+      "h": 631
+    },
+    {
+      "type": "h4",
+      "text": "Step 2: Undo the Receipt, One Line at a Time",
+      "id": "how-to-undo-a-receipt-after-the-items-were-issued-step-2-undo-the-receipt-one-line-at-a-time"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "On the "
+        },
+        {
+          "t": "Lines",
+          "b": true
+        },
+        {
+          "t": " fast tab, click the line to undo (1a), then click "
+        },
+        {
+          "t": "Functions",
+          "b": true
+        },
+        {
+          "t": " (1b) > "
+        },
+        {
+          "t": "Undo Receipt",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Undo Receipt",
+          "b": true
+        },
+        {
+          "t": " works on one line at a time. Repeat Steps 1 to 4 for each line."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-receipt-after-the-items-were-issued/image3.webp",
+      "alt": "",
+      "w": 1088,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "2.",
+      "runs": [
+        {
+          "t": "Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " to confirm."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-receipt-after-the-items-were-issued/image4.webp",
+      "alt": "",
+      "w": 1088,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "3.",
+      "runs": [
+        {
+          "t": "A second message lists what will also be reversed for that line. Read it, then click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "IMPORTANT NOTE:",
+          "b": true
+        },
+        {
+          "t": " This cannot be undone. The packing list line that was dispatched or received is reversed (the item issue is posted back), the line is taken off its packing list, the picking list line is taken out of the dispatch area and its stock is put back in the receipt bin, and any open picking list lines are deleted."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-receipt-after-the-items-were-issued/image5.webp",
+      "alt": "",
+      "w": 1088,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "4.",
+      "runs": [
+        {
+          "t": "A line with a negative "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " (for example, -2) is added under the line you undid."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-receipt-after-the-items-were-issued/image6.webp",
+      "alt": "",
+      "w": 1088,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "5.",
+      "runs": [
+        {
+          "t": "When every line has been undone, each original line has a matching negative line under it."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-receipt-after-the-items-were-issued/image7.webp",
+      "alt": "",
+      "w": 1088,
+      "h": 631
+    },
+    {
+      "type": "h4",
+      "text": "Step 3: Check the Results",
+      "id": "how-to-undo-a-receipt-after-the-items-were-issued-step-3-check-the-results"
+    },
+    {
+      "type": "li",
+      "ordered": true,
+      "level": 0,
+      "label": "1.",
+      "runs": [
+        {
+          "t": "In the portal, open the affected request, for example "
+        },
+        {
+          "t": "REQ00000347",
+          "b": true
+        },
+        {
+          "t": ". Under "
+        },
+        {
+          "t": "Request Items",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "Qty Received",
+          "b": true
+        },
+        {
+          "t": " on the reversed lines is back to "
+        },
+        {
+          "t": "0",
+          "b": true
+        },
+        {
+          "t": ", so the items are no longer counted as received."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-how-to-undo-a-receipt-after-the-items-were-issued/image8.webp",
+      "alt": "",
+      "w": 1400,
+      "h": 750
+    },
+    {
+      "type": "h4",
+      "text": "Next Step: Correct the Purchase Order",
+      "id": "how-to-undo-a-receipt-after-the-items-were-issued-next-step-correct-the-purchase-order"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "To fix the cost, open the Purchase Order, click "
+        },
+        {
+          "t": "Release",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Reopen",
+          "b": true
+        },
+        {
+          "t": ", then cancel each line with "
+        },
+        {
+          "t": "Cancel Line",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Cancel Order",
+          "b": true
+        },
+        {
+          "t": " so the request lines return to the outstanding purchase requests. Then process them again on a new Purchase Quote Worksheet with the correct cost. There is no Warehouse Receipt to delete, because the undo already reversed it. For the detailed steps, see "
+        },
+        {
+          "t": "How to Reprocess Request Lines from a Worksheet or Purchase Order",
+          "b": true
+        },
+        {
+          "t": ", section B, Step 2."
+        }
+      ]
+    },
+    {
+      "type": "h3",
       "text": "B.3 Sending Received Items to the Dispatch Area",
       "id": "b-3-sending-received-items-to-the-dispatch-area"
     },
