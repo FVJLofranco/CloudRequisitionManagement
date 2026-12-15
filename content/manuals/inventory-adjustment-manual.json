@@ -4,7 +4,7 @@
   "role": "Inventory Adjustment",
   "title": "Business Central: Inventory Adjustment",
   "description": "Adjust inventory quantities in Business Central.",
-  "source": "Inventory Adjustment Manual.docx",
+  "source": "Inventory Adjustment Manual new.docx",
   "blocks": [
     {
       "type": "h2",
@@ -22,7 +22,7 @@
           "b": true
         },
         {
-          "t": ". It has three parts: A.1 a positive adjustment (adding stock), A.2 a negative adjustment (removing stock), and A.3 a zero-cost adjustment (adding stock with a unit cost of 0)."
+          "t": ". It has three parts: A.1 a positive adjustment (adding stock), A.2 a negative adjustment (removing stock), and A.3 a zero-cost adjustment (adding stock with a unit cost of 0). In each part, the batch is sent for approval and posted after it is approved."
         }
       ]
     },
@@ -89,7 +89,7 @@
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image1.webp",
       "alt": "Steps 1a to 1c: search icon, search box, Item Journals",
-      "w": 1138,
+      "w": 1068,
       "h": 631
     },
     {
@@ -114,7 +114,14 @@
           "b": true
         },
         {
-          "t": " button. Select your batch (2a), then click "
+          "t": " button. Select your batch, for example "
+        },
+        {
+          "t": "ITEM",
+          "b": true
+        },
+        {
+          "t": " (2a), then click "
         },
         {
           "t": "OK",
@@ -129,7 +136,7 @@
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image2.webp",
       "alt": "Steps 2a and 2b: batch and OK",
-      "w": 1138,
+      "w": 1068,
       "h": 631
     },
     {
@@ -140,7 +147,7 @@
           "b": true
         },
         {
-          "t": " Posting posts every line in the batch. Use your own batch so you don't post lines someone else left."
+          "t": " Posting posts every line in the batch, and the approval covers the whole batch. Use your own batch so you don't post or send lines someone else left."
         }
       ]
     },
@@ -166,7 +173,7 @@
           "b": true
         },
         {
-          "t": "."
+          "t": " (3)."
         }
       ]
     },
@@ -174,7 +181,7 @@
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image3.webp",
       "alt": "Step 3: Positive Adjmt. under Entry Type",
-      "w": 1138,
+      "w": 1068,
       "h": 631
     },
     {
@@ -185,14 +192,21 @@
           "b": true
         },
         {
-          "t": " Enter the "
+          "t": " Enter a "
+        },
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " (4a) and the "
         },
         {
           "t": "Item No.",
           "b": true
         },
         {
-          "t": " (4a); the "
+          "t": " (4b); the "
         },
         {
           "t": "Description",
@@ -213,43 +227,29 @@
           "b": true
         },
         {
-          "t": " (4b), the "
+          "t": " (4c). The "
         },
         {
           "t": "Bin Code",
           "b": true
         },
         {
-          "t": " (4c) and the "
+          "t": " fills in with the item's default bin (4d); change it if the stock is in another bin. Enter the "
         },
         {
           "t": "Quantity",
           "b": true
         },
         {
-          "t": " to add (4d). "
-        },
-        {
-          "t": "Posting Date",
-          "b": true
-        },
-        {
-          "t": " and "
-        },
-        {
-          "t": "Document No.",
-          "b": true
-        },
-        {
-          "t": " fill in automatically."
+          "t": " to add (4e)."
         }
       ]
     },
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image4.webp",
-      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity",
-      "w": 1138,
+      "alt": "Steps 4a to 4e: Document No., Item No., Location Code, Bin Code, Quantity",
+      "w": 1068,
       "h": 631
     },
     {
@@ -275,40 +275,47 @@
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image5.webp",
       "alt": "Step 5: Unit Amount",
-      "w": 1138,
+      "w": 1068,
       "h": 631
     },
     {
       "type": "p",
       "runs": [
         {
-          "t": "Step 6. Post the line.",
+          "t": "Step 6. Send the approval request.",
           "b": true
         },
         {
           "t": " Click "
         },
         {
-          "t": "Post",
+          "t": "Request Approval",
           "b": true
         },
         {
           "t": " (6a), then "
         },
         {
-          "t": "Yes",
+          "t": "Send Approval Request",
           "b": true
         },
         {
-          "t": " (6b)."
+          "t": " (6b), then "
+        },
+        {
+          "t": "Journal Batch",
+          "b": true
+        },
+        {
+          "t": " (6c)."
         }
       ]
     },
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image6.webp",
-      "alt": "Steps 6a and 6b: Post and Yes",
-      "w": 1138,
+      "alt": "Steps 6a to 6c: Request Approval, Send Approval Request, Journal Batch",
+      "w": 1068,
       "h": 631
     },
     {
@@ -316,6 +323,178 @@
       "runs": [
         {
           "t": "Step 7. Close the message.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "An approval request has been sent",
+          "i": true
+        },
+        {
+          "t": " appears. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (7)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image7.webp",
+      "alt": "Step 7: approval request sent message",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Check the Approval Status.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " (8)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image8.webp",
+      "alt": "Step 8: Pending Approval",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " The request goes to your approver in "
+        },
+        {
+          "t": "Approval User Setup",
+          "b": true
+        },
+        {
+          "t": ". The approver opens "
+        },
+        {
+          "t": "Requests to Approve",
+          "b": true
+        },
+        {
+          "t": ", selects the request and clicks "
+        },
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Wait for the approval.",
+          "b": true
+        },
+        {
+          "t": " Once it is approved, refresh the page. "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " shows "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " (9)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image9.webp",
+      "alt": "Step 9: Approved",
+      "w": 1068,
+      "h": 687
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10. Post the line.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " (10a), then "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (10b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image10.webp",
+      "alt": "Steps 10a and 10b: Post and Yes",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Close the message.",
           "b": true
         },
         {
@@ -333,22 +512,29 @@
           "b": true
         },
         {
-          "t": ". The line is cleared from the journal."
+          "t": " (11). The line is cleared and "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " is empty again."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image7.webp",
-      "alt": "Step 7: successfully posted message",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image11.webp",
+      "alt": "Step 11: successfully posted message",
+      "w": 1068,
       "h": 631
     },
     {
       "type": "p",
       "runs": [
         {
-          "t": "Step 8. Check the result.",
+          "t": "Step 12. Check the result.",
           "b": true
         },
         {
@@ -359,7 +545,7 @@
           "b": true
         },
         {
-          "t": " and filter by the item. A new entry appears with "
+          "t": ". The newest entry is at the top, with "
         },
         {
           "t": "Entry Type",
@@ -380,15 +566,15 @@
           "b": true
         },
         {
-          "t": " (8)."
+          "t": " (12)."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image8.webp",
-      "alt": "Step 8: Positive Adjmt. entry in Item Ledger Entries",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image12.webp",
+      "alt": "Step 12: Positive Adjmt. entry in Item Ledger Entries",
+      "w": 1068,
       "h": 631
     },
     {
@@ -441,7 +627,7 @@
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image1.webp",
       "alt": "Steps 1a to 1c: search icon, search box, Item Journals",
-      "w": 1138,
+      "w": 1068,
       "h": 631
     },
     {
@@ -466,7 +652,14 @@
           "b": true
         },
         {
-          "t": " button. Select your batch (2a), then click "
+          "t": " button. Select your batch, for example "
+        },
+        {
+          "t": "ITEM",
+          "b": true
+        },
+        {
+          "t": " (2a), then click "
         },
         {
           "t": "OK",
@@ -481,8 +674,20 @@
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image2.webp",
       "alt": "Steps 2a and 2b: batch and OK",
-      "w": 1138,
+      "w": 1068,
       "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Posting posts every line in the batch, and the approval covers the whole batch. Use your own batch so you don't post or send lines someone else left."
+        }
+      ]
     },
     {
       "type": "p",
@@ -506,62 +711,15 @@
           "b": true
         },
         {
-          "t": "."
+          "t": " (3)."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image9.webp",
+      "src": "/manual-images/inventory-adjustment-manual/image13.webp",
       "alt": "Step 3: Negative Adjmt. under Entry Type",
-      "w": 1138,
-      "h": 631
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "t": "Step 4. Fill in the line.",
-          "b": true
-        },
-        {
-          "t": " Enter the "
-        },
-        {
-          "t": "Item No.",
-          "b": true
-        },
-        {
-          "t": " (4a), the "
-        },
-        {
-          "t": "Location Code",
-          "b": true
-        },
-        {
-          "t": " (4b), the "
-        },
-        {
-          "t": "Bin Code",
-          "b": true
-        },
-        {
-          "t": " (4c) and the "
-        },
-        {
-          "t": "Quantity",
-          "b": true
-        },
-        {
-          "t": " to remove (4d). Enter the quantity as a positive number; the Entry Type already tells the system to deduct it."
-        }
-      ]
-    },
-    {
-      "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image10.webp",
-      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity",
-      "w": 1138,
+      "w": 1068,
       "h": 631
     },
     {
@@ -572,14 +730,21 @@
           "b": true
         },
         {
-          "t": " The "
+          "t": " If the Entry Type doesn't change when you click the option, type "
         },
         {
-          "t": "Bin Code",
+          "t": "Negative Adjmt.",
           "b": true
         },
         {
-          "t": " fills in with the item's default bin. Change it if the stock is in another bin. You can't remove more than the quantity in that bin."
+          "t": " in the cell and press "
+        },
+        {
+          "t": "Tab",
+          "b": true
+        },
+        {
+          "t": "."
         }
       ]
     },
@@ -587,33 +752,120 @@
       "type": "p",
       "runs": [
         {
-          "t": "Step 5. Post the line.",
+          "t": "Step 4. Fill in the line.",
+          "b": true
+        },
+        {
+          "t": " Enter a "
+        },
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " (4a) and the "
+        },
+        {
+          "t": "Item No.",
+          "b": true
+        },
+        {
+          "t": " (4b); the "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Unit of Measure Code",
+          "b": true
+        },
+        {
+          "t": " fill in automatically. Enter the "
+        },
+        {
+          "t": "Location Code",
+          "b": true
+        },
+        {
+          "t": " (4c). The "
+        },
+        {
+          "t": "Bin Code",
+          "b": true
+        },
+        {
+          "t": " fills in with the item's default bin (4d); change it if the stock is in another bin. Enter the "
+        },
+        {
+          "t": "Quantity",
+          "b": true
+        },
+        {
+          "t": " to remove (4e)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image14.webp",
+      "alt": "Steps 4a to 4e: Document No., Item No., Location Code, Bin Code, Quantity",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Enter the quantity as a positive number; the Entry Type already tells the system to deduct it. You can't remove more than the quantity in that bin."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Send the approval request.",
           "b": true
         },
         {
           "t": " Click "
         },
         {
-          "t": "Post",
+          "t": "Request Approval",
           "b": true
         },
         {
           "t": " (5a), then "
         },
         {
-          "t": "Yes",
+          "t": "Send Approval Request",
           "b": true
         },
         {
-          "t": " (5b)."
+          "t": " (5b), then "
+        },
+        {
+          "t": "Journal Batch",
+          "b": true
+        },
+        {
+          "t": " (5c)."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image11.webp",
-      "alt": "Steps 5a and 5b: Post and Yes",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image15.webp",
+      "alt": "Steps 5a to 5c: Request Approval, Send Approval Request, Journal Batch",
+      "w": 1068,
       "h": 631
     },
     {
@@ -621,6 +873,178 @@
       "runs": [
         {
           "t": "Step 6. Close the message.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "An approval request has been sent",
+          "i": true
+        },
+        {
+          "t": " appears. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (6)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image16.webp",
+      "alt": "Step 6: approval request sent message",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Check the Approval Status.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " (7)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image17.webp",
+      "alt": "Step 7: Pending Approval",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " The request goes to your approver in "
+        },
+        {
+          "t": "Approval User Setup",
+          "b": true
+        },
+        {
+          "t": ". The approver opens "
+        },
+        {
+          "t": "Requests to Approve",
+          "b": true
+        },
+        {
+          "t": ", selects the request and clicks "
+        },
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Wait for the approval.",
+          "b": true
+        },
+        {
+          "t": " Once it is approved, refresh the page. "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " shows "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " (8)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image18.webp",
+      "alt": "Step 8: Approved",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Post the line.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " (9a), then "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (9b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image19.webp",
+      "alt": "Steps 9a and 9b: Post and Yes",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10. Close the message.",
           "b": true
         },
         {
@@ -638,22 +1062,29 @@
           "b": true
         },
         {
-          "t": "."
+          "t": " (10). The line is cleared and "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " is empty again."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image12.webp",
-      "alt": "Step 6: successfully posted message",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image20.webp",
+      "alt": "Step 10: successfully posted message",
+      "w": 1068,
       "h": 631
     },
     {
       "type": "p",
       "runs": [
         {
-          "t": "Step 7. Check the result.",
+          "t": "Step 11. Check the result.",
           "b": true
         },
         {
@@ -664,7 +1095,7 @@
           "b": true
         },
         {
-          "t": " and filter by the item. A new entry appears with "
+          "t": ". The newest entry is at the top, with "
         },
         {
           "t": "Entry Type",
@@ -678,22 +1109,29 @@
           "i": true
         },
         {
-          "t": " and a negative "
+          "t": " (11a). Drag the scroll bar to the right: its "
         },
         {
           "t": "Quantity",
           "b": true
         },
         {
-          "t": " (7)."
+          "t": " is negative (11b)."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image13.webp",
-      "alt": "Step 7: Negative Adjmt. entry in Item Ledger Entries",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image21.webp",
+      "alt": "Step 11a: Negative Adjmt. entry",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image22.webp",
+      "alt": "Step 11b: negative Quantity",
+      "w": 1068,
       "h": 631
     },
     {
@@ -753,7 +1191,7 @@
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image1.webp",
       "alt": "Steps 1a to 1c: search icon, search box, Item Journals",
-      "w": 1138,
+      "w": 1068,
       "h": 631
     },
     {
@@ -778,7 +1216,14 @@
           "b": true
         },
         {
-          "t": " button. Select your batch (2a), then click "
+          "t": " button. Select your batch, for example "
+        },
+        {
+          "t": "ITEM",
+          "b": true
+        },
+        {
+          "t": " (2a), then click "
         },
         {
           "t": "OK",
@@ -793,8 +1238,20 @@
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image2.webp",
       "alt": "Steps 2a and 2b: batch and OK",
-      "w": 1138,
+      "w": 1068,
       "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Posting posts every line in the batch, and the approval covers the whole batch. Use your own batch so you don't post or send lines someone else left."
+        }
+      ]
     },
     {
       "type": "p",
@@ -818,15 +1275,15 @@
           "b": true
         },
         {
-          "t": "."
+          "t": " (3)."
         }
       ]
     },
     {
       "type": "image",
       "src": "/manual-images/inventory-adjustment-manual/image3.webp",
-      "alt": "Step 3: Positive Adjmt. under Entry Type",
-      "w": 1138,
+      "alt": "",
+      "w": 1068,
       "h": 631
     },
     {
@@ -837,43 +1294,64 @@
           "b": true
         },
         {
-          "t": " Enter the "
+          "t": " Enter a "
+        },
+        {
+          "t": "Document No.",
+          "b": true
+        },
+        {
+          "t": " (4a) and the "
         },
         {
           "t": "Item No.",
           "b": true
         },
         {
-          "t": " (4a), the "
+          "t": " (4b); the "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Unit of Measure Code",
+          "b": true
+        },
+        {
+          "t": " fill in automatically. Enter the "
         },
         {
           "t": "Location Code",
           "b": true
         },
         {
-          "t": " (4b), the "
+          "t": " (4c). The "
         },
         {
           "t": "Bin Code",
           "b": true
         },
         {
-          "t": " (4c) and the "
+          "t": " fills in with the item's default bin (4d); change it if the stock is in another bin. Enter the "
         },
         {
           "t": "Quantity",
           "b": true
         },
         {
-          "t": " to add (4d)."
+          "t": " to add (4e)."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image14.webp",
-      "alt": "Steps 4a to 4d: Item No., Location Code, Bin Code, Quantity",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image23.webp",
+      "alt": "Steps 4a to 4e: Document No., Item No., Location Code, Bin Code, Quantity",
+      "w": 1068,
       "h": 631
     },
     {
@@ -918,42 +1396,49 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image15.webp",
+      "src": "/manual-images/inventory-adjustment-manual/image24.webp",
       "alt": "Step 5: Unit Amount set to 0",
-      "w": 1138,
+      "w": 1068,
       "h": 631
     },
     {
       "type": "p",
       "runs": [
         {
-          "t": "Step 6. Post the line.",
+          "t": "Step 6. Send the approval request.",
           "b": true
         },
         {
           "t": " Click "
         },
         {
-          "t": "Post",
+          "t": "Request Approval",
           "b": true
         },
         {
           "t": " (6a), then "
         },
         {
-          "t": "Yes",
+          "t": "Send Approval Request",
           "b": true
         },
         {
-          "t": " (6b)."
+          "t": " (6b), then "
+        },
+        {
+          "t": "Journal Batch",
+          "b": true
+        },
+        {
+          "t": " (6c)."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image6.webp",
-      "alt": "Steps 6a and 6b: Post and Yes",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image25.webp",
+      "alt": "Steps 6a to 6c: Request Approval, Send Approval Request, Journal Batch",
+      "w": 1068,
       "h": 631
     },
     {
@@ -961,6 +1446,178 @@
       "runs": [
         {
           "t": "Step 7. Close the message.",
+          "b": true
+        },
+        {
+          "t": " The message "
+        },
+        {
+          "t": "An approval request has been sent",
+          "i": true
+        },
+        {
+          "t": " appears. Click "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " (7)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image26.webp",
+      "alt": "Step 7: approval request sent message",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Check the Approval Status.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": " (8)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image27.webp",
+      "alt": "Step 8: Pending Approval",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " The request goes to your approver in "
+        },
+        {
+          "t": "Approval User Setup",
+          "b": true
+        },
+        {
+          "t": ". The approver opens "
+        },
+        {
+          "t": "Requests to Approve",
+          "b": true
+        },
+        {
+          "t": ", selects the request and clicks "
+        },
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Wait for the approval.",
+          "b": true
+        },
+        {
+          "t": " Once it is approved, refresh the page. "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " shows "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " (9)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image28.webp",
+      "alt": "Step 9: Approved",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10. Post the line.",
+          "b": true
+        },
+        {
+          "t": " On the "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " tab, click "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " (10a), then "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (10b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/inventory-adjustment-manual/image29.webp",
+      "alt": "Steps 10a and 10b: Post and Yes",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Close the message.",
           "b": true
         },
         {
@@ -978,22 +1635,29 @@
           "b": true
         },
         {
-          "t": "."
+          "t": " (11). The line is cleared and "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " is empty again."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image7.webp",
-      "alt": "Step 7: successfully posted message",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image30.webp",
+      "alt": "Step 11: successfully posted message",
+      "w": 1068,
       "h": 631
     },
     {
       "type": "p",
       "runs": [
         {
-          "t": "Step 8. Check the result.",
+          "t": "Step 12. Check the result.",
           "b": true
         },
         {
@@ -1004,29 +1668,29 @@
           "b": true
         },
         {
-          "t": " and filter by the item. The new entry (8a) shows the "
+          "t": " and drag the scroll bar to the right. The newest entry at the top shows the "
         },
         {
           "t": "Quantity",
           "b": true
         },
         {
-          "t": " added and a "
+          "t": " added (12a) and a "
         },
         {
           "t": "Cost Amount (Actual)",
           "b": true
         },
         {
-          "t": " of 0.00 (8b)."
+          "t": " of 0.00 (12b)."
         }
       ]
     },
     {
       "type": "image",
-      "src": "/manual-images/inventory-adjustment-manual/image16.webp",
-      "alt": "Steps 8a and 8b: new entry with Cost Amount (Actual) 0.00",
-      "w": 1138,
+      "src": "/manual-images/inventory-adjustment-manual/image31.webp",
+      "alt": "Steps 12a and 12b: Quantity and Cost Amount (Actual) 0.00",
+      "w": 1068,
       "h": 631
     },
     {

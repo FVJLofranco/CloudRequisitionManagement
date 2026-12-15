@@ -37,13 +37,13 @@ MANUALS = {
     'finance/BC - Intercompany': (FIN, 'Intercompany', 'Handle transactions between group companies.'),
     'finance/BC - Consolidation': (FIN, 'Consolidation', 'Consolidate company financials in Business Central.'),
     'finance/BC - Month End Procedure': (FIN, 'Month End Procedure', 'The month-end closing checklist and steps.'),
-    'Inventory Adjustment Manual': (FIN, 'Inventory Adjustment', 'Adjust inventory quantities in Business Central.'),
+    'Inventory Adjustment Manual new': (FIN, 'Inventory Adjustment', 'Adjust inventory quantities in Business Central.'),
     'finance/Finance - How to Add a Currency Exchange Rate': (FIN, 'Currency Exchange Rate', 'Add a currency exchange rate in Business Central.'),
     'finance/Finance - How to Reverse a Posted Prepayment Invoice': (FIN, 'Reverse a Prepayment Invoice', 'Reverse a posted prepayment invoice in Business Central.'),
     'finance/Finance - How to View Outstanding Balance per Vendor': (FIN, 'Outstanding Balance per Vendor', 'View how much is still owed to each vendor.'),
 }
 # keep the original URL when a manual is replaced by an "-update" file
-SLUG_OVERRIDE = {'purchasing/Purchasing User Manual-update': 'purchasing-user-manual'}
+SLUG_OVERRIDE = {'Inventory Adjustment Manual new': 'inventory-adjustment-manual', 'purchasing/Purchasing User Manual-update': 'purchasing-user-manual'}
 # for documents whose title is a plain first paragraph instead of a Heading 1
 TITLE_OVERRIDE = {'warehouse/Warehouse - Substituting an Item on Picking List.docx': 'Warehouse: Substituting an Item on a Picking List'}
 # (guide, manual[, after_heading]): the guide is added to the manual instead of getting its own page.
