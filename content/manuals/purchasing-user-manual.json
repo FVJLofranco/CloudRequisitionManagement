@@ -5053,6 +5053,582 @@
       "alt": "",
       "w": 1034,
       "h": 574
+    },
+    {
+      "type": "h2",
+      "text": "How to Post a Prepayment Invoice",
+      "id": "how-to-post-a-prepayment-invoice"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A prepayment invoice bills the vendor for part of a Purchase Order before the goods arrive. Once it is posted, the amount shows as owed to the vendor."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The vendor asks for part of the payment before delivering, for example 30% of the Purchase Order. Purchasing posts a prepayment invoice for that part, and Finance pays it."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The Purchase Order has a "
+        },
+        {
+          "t": "Prepayment %",
+          "b": true
+        },
+        {
+          "t": ", set on the vendor card or in the "
+        },
+        {
+          "t": "Prepayment",
+          "b": true
+        },
+        {
+          "t": " section of the PO."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "You have the vendor's invoice number for "
+        },
+        {
+          "t": "Vendor Invoice No.",
+          "b": true
+        },
+        {
+          "t": " Each number can be used only once per vendor."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The Purchase Order has been sent to approval and has been approved."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Steps",
+      "id": "how-to-post-a-prepayment-invoice-steps"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the vendor card.",
+          "b": true
+        },
+        {
+          "t": " On the Purchase Order, click "
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " (1a), then "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        },
+        {
+          "t": " (1b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image1.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Check the balance before posting.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Balance (LCY)",
+          "b": true
+        },
+        {
+          "t": " shows how much is owed to the vendor (2). In this example it is "
+        },
+        {
+          "t": "0.00",
+          "b": true
+        },
+        {
+          "t": ". Go back to the Purchase Order."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image2.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Check the Prepayment %.",
+          "b": true
+        },
+        {
+          "t": " Scroll down to the "
+        },
+        {
+          "t": "Prepayment",
+          "b": true
+        },
+        {
+          "t": " section. "
+        },
+        {
+          "t": "Prepayment %",
+          "b": true
+        },
+        {
+          "t": " shows the part of the order to bill now (3), for example "
+        },
+        {
+          "t": "30",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image3.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Enter the Vendor Invoice No.",
+          "b": true
+        },
+        {
+          "t": " In the "
+        },
+        {
+          "t": "General",
+          "b": true
+        },
+        {
+          "t": " section, enter the vendor's invoice number in "
+        },
+        {
+          "t": "Vendor Invoice No.",
+          "b": true
+        },
+        {
+          "t": " (4). It must be a number not used before for this vendor."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image4.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the Status.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " shows "
+        },
+        {
+          "t": "Pending Prepayment",
+          "b": true
+        },
+        {
+          "t": " (5): the order is waiting for its prepayment invoice."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image5.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Post the prepayment invoice.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Actions",
+          "b": true
+        },
+        {
+          "t": " (6a) > "
+        },
+        {
+          "t": "Posting",
+          "b": true
+        },
+        {
+          "t": " (6b) > "
+        },
+        {
+          "t": "Prepayment",
+          "b": true
+        },
+        {
+          "t": " (6c) > "
+        },
+        {
+          "t": "Post Prepayment Invoice",
+          "b": true
+        },
+        {
+          "t": " (6d)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image6.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " This is not under the "
+        },
+        {
+          "t": "Post",
+          "b": true
+        },
+        {
+          "t": " button. Use the "
+        },
+        {
+          "t": "Prepayment",
+          "b": true
+        },
+        {
+          "t": " menu."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 7. Confirm.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (7)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image7.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 8. Check the posted invoice.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Prepayment Invoices",
+          "b": true
+        },
+        {
+          "t": ". The new prepayment invoice is listed (8), for example "
+        },
+        {
+          "t": "PPPA000016",
+          "b": true
+        },
+        {
+          "t": ", for 30% of the order."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image8.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 9. Check the balance after posting.",
+          "b": true
+        },
+        {
+          "t": " Open the vendor card again ("
+        },
+        {
+          "t": "Order",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Vendor",
+          "b": true
+        },
+        {
+          "t": "). "
+        },
+        {
+          "t": "Balance (LCY)",
+          "b": true
+        },
+        {
+          "t": " now shows the prepayment amount (9), in this example "
+        },
+        {
+          "t": "2,878.18",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image9.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 10. Check the vendor ledger.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "Balance (LCY)",
+          "b": true
+        },
+        {
+          "t": " amount. The ledger lists the prepayment invoice (10a). Scroll right: "
+        },
+        {
+          "t": "Amount",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "Remaining Amount",
+          "b": true
+        },
+        {
+          "t": " are negative (10b), meaning this amount is owed to the vendor until it is paid."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image10.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image11.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 11. Release the Purchase Order.",
+          "b": true
+        },
+        {
+          "t": " Go back to the Purchase Order. On the "
+        },
+        {
+          "t": "Home",
+          "b": true
+        },
+        {
+          "t": " tab, click the arrow next to "
+        },
+        {
+          "t": "Release",
+          "b": true
+        },
+        {
+          "t": " (11a), then "
+        },
+        {
+          "t": "Release",
+          "b": true
+        },
+        {
+          "t": " (11b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image12.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 12. Check the Status.",
+          "b": true
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " changes to "
+        },
+        {
+          "t": "Released",
+          "b": true
+        },
+        {
+          "t": " (12)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/purchasing-how-to-post-a-prepayment-invoice/image13.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
     }
   ]
 }

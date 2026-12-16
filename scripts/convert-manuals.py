@@ -60,6 +60,7 @@ MERGE_INTO = [
     ('warehouse/Warehouse - How to Undo a Receipt After the Items Were Issued', WH),
     ('purchasing/Purchasing - How to Reprocess Request Lines from a Worksheet or Purchase Order', PU),
     (CANCEL, PU),
+    ('purchasing/Purchasing - How to Post a Prepayment Invoice', PU),
 ]
 MERGED = {e[0] for e in MERGE_INTO}
 # appended guides of these manuals are grouped as subsections under one h2 with this title
