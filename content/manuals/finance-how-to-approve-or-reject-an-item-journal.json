@@ -1,0 +1,414 @@
+{
+  "slug": "finance-how-to-approve-or-reject-an-item-journal",
+  "group": "Finance (Business Central)",
+  "role": "Approve or Reject an Item Journal",
+  "title": "Business Central: Approve or Reject an Item Journal",
+  "description": "Approve or reject an item journal in Business Central.",
+  "source": "finance/Finance - How to Approve or Reject an Item Journal.docx",
+  "blocks": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Approvers use "
+        },
+        {
+          "t": "Requests to Approve",
+          "b": true
+        },
+        {
+          "t": " to approve or reject item journal batches sent to them. A batch can only be posted after it is approved."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Scenario:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "A user filled in an item journal (for example an inventory adjustment) and sent the batch for approval. Its "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " shows "
+        },
+        {
+          "t": "Pending Approval",
+          "b": true
+        },
+        {
+          "t": ", and it can't be posted until you approve it."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Prerequisites:",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "You are set as the user's approver in "
+        },
+        {
+          "t": "Approval User Setup",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "The user has sent the batch with "
+        },
+        {
+          "t": "Request Approval",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Send Approval Request",
+          "b": true
+        },
+        {
+          "t": " > "
+        },
+        {
+          "t": "Journal Batch",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A. Approve an Item Journal",
+      "id": "a-approve-an-item-journal"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Requests to Approve.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "search icon",
+          "b": true
+        },
+        {
+          "t": " at the top right (1a), type "
+        },
+        {
+          "t": "requests to approve",
+          "b": true
+        },
+        {
+          "t": " (1b), then click "
+        },
+        {
+          "t": "Requests to Approve",
+          "b": true
+        },
+        {
+          "t": " (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-approve-or-reject-an-item-journal/image1.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Approve the request.",
+          "b": true
+        },
+        {
+          "t": " Select the item journal request (2a). The "
+        },
+        {
+          "t": "Details",
+          "b": true
+        },
+        {
+          "t": " column shows the batch, for example Item Journal Batch: ITEM,ITEM, and "
+        },
+        {
+          "t": "Sender ID",
+          "b": true
+        },
+        {
+          "t": " shows who sent it. Click "
+        },
+        {
+          "t": "Approve",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-approve-or-reject-an-item-journal/image2.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " To see what's in the batch before approving, select the request and click "
+        },
+        {
+          "t": "Open Record",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Check the list.",
+          "b": true
+        },
+        {
+          "t": " The request is no longer in "
+        },
+        {
+          "t": "Requests to Approve",
+          "b": true
+        },
+        {
+          "t": " (3)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-approve-or-reject-an-item-journal/image3.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Check the Approval Status.",
+          "b": true
+        },
+        {
+          "t": " Open "
+        },
+        {
+          "t": "Item Journals",
+          "b": true
+        },
+        {
+          "t": " and select the same batch. "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " shows "
+        },
+        {
+          "t": "Approved",
+          "b": true
+        },
+        {
+          "t": " (4). The user who sent it can now post the batch."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-approve-or-reject-an-item-journal/image4.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "h2",
+      "text": "B. Reject an Item Journal",
+      "id": "b-reject-an-item-journal"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Reject a request when the batch has a mistake, for example the wrong item, quantity or bin."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Requests to Approve.",
+          "b": true
+        },
+        {
+          "t": " Same as Step 1 of section A."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Reject the request.",
+          "b": true
+        },
+        {
+          "t": " Select the item journal request (2a), then click "
+        },
+        {
+          "t": "Reject",
+          "b": true
+        },
+        {
+          "t": " (2b). The request is rejected right away; no confirmation message appears."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-approve-or-reject-an-item-journal/image5.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Check the list.",
+          "b": true
+        },
+        {
+          "t": " The request is no longer in "
+        },
+        {
+          "t": "Requests to Approve",
+          "b": true
+        },
+        {
+          "t": " (3)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-approve-or-reject-an-item-journal/image6.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Check the Approval Status.",
+          "b": true
+        },
+        {
+          "t": " Open "
+        },
+        {
+          "t": "Item Journals",
+          "b": true
+        },
+        {
+          "t": " and select the same batch. "
+        },
+        {
+          "t": "Approval Status",
+          "b": true
+        },
+        {
+          "t": " shows "
+        },
+        {
+          "t": "Rejected",
+          "b": true
+        },
+        {
+          "t": " (4). The lines stay in the journal and are not posted."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-approve-or-reject-an-item-journal/image7.webp",
+      "alt": "",
+      "w": 1068,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note:",
+          "b": true
+        },
+        {
+          "t": " Tell the sender why it was rejected. They fix the lines and send the batch for approval again."
+        }
+      ]
+    }
+  ]
+}
