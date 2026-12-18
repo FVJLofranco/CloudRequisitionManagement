@@ -62,13 +62,13 @@ MERGE_INTO = [
     ('purchasing/Purchasing - How to Reprocess Request Lines from a Worksheet or Purchase Order', PU),
     (CANCEL, PU),
     ('purchasing/Purchasing - How to Post a Prepayment Invoice', PU),
-    (ASSET_ID, 'finance/BC - Fixed Asset'),
+    (ASSET_ID, 'finance/BC - Fixed Asset', 'A. Create a Fixed Asset'),
 ]
-# per-guide options: 'heading' (section title), 'intro' (lead-in sentence), 'label' (letter; relabels the guide's A./B./C. headings as E.1/E.2/...)
+# per-guide options: 'heading' (section title), 'intro' (lead-in sentence), 'label' (letter; relabels the guide's A./B./C. headings as A.1.1/A.1.2/...)
 MERGE_OPTS = {ASSET_ID: {
-    'heading': 'E. Adding an Asset ID for a Requisition',
+    'heading': 'A.1 Adding an Asset ID for a Requisition',
     'intro': 'If you want to add a new asset ID so it can be used in a requisition, follow the steps below.',
-    'label': 'E',
+    'label': 'A.1',
 }}
 MERGED = {e[0] for e in MERGE_INTO}
 # appended guides of these manuals are grouped as subsections under one h2 with this title
