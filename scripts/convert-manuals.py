@@ -38,7 +38,6 @@ MANUALS = {
     'finance/BC - Consolidation': (FIN, 'Consolidation', 'Consolidate company financials in Business Central.'),
     'finance/BC - Month End Procedure': (FIN, 'Month End Procedure', 'The month-end closing checklist and steps.'),
     'Inventory Adjustment Manual new': (FIN, 'Inventory Adjustment', 'Adjust inventory quantities in Business Central.'),
-    'finance/Finance - How to Add Asset ID for Requisition': (FIN, 'Add Asset ID for Requisition', 'Add an asset ID to a requisition in Business Central.'),
     'finance/Finance - How to Add a Currency Exchange Rate': (FIN, 'Currency Exchange Rate', 'Add a currency exchange rate in Business Central.'),
     'finance/Finance - How to Approve or Reject an Item Journal': (FIN, 'Approve or Reject an Item Journal', 'Approve or reject an item journal in Business Central.'),
     'finance/Finance - How to Reverse a Posted Prepayment Invoice': (FIN, 'Reverse a Prepayment Invoice', 'Reverse a posted prepayment invoice in Business Central.'),
@@ -52,6 +51,7 @@ TITLE_OVERRIDE = {'warehouse/Warehouse - Substituting an Item on Picking List.do
 # Without after_heading it is appended as a new last section; with it, it is inserted as a subsection
 # right after the section whose heading starts with that text.
 WH, PU = 'warehouse/Warehouse User Manual', 'purchasing/Purchasing User Manual-update'
+ASSET_ID = 'finance/Finance - How to Add Asset ID for Requisition'
 CANCEL = 'Purch + Warehouse - How to Cancel an Approved Request'
 MERGE_INTO = [
     ('warehouse/Warehouse - Substituting an Item on Picking List.docx', WH),
@@ -62,7 +62,14 @@ MERGE_INTO = [
     ('purchasing/Purchasing - How to Reprocess Request Lines from a Worksheet or Purchase Order', PU),
     (CANCEL, PU),
     ('purchasing/Purchasing - How to Post a Prepayment Invoice', PU),
+    (ASSET_ID, 'finance/BC - Fixed Asset'),
 ]
+# per-guide options: 'heading' (section title), 'intro' (lead-in sentence), 'label' (letter; relabels the guide's A./B./C. headings as E.1/E.2/...)
+MERGE_OPTS = {ASSET_ID: {
+    'heading': 'E. Adding an Asset ID for a Requisition',
+    'intro': 'If you want to add a new asset ID so it can be used in a requisition, follow the steps below.',
+    'label': 'E',
+}}
 MERGED = {e[0] for e in MERGE_INTO}
 # appended guides of these manuals are grouped as subsections under one h2 with this title
 SPECIAL_SECTION = {WH: 'Special Scenarios'}
@@ -337,7 +344,8 @@ def build(rel):
             continue
         sub = convert(src)
         # section heading = guide title without a "Role - " / "Role: " prefix
-        heading = re.sub(r'^(Purch \+ Warehouse|Purchasing|Warehouse) - ', '', sub['title'].split(': ', 1)[-1])
+        opts = MERGE_OPTS.get(src, {})
+        heading = opts.get('heading') or re.sub(r'^(Purch \+ Warehouse|Purchasing|Warehouse) - ', '', sub['title'].split(': ', 1)[-1])
         ids = {b.get('id') for b in m['blocks']}
         hid, n = slugify(heading), 1
         while hid in ids:
@@ -352,8 +360,14 @@ def build(rel):
         level = 'h2' if after is None and not grouped else 'h3'
         demote = {'h2': 'h3', 'h3': 'h4'} if level == 'h2' else {'h2': 'h4', 'h3': 'h4'}
         new = [{'type': level, 'text': heading, 'id': hid}]
+        if opts.get('intro'):
+            new.append({'type': 'p', 'runs': [{'t': opts['intro']}]})
+        k = 0
         for b in blocks:
             b = dict(b)
+            if opts.get('label') and b['type'] == 'h2':
+                k += 1
+                b['text'] = f"{opts['label']}.{k} " + re.sub(r'^[A-Z]\d*\.\s*', '', b['text'])
             if 'id' in b:
                 b['id'] = f'{hid}-{b["id"]}'
             b['type'] = demote.get(b['type'], b['type'])
