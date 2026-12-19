@@ -38,6 +38,7 @@ MANUALS = {
     'finance/BC - Consolidation': (FIN, 'Consolidation', 'Consolidate company financials in Business Central.'),
     'finance/BC - Month End Procedure': (FIN, 'Month End Procedure', 'The month-end closing checklist and steps.'),
     'Inventory Adjustment Manual new': (FIN, 'Inventory Adjustment', 'Adjust inventory quantities in Business Central.'),
+    'finance/Finance - How to Make a Site and Project Site for Requisition': (FIN, 'Site and Project Site', 'Create a site and a project site for use in requisitions.'),
     'finance/Finance - How to Add a Currency Exchange Rate': (FIN, 'Currency Exchange Rate', 'Add a currency exchange rate in Business Central.'),
     'finance/Finance - How to Approve or Reject an Item Journal': (FIN, 'Approve or Reject an Item Journal', 'Approve or reject an item journal in Business Central.'),
     'finance/Finance - How to Reverse a Posted Prepayment Invoice': (FIN, 'Reverse a Prepayment Invoice', 'Reverse a posted prepayment invoice in Business Central.'),
