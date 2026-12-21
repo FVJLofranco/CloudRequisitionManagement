@@ -5397,6 +5397,516 @@
     },
     {
       "type": "h2",
+      "text": "E. Setting Up Zones and Bins",
+      "id": "e-setting-up-zones-and-bins"
+    },
+    {
+      "type": "h3",
+      "text": "Overview",
+      "id": "e-setting-up-zones-and-bins-overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This guide shows the Warehouse how to set up storage areas in a warehouse location in Business Central. A "
+        },
+        {
+          "t": "zone",
+          "b": true
+        },
+        {
+          "t": " is an area of the warehouse, for example a floor or a stockroom. A "
+        },
+        {
+          "t": "bin",
+          "b": true
+        },
+        {
+          "t": " is a storage spot inside a zone. Add the zone first (Section A), then add its bin codes (Section B)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 1a, 1b)."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "E.1 Adding a Zone",
+      "id": "e-setting-up-zones-and-bins-a-adding-a-zone"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The example below adds zone "
+        },
+        {
+          "t": "TESTZONE",
+          "b": true
+        },
+        {
+          "t": " to warehouse location "
+        },
+        {
+          "t": "SPL",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open Locations.",
+          "b": true
+        },
+        {
+          "t": " Click the search icon (1a), type "
+        },
+        {
+          "t": "Locations",
+          "b": true
+        },
+        {
+          "t": " (1b), then click "
+        },
+        {
+          "t": "Locations",
+          "b": true
+        },
+        {
+          "t": " under Go to Pages and Tasks (1c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image1.webp",
+      "alt": "Step 1: search icon, Locations typed, and Locations result",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Select the warehouse.",
+          "b": true
+        },
+        {
+          "t": " Click the warehouse’s code, for example "
+        },
+        {
+          "t": "SPL",
+          "b": true
+        },
+        {
+          "t": ". Its Location Card opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image2.webp",
+      "alt": "Step 2: SPL in the Locations list",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Open Zones.",
+          "b": true
+        },
+        {
+          "t": " On the Location Card, click "
+        },
+        {
+          "t": "Zones",
+          "b": true
+        },
+        {
+          "t": ". If it is not shown, look under the "
+        },
+        {
+          "t": "Location",
+          "b": true
+        },
+        {
+          "t": " menu."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image3.webp",
+      "alt": "Step 3: Zones on the Location Card",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Add a new zone.",
+          "b": true
+        },
+        {
+          "t": " The warehouse’s zones are listed. Click "
+        },
+        {
+          "t": "+ New",
+          "b": true
+        },
+        {
+          "t": ". A blank line is added at the top."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image4.webp",
+      "alt": "Step 4: + New on the Zones list",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter the Code.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Code",
+          "b": true
+        },
+        {
+          "t": ", type a short name for the zone, for example "
+        },
+        {
+          "t": "TESTZONE",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image5.webp",
+      "alt": "Step 5: Code filled in on the new line",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 6. Enter the Description.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": ", type what the zone is, for example "
+        },
+        {
+          "t": "Test Zone for User Manual",
+          "b": true
+        },
+        {
+          "t": ". Press "
+        },
+        {
+          "t": "Enter",
+          "b": true
+        },
+        {
+          "t": " or click outside the line. "
+        },
+        {
+          "t": "Saved",
+          "b": true
+        },
+        {
+          "t": " shows at the top right when the zone is saved."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image6.webp",
+      "alt": "Step 6: Description filled in",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The new zone is saved and listed with the warehouse’s other zones."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image7.webp",
+      "alt": "New zone TESTZONE saved in the Zones list",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note: There is no Save button. The line saves when you leave it."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "E.2 Adding a Bin Code",
+      "id": "e-setting-up-zones-and-bins-b-adding-a-bin-code"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The example below adds bin "
+        },
+        {
+          "t": "TEST-BIN-1",
+          "b": true
+        },
+        {
+          "t": " to zone "
+        },
+        {
+          "t": "TESTZONE",
+          "b": true
+        },
+        {
+          "t": " in warehouse location "
+        },
+        {
+          "t": "SPL",
+          "b": true
+        },
+        {
+          "t": ". The zone must already exist (Section A)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the warehouse’s Zones.",
+          "b": true
+        },
+        {
+          "t": " Follow Steps 1 to 3 of Section A: open "
+        },
+        {
+          "t": "Locations",
+          "b": true
+        },
+        {
+          "t": ", select the warehouse, then click "
+        },
+        {
+          "t": "Zones",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the zone’s bins.",
+          "b": true
+        },
+        {
+          "t": " Click the zone’s line to select it, for example "
+        },
+        {
+          "t": "TESTZONE",
+          "b": true
+        },
+        {
+          "t": " (2a), then click "
+        },
+        {
+          "t": "Bins",
+          "b": true
+        },
+        {
+          "t": " (2b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image8.webp",
+      "alt": "Step 2: TESTZONE selected and the Bins button",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Add a new bin.",
+          "b": true
+        },
+        {
+          "t": " The bins already in that zone are listed. Click "
+        },
+        {
+          "t": "+ New",
+          "b": true
+        },
+        {
+          "t": ". A blank line is added at the top."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image9.webp",
+      "alt": "Step 3: + New on the Bins list",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Enter the Code.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Code",
+          "b": true
+        },
+        {
+          "t": ", type the bin code, for example "
+        },
+        {
+          "t": "TEST-BIN-1",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image10.webp",
+      "alt": "Step 4: bin Code filled in",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Enter the Description.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Description",
+          "b": true
+        },
+        {
+          "t": ", type what the bin is, for example "
+        },
+        {
+          "t": "Test Bin for User Manual",
+          "b": true
+        },
+        {
+          "t": ". Description can be left empty. Click another line or outside the list to save. "
+        },
+        {
+          "t": "Saved",
+          "b": true
+        },
+        {
+          "t": " shows at the top right."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image11.webp",
+      "alt": "Step 5: bin Description filled in",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The new bin is saved and listed under the zone."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-setting-up-zones-and-bins/image12.webp",
+      "alt": "New bin TEST-BIN-1 saved in the Bins list",
+      "w": 1135,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note: A bin added from a zone’s "
+        },
+        {
+          "t": "Bins",
+          "b": true
+        },
+        {
+          "t": " list belongs to that zone."
+        }
+      ]
+    },
+    {
+      "type": "h2",
       "text": "Special Scenarios",
       "id": "special-scenarios"
     },

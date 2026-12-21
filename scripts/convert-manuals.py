@@ -64,9 +64,12 @@ MERGE_INTO = [
     (CANCEL, PU),
     ('purchasing/Purchasing - How to Post a Prepayment Invoice', PU),
     (ASSET_ID, 'finance/BC - Fixed Asset', 'A. Create a Fixed Asset'),
+    ('warehouse/Warehouse - Setting Up Zones and Bins', WH, 'D. Request for Stock'),
 ]
 # per-guide options: 'heading' (section title), 'intro' (lead-in sentence), 'label' (letter; relabels the guide's A./B./C. headings as A.1.1/A.1.2/...)
-MERGE_OPTS = {ASSET_ID: {
+MERGE_OPTS = {
+  'warehouse/Warehouse - Setting Up Zones and Bins': {'heading': 'E. Setting Up Zones and Bins', 'label': 'E', 'level': 'h2'},
+  ASSET_ID: {
     'heading': 'A.1 Adding an Asset ID for a Requisition',
     'intro': 'If you want to add a new asset ID so it can be used in a requisition, follow the steps below.',
     'label': 'A.1',
@@ -354,11 +357,12 @@ def build(rel):
             hid = f'{slugify(heading)}-{n}'
         blocks = sub['blocks']
         # drop a leading heading that just repeats the guide title
+        blocks = [b for b in blocks if not (b['type'] in ('h2', 'h3', 'h4') and not b['text'].strip())]
         if blocks and blocks[0]['type'] == 'h2' and slugify(blocks[0]['text']) == slugify(heading):
             blocks = blocks[1:]
         # appended guide = h2 section; inserted guide = h3 subsection. Its own headings nest beneath.
         grouped = after is None and tgt in SPECIAL_SECTION
-        level = 'h2' if after is None and not grouped else 'h3'
+        level = opts.get('level') or ('h2' if after is None and not grouped else 'h3')
         demote = {'h2': 'h3', 'h3': 'h4'} if level == 'h2' else {'h2': 'h4', 'h3': 'h4'}
         new = [{'type': level, 'text': heading, 'id': hid}]
         if opts.get('intro'):
@@ -366,7 +370,7 @@ def build(rel):
         k = 0
         for b in blocks:
             b = dict(b)
-            if opts.get('label') and b['type'] == 'h2':
+            if opts.get('label') and b['type'] == 'h2' and re.match(r'^[A-Z]\d*\.\s', b['text']):
                 k += 1
                 b['text'] = f"{opts['label']}.{k} " + re.sub(r'^[A-Z]\d*\.\s*', '', b['text'])
             if 'id' in b:
