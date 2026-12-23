@@ -15,7 +15,7 @@
       "type": "p",
       "runs": [
         {
-          "t": "This manual covers the Warehouse role in the Dynamics 365 Business Central Warehouse dashboard: processing approved requests. It has four sections: A. requests with stock (Picking List), B. requests with no stock (sent to Purchasing), C. Non-stock requests, and D. Request for Stock."
+          "t": "This manual covers the Warehouse role in the Dynamics 365 Business Central Warehouse dashboard: processing approved requests. It starts with the Warehouse Dashboard, then has four sections: A. requests with stock (Picking List), B. requests with no stock (sent to Purchasing), C. Non-stock requests, and D. Request for Stock."
         }
       ]
     },
@@ -26,6 +26,1217 @@
           "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 4a, 4b)."
         }
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Warehouse Dashboard",
+      "id": "warehouse-dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The Warehouse Dashboard is the first page you see when you sign in to Business Central as Warehouse. It shows cards in seven groups: "
+        },
+        {
+          "t": "REQUISITION",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "ADD NEW ITEM",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "WAREHOUSE STOCK REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "SITE PURCHASE REQUESTS",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "WAREHOUSE RECEIVING",
+          "b": true
+        },
+        {
+          "t": ", "
+        },
+        {
+          "t": "NON-STOCK RECEIVING",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "ISSUANCE",
+          "b": true
+        },
+        {
+          "t": ". Each card shows how many documents are at that stage. Click a card to open those records; a few cards show a count only."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The sidebar on the left opens the full Warehouse lists."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Sidebar item"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it opens"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Request List",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "All requests created."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Issuance List",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "All Picking Lists created, with their status."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Warehouse Receipts",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "All Warehouse Receipts."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Outstanding",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Request lines sent to Purchasing that have not been processed yet."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Item List",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "All items."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Bin Contents",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "All items and the bins they are stored in."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Picking List",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "The same list as "
+              },
+              {
+                "t": "Issuance List",
+                "b": true
+              },
+              {
+                "t": "."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Dispatch Area",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "All request locations, for example DIDIPIO."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "Packing List",
+                "b": true
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "All Packing Lists, whatever their status."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image1.webp",
+      "alt": "Warehouse Dashboard with the sidebar",
+      "w": 976,
+      "h": 574
+    },
+    {
+      "type": "h4",
+      "text": "REQUISITION",
+      "id": "requisition"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These cards follow requests from approval to completion. A request can be counted on more than one card; for example, a request with lines sent to Purchasing shows on both "
+        },
+        {
+          "t": "PROCESSING",
+          "b": true
+        },
+        {
+          "t": " and "
+        },
+        {
+          "t": "SENT TO PURCHASING",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "TO PROCESS"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Approved requests waiting for the Warehouse to process (Sections A, B and C start here)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PROCESSING"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Requests where the Warehouse has completed at least one action: "
+              },
+              {
+                "t": "Create Picking List",
+                "b": true
+              },
+              {
+                "t": ", "
+              },
+              {
+                "t": "Request to Purchase",
+                "b": true
+              },
+              {
+                "t": " or "
+              },
+              {
+                "t": "Request to Stock",
+                "b": true
+              },
+              {
+                "t": "."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "SENT TO PURCHASING"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Requests with lines sent to Purchasing because there is no stock (Section B)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "ISSUANCE"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Requests that has been sent to Issuance."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "COMPLETED"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Requests tagged as Completed"
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image2.webp",
+      "alt": "REQUISITION cards",
+      "w": 680,
+      "h": 367
+    },
+    {
+      "type": "h4",
+      "text": "ADD NEW ITEM",
+      "id": "add-new-item"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "This card counts requests for new inventory items. The Warehouse user approves them."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PENDING APPROVAL"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Requests for new inventory items waiting for the Warehouse user to approve them."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image3.webp",
+      "alt": "ADD NEW ITEM card",
+      "w": 680,
+      "h": 200
+    },
+    {
+      "type": "h4",
+      "text": "WAREHOUSE STOCK REQUESTS",
+      "id": "warehouse-stock-requests"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These cards count the Warehouse's own requests to restock its inventory (Section D)."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "CREATED"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Warehouse-type stock requests that are still being prepared."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PENDING APPROVAL"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Warehouse stock requests sent for approval (Section D.2)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "APPROVED"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Approved Warehouse stock requests."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "COMPLETED"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Completed Warehouse stock requests."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image4.webp",
+      "alt": "WAREHOUSE STOCK REQUESTS cards",
+      "w": 680,
+      "h": 198
+    },
+    {
+      "type": "h4",
+      "text": "SITE PURCHASE REQUESTS",
+      "id": "site-purchase-requests"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These cards show how far site requests sent to Purchasing have gone. Only "
+        },
+        {
+          "t": "SENT TO PURCHASING",
+          "b": true
+        },
+        {
+          "t": " opens a list; the other three cards are counts only."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "SENT TO PURCHASING"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Site requests sent to Purchasing. Click it to open the requests."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PURCHASE QUOTE WORKSHEET"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Purchase Quote Worksheets Purchasing has created."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "APPROVED PO"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Approved purchase orders."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "ISSUED PO"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Purchase orders with the "
+              },
+              {
+                "t": "Issued",
+                "b": true
+              },
+              {
+                "t": " toggle turned on."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image5.webp",
+      "alt": "SITE PURCHASE REQUESTS cards",
+      "w": 680,
+      "h": 200
+    },
+    {
+      "type": "h4",
+      "text": "WAREHOUSE RECEIVING",
+      "id": "warehouse-receiving"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These cards count Warehouse Receipts for stock items bought by Purchasing. Once received, a Posted Warehouse Receipt goes one of two ways: to the Dispatch Area with "
+        },
+        {
+          "t": "Issuance",
+          "b": true
+        },
+        {
+          "t": ", to be issued to the requester, or into the company's own inventory with "
+        },
+        {
+          "t": "Move to Storage Bin",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "TO RECEIVE"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Warehouse Receipts for stock purchases waiting to be received (Sections B.2 and D.3)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "RECEIVED"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Posted Warehouse Receipts (Sections B.3 and D.4)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "ISSUANCE"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Posted Warehouse Receipts sent to the Dispatch Area with "
+              },
+              {
+                "t": "Issuance",
+                "b": true
+              },
+              {
+                "t": ", to be issued to the requester."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "WAREHOUSE INVENTORY"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Posted Warehouse Receipts moved into the company's own inventory with "
+              },
+              {
+                "t": "Move to Storage Bin",
+                "b": true
+              },
+              {
+                "t": ". These items are not issued now and can be used for future requests (Section D.4)."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image6.webp",
+      "alt": "WAREHOUSE RECEIVING cards",
+      "w": 680,
+      "h": 200
+    },
+    {
+      "type": "h4",
+      "text": "NON-STOCK RECEIVING",
+      "id": "non-stock-receiving"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These cards count Posted Purchase Receipts for non-stock items (Section C). They follow the "
+        },
+        {
+          "t": "Received",
+          "b": true
+        },
+        {
+          "t": " toggle on the receipt, which works as a tag: clicking "
+        },
+        {
+          "t": "Issuance (Move to Dispatch Area)",
+          "b": true
+        },
+        {
+          "t": " does not move a receipt to another card."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "TO RECEIVE"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Non-stock purchase receipts waiting to be received (Section C)."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "RECEIVED"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Posted Purchase Receipts with the "
+              },
+              {
+                "t": "Received",
+                "b": true
+              },
+              {
+                "t": " toggle turned off. They stay here even after "
+              },
+              {
+                "t": "Issuance (Move to Dispatch Area)",
+                "b": true
+              },
+              {
+                "t": " is clicked."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "ISSUANCE CREATED"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Posted Purchase Receipts with the "
+              },
+              {
+                "t": "Received",
+                "b": true
+              },
+              {
+                "t": " toggle turned on."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image7.webp",
+      "alt": "NON-STOCK RECEIVING cards",
+      "w": 680,
+      "h": 200
+    },
+    {
+      "type": "h4",
+      "text": "ISSUANCE",
+      "id": "issuance"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "These cards follow Picking Lists and Packing Lists from picking until the requesting location receives the items."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            [
+              {
+                "t": "Card"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "What it shows"
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PICKING"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Picking Lists with status Open or Released."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "DISPATCH AREA"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Picking Lists with status In Dispatch Area, ready for a Packing List."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "PACKING"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Packing Lists with status Open or Dispatched."
+              }
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              {
+                "t": "RECEIVED BY REQUESTOR"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "t": "Packing Lists the requesting location has received in the Portal."
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image8.webp",
+      "alt": "ISSUANCE cards",
+      "w": 680,
+      "h": 198
+    },
+    {
+      "type": "h4",
+      "text": "Opening a list from the dashboard",
+      "id": "opening-a-list-from-the-dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Click a card.",
+          "b": true
+        },
+        {
+          "t": " For example, under "
+        },
+        {
+          "t": "REQUISITION",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "TO PROCESS",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image9.webp",
+      "alt": "Step 1: TO PROCESS card",
+      "w": 976,
+      "h": 574
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open a document.",
+          "b": true
+        },
+        {
+          "t": " The list for that card opens. Click the document's number under "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " to open it. To go back to the dashboard, click the "
+        },
+        {
+          "t": "Back",
+          "b": true
+        },
+        {
+          "t": " arrow at the top left."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image10.webp",
+      "alt": "Step 2: document number and the Back arrow",
+      "w": 976,
+      "h": 574
+    },
+    {
+      "type": "h4",
+      "text": "Opening the Dispatch Area from the dashboard",
+      "id": "opening-the-dispatch-area-from-the-dashboard"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click the DISPATCH AREA card.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "ISSUANCE",
+          "b": true
+        },
+        {
+          "t": ", click "
+        },
+        {
+          "t": "DISPATCH AREA",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image11.webp",
+      "alt": "Step 3: DISPATCH AREA card",
+      "w": 976,
+      "h": 574
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Open the Dispatch Area for a Picking List.",
+          "b": true
+        },
+        {
+          "t": " Select the Picking List line (4a), then click "
+        },
+        {
+          "t": "Open Dispatch Area",
+          "b": true
+        },
+        {
+          "t": " (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image12.webp",
+      "alt": "Steps 4a and 4b: Picking List line and Open Dispatch Area",
+      "w": 976,
+      "h": 574
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Continue on the Dispatch Area page.",
+          "b": true
+        },
+        {
+          "t": " The Dispatch Area page for the request location opens. Continue from Step 3 of A.2 to create the Packing List."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image13.webp",
+      "alt": "Step 5: Dispatch Area page for the location",
+      "w": 976,
+      "h": 574
     },
     {
       "type": "h2",
@@ -73,7 +1284,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image1.webp",
+      "src": "/manual-images/warehouse-user-manual/image14.webp",
       "alt": "Step 1: TO PROCESS card",
       "w": 1024,
       "h": 631
@@ -99,7 +1310,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image2.webp",
+      "src": "/manual-images/warehouse-user-manual/image15.webp",
       "alt": "Step 2: request number in the Request List",
       "w": 1024,
       "h": 631
@@ -115,7 +1326,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image3.webp",
+      "src": "/manual-images/warehouse-user-manual/image16.webp",
       "alt": "Step 3: Create Picking List button",
       "w": 1024,
       "h": 631
@@ -169,14 +1380,14 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image4.webp",
+      "src": "/manual-images/warehouse-user-manual/image17.webp",
       "alt": "Step 4a: Select More in the row menu",
       "w": 1024,
       "h": 631
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image5.webp",
+      "src": "/manual-images/warehouse-user-manual/image18.webp",
       "alt": "Steps 4b and 4c: lines ticked and the OK button",
       "w": 1024,
       "h": 631
@@ -209,7 +1420,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image6.webp",
+      "src": "/manual-images/warehouse-user-manual/image19.webp",
       "alt": "Step 5: Assigned Picker field",
       "w": 1024,
       "h": 631
@@ -248,7 +1459,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image7.webp",
+      "src": "/manual-images/warehouse-user-manual/image20.webp",
       "alt": "P1: Print button",
       "w": 1024,
       "h": 631
@@ -274,7 +1485,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image8.webp",
+      "src": "/manual-images/warehouse-user-manual/image21.webp",
       "alt": "P2: Picking List report in the Print menu",
       "w": 1024,
       "h": 631
@@ -307,7 +1518,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image9.webp",
+      "src": "/manual-images/warehouse-user-manual/image22.webp",
       "alt": "P3: Preview & Close button",
       "w": 1024,
       "h": 631
@@ -333,7 +1544,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image10.webp",
+      "src": "/manual-images/warehouse-user-manual/image23.webp",
       "alt": "P4: close button on the print preview",
       "w": 1024,
       "h": 631
@@ -371,7 +1582,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image11.webp",
+      "src": "/manual-images/warehouse-user-manual/image24.webp",
       "alt": "Step 6: horizontal scroll bar under Lines",
       "w": 1024,
       "h": 631
@@ -390,7 +1601,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image12.webp",
+      "src": "/manual-images/warehouse-user-manual/image25.webp",
       "alt": "Step 7: Quantity Picked value",
       "w": 1024,
       "h": 631
@@ -442,7 +1653,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image13.webp",
+      "src": "/manual-images/warehouse-user-manual/image26.webp",
       "alt": "Step 8: Quantity entered and the OK button",
       "w": 1024,
       "h": 631
@@ -468,7 +1679,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image14.webp",
+      "src": "/manual-images/warehouse-user-manual/image27.webp",
       "alt": "Step 9: selected line and the Picked button",
       "w": 1024,
       "h": 631
@@ -508,7 +1719,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image15.webp",
+      "src": "/manual-images/warehouse-user-manual/image28.webp",
       "alt": "Step 10: lines showing Picked and the Release button",
       "w": 1024,
       "h": 631
@@ -527,7 +1738,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image16.webp",
+      "src": "/manual-images/warehouse-user-manual/image29.webp",
       "alt": "Step 11: Move to Dispatch Area button",
       "w": 1024,
       "h": 631
@@ -546,7 +1757,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image17.webp",
+      "src": "/manual-images/warehouse-user-manual/image30.webp",
       "alt": "Step 12: Yes on the confirmation",
       "w": 1024,
       "h": 631
@@ -565,7 +1776,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image18.webp",
+      "src": "/manual-images/warehouse-user-manual/image31.webp",
       "alt": "Step 13: OK on the confirmation message",
       "w": 1024,
       "h": 631
@@ -594,7 +1805,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image19.webp",
+      "src": "/manual-images/warehouse-user-manual/image32.webp",
       "alt": "Picking List with status In Dispatch Area",
       "w": 1024,
       "h": 631
@@ -633,7 +1844,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image20.webp",
+      "src": "/manual-images/warehouse-user-manual/image33.webp",
       "alt": "Step 1: Dispatch Area in the sidebar",
       "w": 1024,
       "h": 631
@@ -659,7 +1870,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image21.webp",
+      "src": "/manual-images/warehouse-user-manual/image34.webp",
       "alt": "Step 2: request location in the Dispatch Areas list",
       "w": 1024,
       "h": 631
@@ -718,7 +1929,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image22.webp",
+      "src": "/manual-images/warehouse-user-manual/image35.webp",
       "alt": "Step 3: selected line and the Create Packing List button",
       "w": 1024,
       "h": 631
@@ -744,7 +1955,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image23.webp",
+      "src": "/manual-images/warehouse-user-manual/image36.webp",
       "alt": "Step 4: Get Items to Pack button",
       "w": 1024,
       "h": 631
@@ -784,7 +1995,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image24.webp",
+      "src": "/manual-images/warehouse-user-manual/image37.webp",
       "alt": "Step 5: item selected and the OK button",
       "w": 1024,
       "h": 631
@@ -793,11 +2004,18 @@
       "type": "p",
       "runs": [
         {
-          "t": "Step 6 (optional). Enter Remarks.",
+          "t": "Step 6. Enter the Posting Date and Remarks.",
           "b": true
         },
         {
-          "t": " The added item now appears under Lines. Type any note for the Packing List in "
+          "t": " The added item now appears under Lines. Enter the date in "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": ". This field is required (marked with a red asterisk), so fill it in before you dispatch. Optionally, type any note for the Packing List in "
         },
         {
           "t": "Remarks",
@@ -810,9 +2028,16 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image25.webp",
+      "src": "/manual-images/warehouse-user-manual/image38.webp",
       "alt": "Step 6: Remarks filled in and the added line",
       "w": 1024,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image158.webp",
+      "alt": "Step 6: Posting Date field",
+      "w": 1054,
       "h": 631
     },
     {
@@ -826,7 +2051,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image26.webp",
+      "src": "/manual-images/warehouse-user-manual/image39.webp",
       "alt": "Step 7: Dispatch button",
       "w": 1024,
       "h": 631
@@ -845,7 +2070,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image27.webp",
+      "src": "/manual-images/warehouse-user-manual/image40.webp",
       "alt": "Step 8: Yes on the confirmation",
       "w": 1024,
       "h": 631
@@ -864,7 +2089,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image28.webp",
+      "src": "/manual-images/warehouse-user-manual/image41.webp",
       "alt": "Step 9: OK on the confirmation message",
       "w": 1024,
       "h": 631
@@ -893,7 +2118,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image29.webp",
+      "src": "/manual-images/warehouse-user-manual/image42.webp",
       "alt": "Packing List with status Dispatched",
       "w": 1024,
       "h": 631
@@ -939,7 +2164,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image30.webp",
+      "src": "/manual-images/warehouse-user-manual/image43.webp",
       "alt": "Step 1: Reports > Packing list in the Portal sidebar",
       "w": 1150,
       "h": 631
@@ -987,7 +2212,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image31.webp",
+      "src": "/manual-images/warehouse-user-manual/image44.webp",
       "alt": "Step 1c: Packing List with Dispatched status",
       "w": 1150,
       "h": 631
@@ -1017,7 +2242,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image32.webp",
+      "src": "/manual-images/warehouse-user-manual/image45.webp",
       "alt": "Step 2: Request No. on the Packing List",
       "w": 1150,
       "h": 631
@@ -1033,7 +2258,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image36.webp",
+      "src": "/manual-images/warehouse-user-manual/image46.webp",
       "alt": "Step 3: Receive Requested Items button",
       "w": 1150,
       "h": 631
@@ -1080,7 +2305,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image37.webp",
+      "src": "/manual-images/warehouse-user-manual/image47.webp",
       "alt": "Step 4: entering the Packing List No.",
       "w": 1150,
       "h": 631
@@ -1125,7 +2350,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image38.webp",
+      "src": "/manual-images/warehouse-user-manual/image48.webp",
       "alt": "Step 5: Qty Received and the Receive button",
       "w": 1150,
       "h": 631
@@ -1154,7 +2379,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image39.webp",
+      "src": "/manual-images/warehouse-user-manual/image49.webp",
       "alt": "Step 5d: Yes, Confirm",
       "w": 1150,
       "h": 631
@@ -1180,7 +2405,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image40.webp",
+      "src": "/manual-images/warehouse-user-manual/image50.webp",
       "alt": "Step 6: Qty Received updated",
       "w": 1150,
       "h": 631
@@ -1287,7 +2512,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image41.webp",
+      "src": "/manual-images/warehouse-user-manual/image51.webp",
       "alt": "Step 2: Complete button on the request",
       "w": 1305,
       "h": 365
@@ -1338,7 +2563,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image42.webp",
+      "src": "/manual-images/warehouse-user-manual/image52.webp",
       "alt": "Step 1: TO PROCESS card on the Warehouse Dashboard",
       "w": 1024,
       "h": 631
@@ -1364,7 +2589,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image43.webp",
+      "src": "/manual-images/warehouse-user-manual/image53.webp",
       "alt": "Step 2: request number in the Request List",
       "w": 1024,
       "h": 631
@@ -1380,7 +2605,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image44.webp",
+      "src": "/manual-images/warehouse-user-manual/image54.webp",
       "alt": "Step 3: Request to Purchase button",
       "w": 1024,
       "h": 631
@@ -1439,7 +2664,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image45.webp",
+      "src": "/manual-images/warehouse-user-manual/image55.webp",
       "alt": "Step 4: Select column ticked and the horizontal scroll bar",
       "w": 1024,
       "h": 631
@@ -1477,7 +2702,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image46.webp",
+      "src": "/manual-images/warehouse-user-manual/image56.webp",
       "alt": "Steps 5 and 6a: Purchase Request Qty filled in and the OK button",
       "w": 1024,
       "h": 631
@@ -1510,7 +2735,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image47.webp",
+      "src": "/manual-images/warehouse-user-manual/image57.webp",
       "alt": "Step 6b: message confirming the request was sent to purchasing",
       "w": 1024,
       "h": 631
@@ -1536,7 +2761,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image48.webp",
+      "src": "/manual-images/warehouse-user-manual/image58.webp",
       "alt": "Step 7: Activities entry showing the request was sent to purchasing",
       "w": 1024,
       "h": 631
@@ -1582,7 +2807,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image49.webp",
+      "src": "/manual-images/warehouse-user-manual/image59.webp",
       "alt": "Step 1: TO RECEIVE card under Warehouse Receiving",
       "w": 1024,
       "h": 631
@@ -1615,7 +2840,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image50.webp",
+      "src": "/manual-images/warehouse-user-manual/image60.webp",
       "alt": "Step 2: search by PO number and the receipt number",
       "w": 1024,
       "h": 631
@@ -1655,14 +2880,14 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image51.webp",
+      "src": "/manual-images/warehouse-user-manual/image61.webp",
       "alt": "Steps 3a and 3b: Attachments tab and heading",
       "w": 1024,
       "h": 631
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image52.webp",
+      "src": "/manual-images/warehouse-user-manual/image62.webp",
       "alt": "Step 3c: Upload files",
       "w": 1024,
       "h": 631
@@ -1721,7 +2946,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image53.webp",
+      "src": "/manual-images/warehouse-user-manual/image63.webp",
       "alt": "Step 4: horizontal scroll bar under Lines",
       "w": 1024,
       "h": 631
@@ -1759,7 +2984,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image54.webp",
+      "src": "/manual-images/warehouse-user-manual/image64.webp",
       "alt": "Step 5: Bin Code dropdown",
       "w": 1024,
       "h": 631
@@ -1806,7 +3031,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image55.webp",
+      "src": "/manual-images/warehouse-user-manual/image65.webp",
       "alt": "Steps 6 and 7: Qty. to Receive and the Post Receipt button",
       "w": 1024,
       "h": 631
@@ -1825,7 +3050,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image56.webp",
+      "src": "/manual-images/warehouse-user-manual/image66.webp",
       "alt": "Step 8: Yes on the confirmation",
       "w": 1024,
       "h": 631
@@ -1844,7 +3069,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image57.webp",
+      "src": "/manual-images/warehouse-user-manual/image67.webp",
       "alt": "Step 9: OK on the posted message",
       "w": 1024,
       "h": 631
@@ -1890,7 +3115,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image58.webp",
+      "src": "/manual-images/warehouse-user-manual/image68.webp",
       "alt": "Step 1: RECEIVED card under Warehouse Receiving",
       "w": 1024,
       "h": 631
@@ -1923,7 +3148,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image59.webp",
+      "src": "/manual-images/warehouse-user-manual/image69.webp",
       "alt": "Step 2: search by PO number and the receipt number",
       "w": 1024,
       "h": 631
@@ -1965,7 +3190,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image60.webp",
+      "src": "/manual-images/warehouse-user-manual/image70.webp",
       "alt": "Step 3: Issuance (Move to Dispatch Area) and Move to Warehouse Storage Bin buttons",
       "w": 1024,
       "h": 631
@@ -2012,7 +3237,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image61.webp",
+      "src": "/manual-images/warehouse-user-manual/image71.webp",
       "alt": "Step 4: lines ticked and the OK button",
       "w": 1024,
       "h": 631
@@ -2038,7 +3263,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image62.webp",
+      "src": "/manual-images/warehouse-user-manual/image72.webp",
       "alt": "Step 5: Yes on the confirmation",
       "w": 1024,
       "h": 631
@@ -2057,7 +3282,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image63.webp",
+      "src": "/manual-images/warehouse-user-manual/image73.webp",
       "alt": "Step 6: OK on the confirmation message",
       "w": 1024,
       "h": 631
@@ -2079,7 +3304,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image64.webp",
+      "src": "/manual-images/warehouse-user-manual/image74.webp",
       "alt": "Dispatch Area showing the moved items",
       "w": 1024,
       "h": 631
@@ -2118,7 +3343,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image65.webp",
+      "src": "/manual-images/warehouse-user-manual/image75.webp",
       "alt": "Step 1: Dispatch Area in the sidebar",
       "w": 1024,
       "h": 631
@@ -2144,7 +3369,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image66.webp",
+      "src": "/manual-images/warehouse-user-manual/image76.webp",
       "alt": "Step 2: request location in the Dispatch Areas list",
       "w": 1024,
       "h": 631
@@ -2203,7 +3428,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image67.webp",
+      "src": "/manual-images/warehouse-user-manual/image77.webp",
       "alt": "Step 3: selected line and the Create Packing List button",
       "w": 1024,
       "h": 631
@@ -2229,7 +3454,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image68.webp",
+      "src": "/manual-images/warehouse-user-manual/image78.webp",
       "alt": "Step 4: Get Items to Pack button",
       "w": 1024,
       "h": 631
@@ -2269,7 +3494,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image69.webp",
+      "src": "/manual-images/warehouse-user-manual/image79.webp",
       "alt": "Step 5: item selected and the OK button",
       "w": 1024,
       "h": 631
@@ -2278,11 +3503,18 @@
       "type": "p",
       "runs": [
         {
-          "t": "Step 6 (optional). Enter Remarks.",
+          "t": "Step 6. Enter the Posting Date and Remarks.",
           "b": true
         },
         {
-          "t": " The added item now appears under Lines. Type any note for the Packing List in "
+          "t": " The added item now appears under Lines. Enter the date in "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": ". This field is required (marked with a red asterisk), so fill it in before you dispatch. Optionally, type any note for the Packing List in "
         },
         {
           "t": "Remarks",
@@ -2295,9 +3527,16 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image70.webp",
+      "src": "/manual-images/warehouse-user-manual/image80.webp",
       "alt": "Step 6: Remarks filled in and the added line",
       "w": 1024,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image158.webp",
+      "alt": "Step 6: Posting Date field",
+      "w": 1054,
       "h": 631
     },
     {
@@ -2311,7 +3550,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image71.webp",
+      "src": "/manual-images/warehouse-user-manual/image81.webp",
       "alt": "Step 7: Dispatch button",
       "w": 1024,
       "h": 631
@@ -2330,7 +3569,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image72.webp",
+      "src": "/manual-images/warehouse-user-manual/image82.webp",
       "alt": "Step 8: Yes on the confirmation",
       "w": 1024,
       "h": 631
@@ -2349,7 +3588,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image73.webp",
+      "src": "/manual-images/warehouse-user-manual/image83.webp",
       "alt": "Step 9: OK on the confirmation message",
       "w": 1024,
       "h": 631
@@ -2378,7 +3617,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image74.webp",
+      "src": "/manual-images/warehouse-user-manual/image84.webp",
       "alt": "Packing List with status Dispatched",
       "w": 1024,
       "h": 631
@@ -2424,7 +3663,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image33.webp",
+      "src": "/manual-images/warehouse-user-manual/image43.webp",
       "alt": "Step 1: Reports > Packing list in the Portal sidebar",
       "w": 1150,
       "h": 631
@@ -2472,7 +3711,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image34.webp",
+      "src": "/manual-images/warehouse-user-manual/image44.webp",
       "alt": "Step 1c: Packing List with Dispatched status",
       "w": 1150,
       "h": 631
@@ -2502,7 +3741,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image35.webp",
+      "src": "/manual-images/warehouse-user-manual/image45.webp",
       "alt": "Step 2: Request No. on the Packing List",
       "w": 1150,
       "h": 631
@@ -2518,7 +3757,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image36.webp",
+      "src": "/manual-images/warehouse-user-manual/image46.webp",
       "alt": "Step 3: Receive Requested Items button",
       "w": 1150,
       "h": 631
@@ -2565,7 +3804,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image37.webp",
+      "src": "/manual-images/warehouse-user-manual/image47.webp",
       "alt": "Step 4: entering the Packing List No.",
       "w": 1150,
       "h": 631
@@ -2610,7 +3849,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image38.webp",
+      "src": "/manual-images/warehouse-user-manual/image48.webp",
       "alt": "Step 5: Qty Received and the Receive button",
       "w": 1150,
       "h": 631
@@ -2639,7 +3878,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image39.webp",
+      "src": "/manual-images/warehouse-user-manual/image49.webp",
       "alt": "Step 5d: Yes, Confirm",
       "w": 1150,
       "h": 631
@@ -2665,7 +3904,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image40.webp",
+      "src": "/manual-images/warehouse-user-manual/image50.webp",
       "alt": "Step 6: Qty Received updated",
       "w": 1150,
       "h": 631
@@ -2772,7 +4011,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image41.webp",
+      "src": "/manual-images/warehouse-user-manual/image51.webp",
       "alt": "Step 2: Complete button on the request",
       "w": 1305,
       "h": 365
@@ -2823,7 +4062,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image75.webp",
+      "src": "/manual-images/warehouse-user-manual/image85.webp",
       "alt": "Step 1: TO RECEIVE card under Non-stock Receiving",
       "w": 1024,
       "h": 631
@@ -2856,7 +4095,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image76.webp",
+      "src": "/manual-images/warehouse-user-manual/image86.webp",
       "alt": "Step 2: search by PO number and the PO number",
       "w": 1024,
       "h": 631
@@ -2910,14 +4149,14 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image77.webp",
+      "src": "/manual-images/warehouse-user-manual/image87.webp",
       "alt": "Steps 3a and 3b: switch the side panel to Attachments",
       "w": 1024,
       "h": 631
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image78.webp",
+      "src": "/manual-images/warehouse-user-manual/image88.webp",
       "alt": "Steps 3c and 3d: Documents heading and Upload files",
       "w": 1024,
       "h": 631
@@ -2957,7 +4196,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image79.webp",
+      "src": "/manual-images/warehouse-user-manual/image89.webp",
       "alt": "Step 4: Show more on the General tab",
       "w": 1024,
       "h": 631
@@ -2983,7 +4222,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image80.webp",
+      "src": "/manual-images/warehouse-user-manual/image90.webp",
       "alt": "Step 5: Posting Date field",
       "w": 1024,
       "h": 631
@@ -3035,14 +4274,14 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image81.webp",
+      "src": "/manual-images/warehouse-user-manual/image91.webp",
       "alt": "Step 6: horizontal scroll bar under Lines",
       "w": 1024,
       "h": 631
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image82.webp",
+      "src": "/manual-images/warehouse-user-manual/image92.webp",
       "alt": "Step 6: Qty. to Receive column",
       "w": 1024,
       "h": 631
@@ -3108,14 +4347,14 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image83.webp",
+      "src": "/manual-images/warehouse-user-manual/image93.webp",
       "alt": "Step 7a: Post... button",
       "w": 1024,
       "h": 631
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image84.webp",
+      "src": "/manual-images/warehouse-user-manual/image94.webp",
       "alt": "Steps 7b and 7c: Receive option and the OK button",
       "w": 1024,
       "h": 631
@@ -3161,7 +4400,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image85.webp",
+      "src": "/manual-images/warehouse-user-manual/image95.webp",
       "alt": "Step 1: RECEIVED card under Non-stock Receiving",
       "w": 1024,
       "h": 631
@@ -3194,7 +4433,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image86.webp",
+      "src": "/manual-images/warehouse-user-manual/image96.webp",
       "alt": "Step 2: search by PO number and the receipt number",
       "w": 1024,
       "h": 631
@@ -3210,7 +4449,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image87.webp",
+      "src": "/manual-images/warehouse-user-manual/image97.webp",
       "alt": "Step 3: Issuance (Move to Dispatch Area) button",
       "w": 1024,
       "h": 631
@@ -3250,7 +4489,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image88.webp",
+      "src": "/manual-images/warehouse-user-manual/image98.webp",
       "alt": "Step 4: lines ticked and the OK button",
       "w": 1024,
       "h": 631
@@ -3276,7 +4515,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image89.webp",
+      "src": "/manual-images/warehouse-user-manual/image99.webp",
       "alt": "Step 5: Yes on the confirmation",
       "w": 1024,
       "h": 631
@@ -3295,7 +4534,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image90.webp",
+      "src": "/manual-images/warehouse-user-manual/image100.webp",
       "alt": "Step 6: OK on the confirmation message",
       "w": 1024,
       "h": 631
@@ -3321,7 +4560,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image91.webp",
+      "src": "/manual-images/warehouse-user-manual/image101.webp",
       "alt": "Step 7: back arrow on the Dispatch Area page",
       "w": 1024,
       "h": 631
@@ -3368,7 +4607,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image92.webp",
+      "src": "/manual-images/warehouse-user-manual/image102.webp",
       "alt": "Step 8: Received turned on and Issuance disabled",
       "w": 1024,
       "h": 631
@@ -3394,7 +4633,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image93.webp",
+      "src": "/manual-images/warehouse-user-manual/image103.webp",
       "alt": "Picking Lists in the side panel",
       "w": 1024,
       "h": 631
@@ -3441,7 +4680,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image65.webp",
+      "src": "/manual-images/warehouse-user-manual/image75.webp",
       "alt": "Step 1: Dispatch Area in the sidebar",
       "w": 1024,
       "h": 631
@@ -3467,7 +4706,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image66.webp",
+      "src": "/manual-images/warehouse-user-manual/image76.webp",
       "alt": "Step 2: request location in the Dispatch Areas list",
       "w": 1024,
       "h": 631
@@ -3526,7 +4765,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image94.webp",
+      "src": "/manual-images/warehouse-user-manual/image104.webp",
       "alt": "Step 3: selected line and the Create Packing List button",
       "w": 1024,
       "h": 631
@@ -3552,7 +4791,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image95.webp",
+      "src": "/manual-images/warehouse-user-manual/image105.webp",
       "alt": "Step 4: Get Items to Pack button",
       "w": 1024,
       "h": 631
@@ -3592,7 +4831,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image96.webp",
+      "src": "/manual-images/warehouse-user-manual/image106.webp",
       "alt": "Step 5: item selected and the OK button",
       "w": 1024,
       "h": 631
@@ -3601,11 +4840,18 @@
       "type": "p",
       "runs": [
         {
-          "t": "Step 6 (optional). Enter Remarks.",
+          "t": "Step 6. Enter the Posting Date and Remarks.",
           "b": true
         },
         {
-          "t": " The added item now appears under Lines. Type any note for the Packing List in "
+          "t": " The added item now appears under Lines. Enter the date in "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": ". This field is required (marked with a red asterisk), so fill it in before you dispatch. Optionally, type any note for the Packing List in "
         },
         {
           "t": "Remarks",
@@ -3618,9 +4864,16 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image97.webp",
+      "src": "/manual-images/warehouse-user-manual/image107.webp",
       "alt": "Step 6: Remarks filled in and the added line",
       "w": 1024,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-user-manual/image158.webp",
+      "alt": "Step 6: Posting Date field",
+      "w": 1054,
       "h": 631
     },
     {
@@ -3634,7 +4887,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image98.webp",
+      "src": "/manual-images/warehouse-user-manual/image108.webp",
       "alt": "Step 7: Dispatch button",
       "w": 1024,
       "h": 631
@@ -3653,7 +4906,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image99.webp",
+      "src": "/manual-images/warehouse-user-manual/image109.webp",
       "alt": "Step 8: Yes on the confirmation",
       "w": 1024,
       "h": 631
@@ -3672,7 +4925,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image100.webp",
+      "src": "/manual-images/warehouse-user-manual/image110.webp",
       "alt": "Step 9: OK on the confirmation message",
       "w": 1024,
       "h": 631
@@ -3701,7 +4954,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image101.webp",
+      "src": "/manual-images/warehouse-user-manual/image111.webp",
       "alt": "Packing List with status Dispatched",
       "w": 1024,
       "h": 631
@@ -3747,7 +5000,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image102.webp",
+      "src": "/manual-images/warehouse-user-manual/image112.webp",
       "alt": "Step 1: Reports > Packing list in the Portal sidebar",
       "w": 1142,
       "h": 631
@@ -3795,7 +5048,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image103.webp",
+      "src": "/manual-images/warehouse-user-manual/image113.webp",
       "alt": "Step 1c: Packing List with Dispatched status",
       "w": 1142,
       "h": 631
@@ -3825,7 +5078,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image104.webp",
+      "src": "/manual-images/warehouse-user-manual/image114.webp",
       "alt": "Step 2: Request No. on the Packing List",
       "w": 1142,
       "h": 631
@@ -3841,7 +5094,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image105.webp",
+      "src": "/manual-images/warehouse-user-manual/image115.webp",
       "alt": "Step 3: Receive Requested Items button",
       "w": 1142,
       "h": 631
@@ -3888,7 +5141,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image106.webp",
+      "src": "/manual-images/warehouse-user-manual/image116.webp",
       "alt": "Step 4: entering the Packing List No.",
       "w": 1142,
       "h": 631
@@ -3945,7 +5198,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image107.webp",
+      "src": "/manual-images/warehouse-user-manual/image117.webp",
       "alt": "Step 5: Qty Received and the Receive button",
       "w": 1142,
       "h": 631
@@ -3974,7 +5227,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image108.webp",
+      "src": "/manual-images/warehouse-user-manual/image118.webp",
       "alt": "Step 5d: Yes, Confirm",
       "w": 1142,
       "h": 631
@@ -4000,7 +5253,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image109.webp",
+      "src": "/manual-images/warehouse-user-manual/image119.webp",
       "alt": "Step 6: Qty Received updated",
       "w": 1142,
       "h": 631
@@ -4107,7 +5360,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image41.webp",
+      "src": "/manual-images/warehouse-user-manual/image51.webp",
       "alt": "Step 2: Complete button on the request",
       "w": 1305,
       "h": 365
@@ -4158,7 +5411,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image110.webp",
+      "src": "/manual-images/warehouse-user-manual/image120.webp",
       "alt": "Step 1: TO PROCESS card on the Warehouse dashboard",
       "w": 1024,
       "h": 631
@@ -4191,7 +5444,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image111.webp",
+      "src": "/manual-images/warehouse-user-manual/image121.webp",
       "alt": "Step 2: request number in the Request List",
       "w": 1024,
       "h": 631
@@ -4217,7 +5470,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image112.webp",
+      "src": "/manual-images/warehouse-user-manual/image122.webp",
       "alt": "Step 3: Request to Stock button",
       "w": 1024,
       "h": 631
@@ -4257,7 +5510,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image113.webp",
+      "src": "/manual-images/warehouse-user-manual/image123.webp",
       "alt": "Step 4: Select checkbox and horizontal scroll bar",
       "w": 1024,
       "h": 631
@@ -4314,7 +5567,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image114.webp",
+      "src": "/manual-images/warehouse-user-manual/image124.webp",
       "alt": "Steps 5 and 6: Stock Request Qty and the OK button",
       "w": 1024,
       "h": 631
@@ -4347,7 +5600,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image115.webp",
+      "src": "/manual-images/warehouse-user-manual/image125.webp",
       "alt": "Step 7: Activities entry for the stock replenishment",
       "w": 1024,
       "h": 631
@@ -4419,7 +5672,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image116.webp",
+      "src": "/manual-images/warehouse-user-manual/image126.webp",
       "alt": "Step 1: OPEX > Stock > Warehouse in the Portal sidebar",
       "w": 1090,
       "h": 631
@@ -4445,7 +5698,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image117.webp",
+      "src": "/manual-images/warehouse-user-manual/image127.webp",
       "alt": "Step 2a: Create Warehouse button",
       "w": 1090,
       "h": 631
@@ -4474,7 +5727,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image118.webp",
+      "src": "/manual-images/warehouse-user-manual/image128.webp",
       "alt": "Step 2b: Confirm in the Create Warehouse dialog",
       "w": 1090,
       "h": 631
@@ -4490,7 +5743,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image119.webp",
+      "src": "/manual-images/warehouse-user-manual/image129.webp",
       "alt": "Step 3: Edit Mode button",
       "w": 1090,
       "h": 631
@@ -4516,7 +5769,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image120.webp",
+      "src": "/manual-images/warehouse-user-manual/image130.webp",
       "alt": "Step 4: Remarks field",
       "w": 1090,
       "h": 631
@@ -4542,7 +5795,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image121.webp",
+      "src": "/manual-images/warehouse-user-manual/image131.webp",
       "alt": "Step 5a: Get Stock Request button",
       "w": 1090,
       "h": 631
@@ -4583,7 +5836,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image122.webp",
+      "src": "/manual-images/warehouse-user-manual/image132.webp",
       "alt": "Step 5b: confirming Get Stock Request",
       "w": 1090,
       "h": 631
@@ -4605,7 +5858,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image123.webp",
+      "src": "/manual-images/warehouse-user-manual/image133.webp",
       "alt": "Request Items filled in from the Requests to Stock",
       "w": 1090,
       "h": 631
@@ -4638,7 +5891,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image124.webp",
+      "src": "/manual-images/warehouse-user-manual/image134.webp",
       "alt": "Step 6: Project and Asset ID on each line",
       "w": 1090,
       "h": 631
@@ -4664,7 +5917,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image125.webp",
+      "src": "/manual-images/warehouse-user-manual/image135.webp",
       "alt": "Step 7a: Send for Approval button",
       "w": 1090,
       "h": 631
@@ -4700,7 +5953,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image126.webp",
+      "src": "/manual-images/warehouse-user-manual/image136.webp",
       "alt": "Steps 7b and 7c: choosing the approver and clicking OK",
       "w": 1090,
       "h": 631
@@ -4729,7 +5982,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image127.webp",
+      "src": "/manual-images/warehouse-user-manual/image137.webp",
       "alt": "Request now Pending Approval, routed to Operations",
       "w": 1090,
       "h": 631
@@ -4782,7 +6035,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image128.webp",
+      "src": "/manual-images/warehouse-user-manual/image138.webp",
       "alt": "Step 1: TO RECEIVE card",
       "w": 1090,
       "h": 631
@@ -4815,7 +6068,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image129.webp",
+      "src": "/manual-images/warehouse-user-manual/image139.webp",
       "alt": "Step 2: searching by PO number and opening the receipt",
       "w": 1090,
       "h": 631
@@ -4855,14 +6108,14 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image130.webp",
+      "src": "/manual-images/warehouse-user-manual/image140.webp",
       "alt": "Steps 3a and 3b: Attachments tab and heading",
       "w": 1090,
       "h": 631
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image131.webp",
+      "src": "/manual-images/warehouse-user-manual/image141.webp",
       "alt": "Step 3c: Upload files",
       "w": 1090,
       "h": 631
@@ -4921,7 +6174,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image132.webp",
+      "src": "/manual-images/warehouse-user-manual/image142.webp",
       "alt": "Step 4: Bin Code and Qty. to Receive columns",
       "w": 1090,
       "h": 631
@@ -4959,7 +6212,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image133.webp",
+      "src": "/manual-images/warehouse-user-manual/image143.webp",
       "alt": "Step 5: choosing the bin",
       "w": 1090,
       "h": 631
@@ -4997,7 +6250,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image134.webp",
+      "src": "/manual-images/warehouse-user-manual/image144.webp",
       "alt": "Step 6: Qty. to Receive",
       "w": 1090,
       "h": 631
@@ -5013,7 +6266,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image135.webp",
+      "src": "/manual-images/warehouse-user-manual/image145.webp",
       "alt": "Step 7: Post Receipt",
       "w": 1090,
       "h": 631
@@ -5032,7 +6285,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image136.webp",
+      "src": "/manual-images/warehouse-user-manual/image146.webp",
       "alt": "Step 8: Yes to post",
       "w": 1090,
       "h": 631
@@ -5051,7 +6304,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image137.webp",
+      "src": "/manual-images/warehouse-user-manual/image147.webp",
       "alt": "Step 9: posting confirmation",
       "w": 1090,
       "h": 631
@@ -5097,7 +6350,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image138.webp",
+      "src": "/manual-images/warehouse-user-manual/image148.webp",
       "alt": "Step 1: RECEIVED card",
       "w": 1090,
       "h": 631
@@ -5130,7 +6383,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image139.webp",
+      "src": "/manual-images/warehouse-user-manual/image149.webp",
       "alt": "Step 2: searching by PO number and opening the posted receipt",
       "w": 1090,
       "h": 631
@@ -5156,7 +6409,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image140.webp",
+      "src": "/manual-images/warehouse-user-manual/image150.webp",
       "alt": "Step 3: Move to Warehouse Storage Bin",
       "w": 1090,
       "h": 631
@@ -5203,7 +6456,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image141.webp",
+      "src": "/manual-images/warehouse-user-manual/image151.webp",
       "alt": "Step 4: Select and the horizontal scroll bar",
       "w": 1090,
       "h": 631
@@ -5248,7 +6501,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image142.webp",
+      "src": "/manual-images/warehouse-user-manual/image152.webp",
       "alt": "Step 5: choosing the storage bin",
       "w": 1090,
       "h": 631
@@ -5283,7 +6536,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image143.webp",
+      "src": "/manual-images/warehouse-user-manual/image153.webp",
       "alt": "Steps 6 and 7: Qty. to Move and OK",
       "w": 1090,
       "h": 631
@@ -5309,7 +6562,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image144.webp",
+      "src": "/manual-images/warehouse-user-manual/image154.webp",
       "alt": "Step 8: confirming the move",
       "w": 1090,
       "h": 631
@@ -5328,7 +6581,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image145.webp",
+      "src": "/manual-images/warehouse-user-manual/image155.webp",
       "alt": "Step 9: move confirmation",
       "w": 1090,
       "h": 631
@@ -5368,7 +6621,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image146.webp",
+      "src": "/manual-images/warehouse-user-manual/image156.webp",
       "alt": "WAREHOUSE INVENTORY on the Warehouse Dashboard",
       "w": 1090,
       "h": 631
@@ -5390,7 +6643,7 @@
     },
     {
       "type": "image",
-      "src": "/manual-images/warehouse-user-manual/image147.webp",
+      "src": "/manual-images/warehouse-user-manual/image157.webp",
       "alt": "The moved receipt listed under Warehouse Inventory",
       "w": 1090,
       "h": 631
