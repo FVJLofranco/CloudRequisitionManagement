@@ -9999,6 +9999,311 @@
           "t": ", section B, Step 2."
         }
       ]
+    },
+    {
+      "type": "h3",
+      "text": "Undoing a Packing List Dispatch",
+      "id": "undoing-a-packing-list-dispatch"
+    },
+    {
+      "type": "h4",
+      "text": "Overview",
+      "id": "undoing-a-packing-list-dispatch-overview"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Use "
+        },
+        {
+          "t": "Undo Dispatch",
+          "b": true
+        },
+        {
+          "t": " when a Packing List was dispatched by mistake or needs to go out later, for example to keep a November dispatch separate from a December one. It works whether or not the requesting location has already received the Packing List in the Portal: the dispatch and the receiving are both undone."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "After the undo, the Packing List is "
+        },
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": " again and its items are back in the dispatch area bin (for example BAY-04). You can then dispatch it again or return the items to the Dispatch Area."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "In each screenshot, the button or field to use is outlined in red and labeled with its step number. When a step has several clicks, they are labeled in order (for example, 4a, 4b)."
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "text": "Steps",
+      "id": "undoing-a-packing-list-dispatch-steps"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The example below undoes the dispatch of Packing List "
+        },
+        {
+          "t": "PL00000054",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Packing Lists.",
+          "b": true
+        },
+        {
+          "t": " On the Warehouse Dashboard, scroll down to "
+        },
+        {
+          "t": "ISSUANCE",
+          "b": true
+        },
+        {
+          "t": ". Click "
+        },
+        {
+          "t": "PACKING",
+          "b": true
+        },
+        {
+          "t": " if the Packing List has not been received yet. Click "
+        },
+        {
+          "t": "RECEIVED BY REQUESTOR",
+          "b": true
+        },
+        {
+          "t": " if the requesting location has already received it in the Portal."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-undoing-a-packing-list-dispatch/image1.webp",
+      "alt": "Step 1: PACKING card under ISSUANCE on the Warehouse Dashboard",
+      "w": 1054,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the Packing List.",
+          "b": true
+        },
+        {
+          "t": " Find the Packing List, for example "
+        },
+        {
+          "t": "PL00000054",
+          "b": true
+        },
+        {
+          "t": ", and click its status ("
+        },
+        {
+          "t": "Dispatched",
+          "b": true
+        },
+        {
+          "t": "). The Packing List opens."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-undoing-a-packing-list-dispatch/image2.webp",
+      "alt": "Step 2: Dispatched status of PL00000054 in the Packing Lists",
+      "w": 1054,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Click Undo Dispatch.",
+          "b": true
+        },
+        {
+          "t": " On the Packing List, click "
+        },
+        {
+          "t": "Undo Dispatch",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-undoing-a-packing-list-dispatch/image3.webp",
+      "alt": "Step 3: Undo Dispatch on the Packing List",
+      "w": 1054,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Confirm.",
+          "b": true
+        },
+        {
+          "t": " Read the message: the items are put back into the dispatch area bin, any fixed asset entries are reversed with the dispatch’s posting date, and the Packing List becomes Open again. Click "
+        },
+        {
+          "t": "Yes",
+          "b": true
+        },
+        {
+          "t": " (4a), then "
+        },
+        {
+          "t": "OK",
+          "b": true
+        },
+        {
+          "t": " on the message that the dispatch has been undone (4b)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-undoing-a-packing-list-dispatch/image4.webp",
+      "alt": "Step 4a: Yes on the Undo Dispatch warning",
+      "w": 1054,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-undoing-a-packing-list-dispatch/image5.webp",
+      "alt": "Step 4b: OK on the message that the dispatch has been undone",
+      "w": 1054,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. Check the result.",
+          "b": true
+        },
+        {
+          "t": " The "
+        },
+        {
+          "t": "Status",
+          "b": true
+        },
+        {
+          "t": " is "
+        },
+        {
+          "t": "Open",
+          "b": true
+        },
+        {
+          "t": " again and the "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " is cleared. From here you can:"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/warehouse-undoing-a-packing-list-dispatch/image6.webp",
+      "alt": "Step 5: Status Open, Posting Date cleared, Dispatch and Return to Dispatch Area available",
+      "w": 1054,
+      "h": 631
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Dispatch it again: enter the "
+        },
+        {
+          "t": "Posting Date",
+          "b": true
+        },
+        {
+          "t": " first, then click "
+        },
+        {
+          "t": "Dispatch",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "li",
+      "ordered": false,
+      "level": 0,
+      "label": "•",
+      "runs": [
+        {
+          "t": "Return the items to the Dispatch Area: click "
+        },
+        {
+          "t": "Return to Dispatch Area",
+          "b": true
+        },
+        {
+          "t": " under Lines (for one line) or "
+        },
+        {
+          "t": "Return All to Dispatch Area",
+          "b": true
+        },
+        {
+          "t": " (for all lines)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Note: Undo Dispatch is only available while the Packing List is Dispatched. On an Open Packing List the button is greyed out."
+        }
+      ]
     }
   ]
 }

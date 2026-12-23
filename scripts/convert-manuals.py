@@ -60,6 +60,7 @@ MERGE_INTO = [
     (CANCEL, WH),
     ('warehouse/Warehouse - How to Undo a Purchase Order Receipt', WH),
     ('warehouse/Warehouse - How to Undo a Receipt After the Items Were Issued', WH),
+    ('warehouse/Warehouse - Undoing a Packing List Dispatch', WH),
     ('purchasing/Purchasing - How to Reprocess Request Lines from a Worksheet or Purchase Order', PU),
     (CANCEL, PU),
     ('purchasing/Purchasing - How to Post a Prepayment Invoice', PU),
