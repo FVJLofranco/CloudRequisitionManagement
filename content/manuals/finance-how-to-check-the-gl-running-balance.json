@@ -1,0 +1,287 @@
+{
+  "slug": "finance-how-to-check-the-gl-running-balance",
+  "group": "Finance (Business Central)",
+  "role": "GL Running Balance",
+  "title": "Business Central: GL Running Balance",
+  "description": "Check the running balance of a general ledger account.",
+  "source": "finance/Finance - How to Check the GL Running Balance.docx",
+  "blocks": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The "
+        },
+        {
+          "t": "Detail Trial Balance",
+          "b": true
+        },
+        {
+          "t": " report lists every entry posted to a G/L account within a date range, with a running balance after each line. Use it to see how an account's balance moved, entry by entry."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Run the Detail Trial Balance",
+      "id": "how-to-run-the-detail-trial-balance"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 1. Open the Chart of Accounts.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "search icon",
+          "b": true
+        },
+        {
+          "t": ", type "
+        },
+        {
+          "t": "chart of accounts",
+          "b": true
+        },
+        {
+          "t": ", then click "
+        },
+        {
+          "t": "Chart of Accounts",
+          "b": true
+        },
+        {
+          "t": " (1). You can also click the "
+        },
+        {
+          "t": "Chart of Accounts",
+          "b": true
+        },
+        {
+          "t": " shortcut on the home page."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-check-the-gl-running-balance/image1.webp",
+      "alt": "",
+      "w": 1102,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-check-the-gl-running-balance/image2.webp",
+      "alt": "",
+      "w": 1102,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 2. Open the Detail Trial Balance.",
+          "b": true
+        },
+        {
+          "t": " Click the "
+        },
+        {
+          "t": "…",
+          "b": true
+        },
+        {
+          "t": " button on the action bar (2a) > "
+        },
+        {
+          "t": "Report",
+          "b": true
+        },
+        {
+          "t": " (2b) > "
+        },
+        {
+          "t": "Detail Trial Balance",
+          "b": true
+        },
+        {
+          "t": " (2c)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-check-the-gl-running-balance/image3.webp",
+      "alt": "",
+      "w": 1102,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "The report options open. The default "
+        },
+        {
+          "t": "Options",
+          "b": true
+        },
+        {
+          "t": " are fine. Turn on "
+        },
+        {
+          "t": "New Page per G/L Acc.",
+          "b": true
+        },
+        {
+          "t": " to print each account on its own page, or "
+        },
+        {
+          "t": "Exclude G/L Accs. That Have a Balance Only",
+          "b": true
+        },
+        {
+          "t": " to hide accounts with no entries in the date range."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-check-the-gl-running-balance/image4.webp",
+      "alt": "",
+      "w": 1102,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 3. Filter the G/L account.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Filter: G/L Account",
+          "b": true
+        },
+        {
+          "t": ", enter the account in "
+        },
+        {
+          "t": "No.",
+          "b": true
+        },
+        {
+          "t": " (3), for example "
+        },
+        {
+          "t": "1-111-104",
+          "b": true
+        },
+        {
+          "t": ". To check several accounts, enter a range such as "
+        },
+        {
+          "t": "1-111-101..1-111-105",
+          "b": true
+        },
+        {
+          "t": ". Leave it blank to include all accounts."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-check-the-gl-running-balance/image5.webp",
+      "alt": "",
+      "w": 1102,
+      "h": 631
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 4. Set the date range.",
+          "b": true
+        },
+        {
+          "t": " Under "
+        },
+        {
+          "t": "Filter totals by",
+          "b": true
+        },
+        {
+          "t": ", enter the period in "
+        },
+        {
+          "t": "Date Filter",
+          "b": true
+        },
+        {
+          "t": " (4), for example "
+        },
+        {
+          "t": "10/01/26..10/31/26",
+          "b": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "t": "Step 5. View the report.",
+          "b": true
+        },
+        {
+          "t": " Click "
+        },
+        {
+          "t": "Preview",
+          "b": true
+        },
+        {
+          "t": " (5) to view it on screen. Click "
+        },
+        {
+          "t": "Print",
+          "b": true
+        },
+        {
+          "t": " to print it, or "
+        },
+        {
+          "t": "Send to…",
+          "b": true
+        },
+        {
+          "t": " to save it as Excel or PDF."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-check-the-gl-running-balance/image6.webp",
+      "alt": "",
+      "w": 1102,
+      "h": 631
+    },
+    {
+      "type": "image",
+      "src": "/manual-images/finance-how-to-check-the-gl-running-balance/image7.webp",
+      "alt": "",
+      "w": 1102,
+      "h": 631
+    }
+  ]
+}
